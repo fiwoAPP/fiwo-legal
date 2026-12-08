@@ -6,7 +6,7 @@ window.FIWO_LEGAL = window.FIWO_LEGAL || {};
 window.FIWO_LEGAL.uk = {
   "ui": {
     "langName": "Українська",
-    "storeTitle": "FIWO: Фітнес та Спорт Поруч",
+    "storeTitle": "FIWO: Фітнес та спорт поруч",
     "hubTitle": "Юридична інформація",
     "hubLead": "Політика конфіденційності та Умови використання мобільного застосунку {{app}}.",
     "privacyLink": "Політика конфіденційності",

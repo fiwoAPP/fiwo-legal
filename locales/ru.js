@@ -6,7 +6,7 @@ window.FIWO_LEGAL = window.FIWO_LEGAL || {};
 window.FIWO_LEGAL.ru = {
   "ui": {
     "langName": "Русский",
-    "storeTitle": "FIWO: Фитнес и Спорт Рядом",
+    "storeTitle": "FIWO: Фитнес и спорт рядом",
     "hubTitle": "Правовая информация",
     "hubLead": "Политика конфиденциальности и Условия использования мобильного приложения {{app}}.",
     "privacyLink": "Политика конфиденциальности",

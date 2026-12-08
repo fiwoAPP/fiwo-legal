@@ -5,7 +5,7 @@ window.FIWO_LEGAL = window.FIWO_LEGAL || {};
 window.FIWO_LEGAL.fr = {
   "ui": {
     "langName": "Français",
-    "storeTitle": "FIWO: Sport, Fitness & Lieux",
+    "storeTitle": "FIWO : Sport, Fitness & Lieux",
     "hubTitle": "Informations juridiques",
     "hubLead": "Politique de confidentialité et Conditions d’utilisation de l’application mobile {{app}}.",
     "privacyLink": "Politique de confidentialité",

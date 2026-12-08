@@ -5,7 +5,7 @@ window.FIWO_LEGAL = window.FIWO_LEGAL || {};
 window.FIWO_LEGAL.pl = {
   "ui": {
     "langName": "Polski",
-    "storeTitle": "FIWO: Trening i Miejsca Sportowe",
+    "storeTitle": "FIWO: Trening, Siłownia, Sport",
     "hubTitle": "Informacje prawne",
     "hubLead": "Polityka prywatności i Warunki korzystania z aplikacji mobilnej {{app}}.",
     "privacyLink": "Polityka prywatności",

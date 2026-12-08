@@ -6,7 +6,7 @@ window.FIWO_LEGAL = window.FIWO_LEGAL || {};
 window.FIWO_LEGAL.hr = {
   "ui": {
     "langName": "Hrvatski",
-    "storeTitle": "FIWO: Trening i sportska mjesta",
+    "storeTitle": "FIWO: Trening, teretana, sport",
     "hubTitle": "Pravne informacije",
     "hubLead": "Pravila privatnosti i Uvjeti korištenja mobilne aplikacije {{app}}.",
     "privacyLink": "Pravila privatnosti",

@@ -6,7 +6,7 @@ window.FIWO_LEGAL = window.FIWO_LEGAL || {};
 window.FIWO_LEGAL.es = {
   "ui": {
     "langName": "Español",
-    "storeTitle": "FIWO: Fitness y Zonas Sport",
+    "storeTitle": "FIWO: Fitness y Deporte Cerca",
     "hubTitle": "Información legal",
     "hubLead": "Política de privacidad y Condiciones de uso de la aplicación móvil {{app}}.",
     "privacyLink": "Política de privacidad",

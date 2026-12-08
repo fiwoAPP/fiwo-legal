@@ -5,7 +5,7 @@ window.FIWO_LEGAL = window.FIWO_LEGAL || {};
 window.FIWO_LEGAL.it = {
   "ui": {
     "langName": "Italiano",
-    "storeTitle": "FIWO: Workout & Aree Sport",
+    "storeTitle": "FIWO: Allenamento & Aree Sport",
     "hubTitle": "Note legali",
     "hubLead": "Informativa sulla privacy e Termini di utilizzo dell’app mobile {{app}}.",
     "privacyLink": "Informativa sulla privacy",
