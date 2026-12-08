@@ -14,8 +14,10 @@ window.FIWO_LEGAL.tr = {
     "termsLink": "Kullanım Koşulları",
     "termsDesc": "Sağlık ve abonelik koşulları dahil olmak üzere {{app}} uygulamasının kullanım kuralları.",
     "effectiveLabel": "Yürürlük tarihi",
-    "effectiveDate": "Aralık 2026",
+    "effectiveDate": "8 Aralık 2026",
     "controllerLabel": "Geliştirici ve veri sorumlusu",
+    "addressLabel": "Adres",
+    "phoneLabel": "Telefon",
     "contactLabel": "İletişim",
     "contents": "İçindekiler",
     "backToHub": "Yasal bilgiler ana sayfası",
@@ -28,10 +30,11 @@ window.FIWO_LEGAL.tr = {
     "lead": "Bu Gizlilik Politikası, uygulama mağazalarında “{{storeTitle}}” adıyla dağıtılan {{app}} mobil uygulamasının (bundan böyle “{{app}}” veya “uygulama” olarak anılacaktır) bilgileri nasıl işlediğini açıklar. {{app}} yerel öncelikli olarak tasarlanmıştır: profiliniz, antrenmanlarınız ve geçmişiniz cihazınızda saklanır, bir hesap oluşturmanız gerekmez ve geliştirici kişisel verilerinizi saklayan bir sunucu işletmez.",
     "sections": {
       "controller": {
-        "h": "1. Sorumlu kişi",
+        "h": "1. Veri sorumlusu",
         "b": [
-          "Bireysel bir geliştirici olan {{controller}}, {{app}} uygulamasının geliştiricisi ve veri sorumlusudur. Gizlilikle ilgili konularda geliştiriciyle {{email}} adresinden iletişime geçebilirsiniz.",
-          "Bu politikada “biz”, “bize” veya “geliştirici” ifadeleri kullanıldığında {{controller}} kastedilmektedir."
+          "Adresi {{address}} olan bireysel geliştirici {{controller}}, {{app}} uygulamasının geliştiricisi ve veri sorumlusudur. Gizlilikle ilgili konularda geliştiriciyle {{email}} adresinden veya {{phone}} numaralı telefondan iletişime geçebilirsiniz.",
+          "Bu politikada “biz”, “bize” veya “geliştirici” ifadeleri kullanıldığında {{controller}} kastedilmektedir.",
+          "Türkiye'deki kullanıcılar için {{controller}}, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında veri sorumlusudur. KVKK uyarınca yapılması gereken aydınlatma bu politikada, özellikle 4 ila 13. bölümlerde yer almaktadır."
         ]
       },
       "scope": {
@@ -49,16 +52,16 @@ window.FIWO_LEGAL.tr = {
       "localData": {
         "h": "4. Yalnızca cihazınızda saklanan veriler",
         "b": [
-          "Aşağıdaki bilgiler cihazınızda, uygulamanın özel depolama alanında (yerel bir Hive veritabanı ve işletim sisteminin uygulama tercihleri) yerel olarak saklanır. Bu bilgiler geliştiriciye yüklenmez:",
+          "Aşağıdaki bilgiler cihazınızda, uygulamanın özel depolama alanında (yerel bir veritabanı ve işletim sisteminin uygulama tercihleri) yerel olarak saklanır. Bu bilgiler geliştiriciye yüklenmez:",
           [
             "Girmeyi tercih ettiğiniz profil bilgileri; örneğin ad veya takma ad, yaş aralığı, cinsiyet, boy, mevcut ve hedef vücut ağırlığı, fitness hedefleri, haftalık antrenman hedefi ve favori sporlar.",
             "Antrenmanlarınız, planlanmış antrenmanlarınız, aylık planlarınız, antrenman geçmişiniz, kişisel rekorlarınız, vücut ağırlığı kaydınız ve bunlardan türetilen istatistikler.",
             "Dil, tema, birimler, hatırlatıcı ve bildirim tercihleri gibi uygulama ayarları.",
             "İndirilen içerikler ve önbellekler: egzersiz ve antrenman kütüphanesi, spor tesisi veri dosyaları, görseller ve haritayla ilgili önbellekler.",
-            "Reklam özellikleri tarafından kullanılan ve uygulama tercihlerinde saklanan basit kullanım sayaçları (örneğin 24 saatlik istatistik kilidi açma süresinin bitiş zamanı ve tamamlanan antrenman sayısı)."
+            "Reklam özelliklerinin kullandığı basit sayaçlar ve zamanlar (örneğin istatistiklerin veya Yakındaki Yerler'in 24 saatlik kilidinin ne zaman sona erdiği ve tamamlanan antrenmanların sayısı) ile 6. bölümde açıklanan onay mesajında yaptığınız gizlilik tercihleri."
           ],
           "Vücut ağırlığı, boy ve benzeri bilgiler sağlıkla ilgili veri olarak değerlendirilebilir. Bu bilgiler cihazınızda kaldığından geliştiricinin bunlara erişimi yoktur. Profil bilgilerini girmek isteğe bağlıdır ve yasal ya da sözleşmesel bir zorunluluk değildir; bu bilgileri vermezseniz hedef takibi gibi bazı kişiselleştirilmiş özellikler sınırlı olabilir.",
-          "Yerel verileri, uygulamanın Profil ekranındaki sıfırlama ve geçmişi temizleme seçeneklerini kullanarak veya uygulamayı silerek dilediğiniz zaman silebilirsiniz. İşletim sistemi ayarlarınıza bağlı olarak uygulama verileri, sizin ve platform sağlayıcınızın kontrolünde olan cihaz veya bulut yedeklemelerinize (örneğin iCloud veya Google yedeklemeleri) de dahil edilebilir."
+          "Yerel verileri, uygulamanın Profil ekranındaki sıfırlama ve geçmişi temizleme seçeneklerini kullanarak veya uygulamayı silerek dilediğiniz zaman silebilirsiniz. İşletim sistemi ayarlarınıza bağlı olarak uygulama verileri, sizin ve platform sağlayıcınızın kontrolünde olan cihaz veya bulut yedeklemelerinize (örneğin iCloud veya Google yedeklemeleri) de dahil edilebilir. Android'de uygulama, işletim sisteminin otomatik yedeklemesine izin verir; bu nedenle cihaz ayarlarınızda yedekleme açıksa uygulama verileriniz (vücut ağırlığı kayıtları dahil) Google yedeğinize dahil edilebilir."
         ]
       },
       "network": {
@@ -66,36 +69,40 @@ window.FIWO_LEGAL.tr = {
         "b": [
           "Her internet isteğinde olduğu gibi, aşağıda listelenen istekler cihazınızın IP adresini ve standart teknik bilgileri (isteğin zamanı ve temel istemci bilgileri gibi) isteği alan sunucuya zorunlu olarak açığa çıkarır. Uygulama aşağıdakileri gönderir:",
           [
-            "İçerik güncellemeleri: uygulama, antrenman ve egzersiz kütüphanesi güncellemelerini içerik dağıtım sunucularımızdan indirir. Bu sürüm kontrolü istekleri yalnızca içerik sürüm numaralarını içerir ve hiçbir kişisel veri içermez.",
-            "Yakındaki spor tesisleri: 54 ülkeyi kapsayan ve OpenStreetMap'ten türetilen tesis verileri, bir içerik dağıtım ağı (CDN) aracılığıyla sıkıştırılmış harita veri paketleri olarak sunulur. Hangi bölgesel paketin gerektiğine cihazınız yerel olarak karar verir ve tam GPS koordinatlarınız gönderilmez; ancak talep edilen bölgesel paketin adı, arama yaptığınız yaklaşık bölgeyi gösterebilir.",
+            "İçerik güncellemeleri: uygulama egzersiz, antrenman ve antrenman planı güncellemelerini, isteği içeriğin yönetildiği Google'a ileten bir Cloudflare hizmeti üzerinden indirir. Yukarıda açıklanan ve cihazınızdan yalnızca Cloudflare'in aldığı teknik veriler dışında bu istekler yalnızca içerik sürüm numaralarını ve bir uygulama tanımlayıcısını içerir.",
+            "Yakındaki spor tesisleri: 54 ülkeyi kapsayan ve OpenStreetMap'ten türetilen tesis verileri, sıkıştırılmış harita veri paketleri olarak Cloudflare'in içerik dağıtım ağı üzerinden sunulur. Hangi bölgesel paketin gerektiğini cihazınız kesin GPS koordinatlarınızı göndermeden yerel olarak belirler; ancak talep edilen bölgesel paketin adı, aradığınız yaklaşık bölgeyi gösterebilir.",
             "Harita görüntüleme: harita görüntüleri, ekranda gösterilen alan için OpenStreetMap karo sunucularından (tile.openstreetmap.org) yüklenir; bu da görüntülenen harita alanını karo sunucusuna açığa çıkarır.",
             "Tesis adresleri: seçilen bir tesisin adresini göstermek için uygulama, söz konusu tesisin koordinatlarını (kendi konumunuzu değil) ve uygulama dilinizi OpenStreetMap Foundation'a ait Nominatim coğrafi kodlama hizmetine gönderir.",
-            "Egzersiz medyası: egzersiz videoları gömülü YouTube oynatıcısı aracılığıyla oynatılır ve önizleme görselleri YouTube'dan ve diğer görsel barındırma hizmetlerinden yüklenir. Bir video oynattığınızda Google/YouTube bilgileri kendi gizlilik politikasına göre işleyebilir.",
+            "Egzersiz medyası: videosu olan bir egzersizi açtığınızda, videoyu oynatmasanız bile yerleşik YouTube oynatıcısı ve önizleme görseli Google'ın sunucularından (youtube.com, img.youtube.com) yüklenir. Bu, IP adresinizi ve cihaz bilgilerinizi, kendi gizlilik politikası çerçevesinde tanımlayıcı yerleştirebilecek veya okuyabilecek olan Google/YouTube'a (Google Ireland Limited / Google LLC) açıklar. Bazı egzersiz görselleri, egzersiz kütüphanesinde belirtilen başka görsel sunucularından da yüklenebilir.",
             "Reklamcılık ve gelecekteki bir sürümde etkinleştirilmesi halinde abonelikler: bkz. 6. ve 7. bölümler."
           ],
+          "Çoğu çevrimiçi hizmette olduğu gibi Cloudflare (bu istekleri doğrudan cihazınızdan alır) ve Google (yalnızca Cloudflare tarafından iletilen içerik isteklerini alır), içeriği sunmak ve hizmeti kötüye kullanıma karşı korumak için aldıkları isteklerin teknik verilerini işler ve bunları kendi gizlilik politikaları çerçevesinde standart sunucu ve güvenlik kayıtlarında sınırlı bir süre saklayabilir. Geliştirici bu bilgileri yalnızca hizmeti işletmek ve güvenliğini sağlamak için kullanır; sizi tanımlamak veya profil oluşturmak için kullanmaz.",
           "Aşağıdaki işlemler yalnızca sizin başlatmanız halinde gerçekleşir ve başka bir uygulamaya devredilir: yol tarifi açmak, varış noktasını Apple Haritalar'a veya Google Haritalar'a iletir; planlanmış bir antrenmanı takviminize eklemek, iOS'ta sistem takvim düzenleyicisini veya Android'de Google Takvim'i açar; geri bildirim veya hata raporu göndermek, önceden doldurulmuş bir mesajla kendi e-posta uygulamanızı açar (bkz. 9. bölüm)."
         ]
       },
       "ads": {
         "h": "6. Reklamcılık ve onay",
         "b": [
-          "{{app}} uygulamasının ücretsiz sürümü reklam gösterir. Reklamlar isteğe bağlı ödüllü reklamlar (örneğin istatistik ekranının kilidini 24 saatliğine açmak için) ve ara sıra gösterilen tam ekran reklamlar (örneğin yol tarifi açılırken veya bazı antrenmanlar tamamlandıktan sonra) şeklinde görünür. Reklamlar Google AdMob (Google Ireland Limited / Google LLC) tarafından sunulur.",
+          "{{app}} uygulamasının ücretsiz sürümü reklam gösterir: istatistik ekranının veya Yakındaki Yerler'in kilidini her biri için 24 saatliğine açan ödüllü reklamlar ve bazı antrenmanlar tamamlandıktan sonra ara sıra gösterilen tam ekran reklamlar. Reklamlar Google AdMob (Google Ireland Limited / Google LLC) tarafından sunulur.",
           "Google kendi sorumluluğu altında hareket eder ve reklamları sunmak, ölçmek, izin verilen durumlarda kişiselleştirmek ve dolandırıcılığı önlemek amacıyla IP adresi, reklam kimliği (Android'de Google reklam kimliği), cihaz ve işletim sistemi bilgileri, uygulama ve reklam etkileşim verileri, IP adresinden türetilen yaklaşık konum ve tanılama verileri gibi cihaz ve kullanım bilgilerini toplayabilir ve işleyebilir.",
-          "AEA, Birleşik Krallık ve İsviçre'de onay: herhangi bir reklam talep edilmeden önce uygulama, onayın gerekli olup olmadığını belirlemek için IAB Transparency and Consent Framework kapsamında sertifikalı bir onay yönetim çözümü olan Google User Messaging Platform (UMP) hizmetini kullanır. Onay gerekliyse bir onay mesajı görüntülenir ve reklamlar yalnızca tercihlerinize uygun olarak talep edilir; kişiselleştirilmiş reklamlara onay vermezseniz Google kişiselleştirilmemiş veya sınırlı reklamlar sunabilir. Bu bölgelerin dışında, yasalarca gerekli olmadıkça onay mesajı gösterilmez.",
+          "Onay: herhangi bir reklam talep edilmeden önce uygulama, onayınızın gerekli olup olmadığını belirlemek amacıyla IAB Transparency and Consent Framework kapsamında sertifikalı bir onay yönetim çözümü olan Google User Messaging Platform (UMP) hizmetini kullanır. Bu kontrol her zaman çalışır; cihazınızın dil veya bölge ayarları nedeniyle atlanmaz. Onayın gerekli olduğu yerlerde (şu anda özellikle AEA, Birleşik Krallık ve İsviçre) bir onay mesajı görüntülenir ve reklamlar yalnızca tercihlerinize uygun olarak talep edilir; kişiselleştirilmiş reklamlara onay vermezseniz Google kişiselleştirilmemiş veya sınırlı reklamlar sunabilir, tercihleriniz hiçbir reklam talebine izin vermiyorsa hiç reklam talep edilmez. Diğer yerlerde, yasalarca gerekli olmadıkça onay mesajı gösterilmez. Onay vermezseniz size reklam gösterilmez; bu durumda istatistikler ve Yakındaki Yerler FIWO Coffee aboneliğiyle kullanılabilir kalır (aşağıya bakın), antrenmanlar, egzersiz kütüphanesi ve antrenman geçmişiniz ise her zaman ücretsizdir. Cihazınızın bölgesi Türkiye olarak ayarlıysa uygulama Google'dan yalnızca kişiselleştirilmemiş reklamlar talep eder; bu nedenle kişiselleştirilmiş (davranışsal) reklamlar için onayınız gerekmez. Google, reklamları sunmak ve ölçmek ile dolandırıcılığı önlemek için IP adresi gibi sınırlı verileri yine de kullanabilir.",
           "{{app}}, Apple'ın App Tracking Transparency (Uygulama İzleme Şeffaflığı) istemini göstermez ve iOS reklam tanımlayıcısına (IDFA) erişim talep etmez.",
-          "Tercihlerinizi nasıl değiştirebilirsiniz: reklam kimliğinizi sıfırlayabilir veya cihaz ayarlarınızdan reklam kişiselleştirmesini devre dışı bırakabilirsiniz (Android: Ayarlar > Google > Reklamlar veya Gizlilik > Reklamlar; iOS: Ayarlar > Gizlilik ve Güvenlik > Apple Reklamları). UMP onay mesajında verdiğiniz bir onay kararını değiştirmek için uygulamanın verilerini temizleyebilir veya uygulamayı yeniden yükleyebilirsiniz; bunun ardından gerekli olduğu durumlarda onay mesajı yeniden gösterilir. Ayrıca {{email}} adresinden bizimle iletişime geçebilirsiniz. Bu, onayınızı doğrudan uygulama içinden görüntüleyip değiştirebileceğiniz bir gizlilik seçenekleri ayarı sunulana kadar geçerli olan geçici bir düzenlemedir.",
+          "Tercihlerinizi nasıl değiştirebilirsiniz: reklam kimliğinizi sıfırlayabilir veya cihaz ayarlarınızdan reklam kişiselleştirmesini devre dışı bırakabilirsiniz (Android: Ayarlar > Google > Reklamlar veya Gizlilik > Reklamlar; iOS: Ayarlar > Gizlilik ve Güvenlik > Apple Reklamları). Bölgenizde onay gerekiyorsa, uygulamanın Profil ekranındaki Gizlilik Seçenekleri ayarından onayınızı istediğiniz zaman görüntüleyebilir veya değiştirebilirsiniz. Ayrıca {{email}} adresinden bizimle iletişime geçebilirsiniz.",
+          "İstatistikler ve Yakındaki Yerler: bu iki özelliğin kilidi ya etkin bir FIWO Coffee aboneliğiyle ya da her biri için 24 saatliğine, ödüllü bir reklam sonuna kadar izlenerek (gerekli olduğu yerlerde reklamlara onay verdikten sonra) açılır. Ödüllü reklamı bitmeden kapatırsanız özellik kilitli kalır. Örneğin reklamlara onay vermediğiniz, çevrimdışı olduğunuz veya uygun reklam bulunmadığı için hiç reklam gösterilemiyorsa, uygulama bunun yerine FIWO Coffee sunar; ücretsiz erişim süresi yoktur. Antrenmanlar, egzersiz kütüphanesi ve antrenman geçmişiniz hiçbir zaman kilitlenmez.",
+          "Bölgeye özgü sağlayıcılar: uygulama, reklam için Yandex Mobile Ads (YANDEX LLC) ve ödemeler için RuStore kullanacak, Rusya'ya yönelik olası bir gelecek sürüm için hazırlıklar içerir. Bu sağlayıcılar şu anda uygulamanın hiçbir sürümünde etkin değildir ve onlara hiçbir veri gönderilmez. Cihazınızın dil veya bölge ayarları tek başına uygulamayı hiçbir zaman bu sağlayıcılara geçirmez. Etkinleştirilmeden önce bu politika güncellenecek ve yukarıda açıklanan onay kontrolü onlar için de geçerli olacaktır.",
           "Daha fazla bilgi: Google'ın iş ortağı uygulamalardan elde edilen verileri nasıl kullandığına ilişkin politikası (https://policies.google.com/technologies/partner-sites)."
         ]
       },
       "subscriptions": {
         "h": "7. Uygulama içi satın alımlar ve abonelikler",
         "b": [
-          "Bu politikanın yürürlüğe girdiği tarih itibarıyla {{app}} abonelik veya başka uygulama içi satın alım satmamaktadır; bu işlev uygulamada devre dışıdır. Gelecekteki bir sürüm isteğe bağlı, reklamsız bir abonelik sunabilir. Böyle bir durumda aşağıdakiler geçerlidir:",
+          "{{app}}, reklamları kaldıran ve istatistiklerle Yakındaki Yerler'in kilidini açan, otomatik yenilenen isteğe bağlı bir abonelik olan FIWO Coffee'yi sunar. Aşağıdakiler geçerlidir:",
           [
-            "Ödemeler yalnızca Apple (App Store) veya Google (Google Play) tarafından işlenir. Geliştirici, ödeme kartı bilgilerinizi hiçbir zaman almaz veya saklamaz.",
-            "Abonelik durumu RevenueCat, Inc. aracılığıyla yönetilir. RevenueCat; hakları doğrulamak ve satın alımları geri yüklemek amacıyla uygulama için oluşturulan anonim bir kullanıcı tanımlayıcısını, mağazadan gelen satın alma ve işlem bilgilerini ve temel cihaz ve uygulama bilgilerini alır.",
-            "Abonelik durumunuz bu hizmetler aracılığıyla kontrol edilir ve uygulama tarafından cihazınızda kalıcı olarak saklanmaz.",
-            "İptal, iade ve faturalandırma ile ilgili sorular ilgili mağaza tarafından kendi koşulları çerçevesinde ele alınır."
+            "Ödemeler yalnızca kullandığınız uygulama mağazası tarafından işlenir: Apple (App Store), Google (Google Play) veya Rusya'ya yönelik olası bir gelecek sürümde RuStore. Geliştirici ödeme kartı bilgilerinizi hiçbir zaman almaz veya saklamaz.",
+            "Abonelik durumu RevenueCat, Inc. aracılığıyla yönetilir. {{app}} uygulamasında kullanıcı hesabı bulunmadığından RevenueCat; hakları doğrulamak ve satın alımları geri yüklemek amacıyla kurulumunuz için oluşturulan anonim bir tanımlayıcıyı (adınızı veya e-posta adresinizi değil), mağazadan gelen satın alma ve işlem bilgilerini ve temel cihaz ve uygulama bilgilerini alır.",
+            "{{app}} abonelik durumunuzu kendisi kalıcı olarak saklamaz; durum bu hizmetler üzerinden kontrol edilir. Uygulamaya yerleşik abonelik bileşeni, örneğin uygulamanın çevrimdışıyken de çalışabilmesi için son durumun geçici bir yerel kopyasını tutabilir.",
+            "Yeni cihaz veya yeniden yükleme: uygulamayı yeniden yüklediğinizde veya cihaz değiştirdiğinizde anonim tanımlayıcı değişir. Mevcut bir aboneliği geri almak için satın alma sırasında kullandığınız App Store, Google Play (veya RuStore) hesabının aynısını kullanın ve uygulamada Satın Alımları Geri Yükle'ye dokunun. Geri yükleme yaptığınızda RevenueCat, mağaza satın alımını o kurulumun yeni anonim tanımlayıcısıyla ilişkilendirir.",
+            "İptal ve iade işlemleri ilgili mağaza üzerinden yürütülür (bkz. Kullanım Koşulları 9. bölüm)."
           ]
         ]
       },
@@ -122,31 +129,34 @@ window.FIWO_LEGAL.tr = {
         ]
       },
       "legalBases": {
-        "h": "10. Hukuki dayanaklar (AEA / Birleşik Krallık)",
+        "h": "10. Hukuki dayanaklar (AEA / Birleşik Krallık / Türkiye)",
         "b": [
           "GDPR veya UK GDPR'ın uygulandığı durumlarda, yukarıda açıklanan işleme faaliyetleri aşağıdaki dayanaklara dayanır:",
           [
             "Sözleşmenin ifası (md. 6(1)(b) GDPR): içerik ve tesis verilerinin indirilmesi gibi kullandığınız uygulama işlevlerinin sağlanması;",
             "Meşru menfaatler (md. 6(1)(f) GDPR): menfaatlerinizin bu menfaatlerden üstün gelmediği durumlarda uygulamanın işletilmesi, güvenliğinin sağlanması ve geliştirilmesi ile ücretsiz, reklam destekli bir sürümün sunulması;",
-            "Rıza (md. 6(1)(a) GDPR ve geçerli e-gizlilik kuralları): UMP onay mesajı aracılığıyla alınan, kişiselleştirilmiş reklamcılık ve reklamcılık amacıyla cihazınızda bilgi saklanması veya bu bilgilere erişilmesi ile konum gibi isteğe bağlı cihaz izinleri. Rızanızı, geri çekmeden önceki işlemenin hukuka uygunluğunu etkilemeksizin dilediğiniz zaman geri çekebilirsiniz;",
+            "Rıza (GDPR m. 6(1)(a) ve uygulanabilir e-gizlilik kuralları): UMP onay mesajı aracılığıyla alınan, kişiselleştirilmiş reklamcılık ve reklam amacıyla cihazınızda bilgi depolanması veya bu bilgilere erişilmesi. Rızanızı, geri çekmeden önceki işlemenin hukuka uygunluğunu etkilemeksizin dilediğiniz zaman geri çekebilirsiniz. Konum gibi cihaz izinleri işletim sisteminiz tarafından istenir; ilgili veriler yalnızca cihazınızda işlenir;",
             "Uygulanabildiği durumlarda hukuki yükümlülükler (md. 6(1)(c) GDPR)."
-          ]
+          ],
+          "KVKK'nın uygulandığı durumlarda kişisel verileriniz, bu politikada açıklanan amaçlarla, uygulama ve 5 ila 7. bölümlerde açıklanan hizmetler aracılığıyla elektronik ortamda otomatik yollarla toplanmaktadır. Verileriniz, KVKK'nın 5. maddesinin ikinci fıkrasında yer alan hukuki sebeplere dayanılarak işlenir: işlemenin bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması (uygulama işlevlerinin sunulması) ya da temel hak ve özgürlüklerinize zarar vermemek kaydıyla veri sorumlusunun meşru menfaatleri için zorunlu olması (uygulamanın işletilmesi, güvenliğinin sağlanması ve reklamla finanse edilmesi). Cihaz bölgesi Türkiye olan kullanıcılara varsayılan olarak yalnızca kişiselleştirilmemiş reklamlar gösterilir (bkz. 6. bölüm); bu nedenle kişisel profile dayalı reklamcılık yapılmaz ve bunun için açık rıza istenmez. Başka bir işleme için açık rıza gerekirse rızanız bu politikadan ayrı olarak alınır ve dilediğiniz zaman geri alınabilir."
         ]
       },
       "transfers": {
         "h": "11. Uluslararası aktarımlar",
         "b": [
-          "Bu politikada belirtilen üçüncü taraf sağlayıcılar (Google, Cloudflare, OpenStreetMap Foundation ve RevenueCat gibi) verileri AEA, Birleşik Krallık ve İsviçre dışındaki ülkeler de dahil olmak üzere kendi ülkeniz dışındaki ülkelerde işleyebilir. Gerekli olduğu durumlarda bu aktarımlar, sağlayıcıların kendi belgelerinde açıklandığı şekilde, yeterlilik kararları veya Avrupa Komisyonu'nun Standart Sözleşme Maddeleri gibi uygun güvencelere dayanır."
+          "Bu politikada adı geçen üçüncü taraf sağlayıcılar (Google, Cloudflare, OpenStreetMap Vakfı ve RevenueCat gibi) verileri kendi ülkeniz dışındaki ülkelerde, özellikle Amerika Birleşik Devletleri, Avrupa Birliği ve Birleşik Krallık'ta işleyebilir. GDPR veya UK GDPR'ın uygulandığı durumlarda bu aktarımlar, sağlayıcıların kendi belgelerinde açıklandığı şekilde yeterlilik kararları veya Avrupa Komisyonu'nun Standart Sözleşme Maddeleri gibi uygun güvencelere dayanır.",
+          "Türkiye'deki kullanıcılar için: 5 ila 7. bölümlerde sayılan hizmetler yurt dışında (özellikle Amerika Birleşik Devletleri, Avrupa Birliği ve Birleşik Krallık'ta) yerleşik sağlayıcılar tarafından sunulmaktadır. Verilerin cihazınızdan doğrudan bağımsız veri sorumlusu sıfatıyla hareket eden sağlayıcılara (örneğin reklam ve YouTube için Google veya OpenStreetMap Vakfı) gönderildiği hallerde aktarımdan bu sağlayıcılar kendi koşulları çerçevesinde sorumludur. Veri sorumlusu sıfatıyla yurt dışına kişisel veri aktardığımız hallerde bunu yalnızca KVKK'nın 9. maddesine uygun olarak; yeterlilik kararına, uygun güvencelere (imzalanmasından itibaren beş iş günü içinde Kişisel Verileri Koruma Kurumuna bildirilen standart sözleşme gibi) veya arızi aktarımlar için 9. maddenin altıncı fıkrasındaki istisnalardan birine dayanarak yaparız.",
+          "6. bölümde belirtilen bölgeye özgü sağlayıcılar gelecekteki bir sürümde etkinleştirilirse veriler Rusya'da da işlenebilir; bu durumdan önce bu politika güncellenecektir."
         ]
       },
       "retention": {
         "h": "12. Saklama süresi",
         "b": [
-          "Cihazınızda saklanan veriler, siz bunları uygulamada silene veya uygulamayı kaldırana kadar orada kalır. Geliştirici bu verilerin kopyalarını tutmaz. Destek e-postaları yalnızca talebinizin işlenmesi için gerekli olduğu süre boyunca saklanır. Üçüncü taraf sağlayıcılar tarafından işlenen veriler, bu sağlayıcıların kendi politikalarına göre saklanır."
+          "Cihazınızda saklanan veriler, siz bunları uygulamada silene veya uygulamayı kaldırana kadar orada kalır. Geliştirici bu verilerin kopyalarını tutmaz. Destek e-postaları yalnızca talebinizin işlenmesi için gerekli olduğu süre boyunca saklanır. Üçüncü taraf sağlayıcılar tarafından işlenen veriler, bu sağlayıcıların kendi politikalarına göre saklanır. Cloudflare ve Google gibi altyapı sağlayıcılarının teknik istek kayıtları yalnızca kendi politikalarında belirtilen sınırlı süreler boyunca saklanır."
         ]
       },
       "gdprRights": {
-        "h": "13. AEA, Birleşik Krallık ve İsviçre'deki haklarınız",
+        "h": "13. Haklarınız (AEA, Birleşik Krallık, İsviçre ve Türkiye)",
         "b": [
           "Yürürlükteki mevzuatın koşullarına tabi olarak aşağıdaki haklara sahipsiniz:",
           [
@@ -154,12 +164,13 @@ window.FIWO_LEGAL.tr = {
             "yanlış verilerin düzeltilmesini isteme;",
             "verilerinizin silinmesini isteme;",
             "işlemenin kısıtlanmasını isteme;",
-            "veri taşınabilirliği;",
+            "verilerinizi yapılandırılmış, yaygın olarak kullanılan ve makine tarafından okunabilir bir biçimde alma (veri taşınabilirliği);",
             "profilleme dahil olmak üzere meşru menfaatlere dayanan işlemeye itiraz etme;",
             "rızanızı dilediğiniz zaman geri çekme;",
             "özellikle mutat meskeninizin, işyerinizin veya iddia edilen ihlalin gerçekleştiği yerin bulunduğu ülkedeki bir veri koruma denetim makamına şikâyette bulunma."
           ],
-          "Uygulama verileriniz cihazınızda kaldığından bu hakların çoğunu doğrudan uygulamada kullanabilirsiniz (görüntüleme, düzenleme, sıfırlama veya silme). Diğer tüm talepler için {{email}} adresinden bizimle iletişime geçin. Reklam veya mağaza sağlayıcıları tarafından işlenen veriler için bu sağlayıcılarla doğrudan da iletişime geçebilirsiniz. Hakkınızda hukuki sonuç doğuran veya sizi benzer şekilde önemli ölçüde etkileyen, profil oluşturma dahil yalnızca otomatik işlemeye dayalı kararlar vermeyiz."
+          "Uygulama verileriniz cihazınızda kaldığından bu hakların çoğunu doğrudan uygulamada kullanabilirsiniz (görüntüleme, düzenleme, sıfırlama veya silme). Diğer tüm talepler için {{email}} adresinden bizimle iletişime geçin. Reklam veya mağaza sağlayıcıları tarafından işlenen veriler için bu sağlayıcılarla doğrudan da iletişime geçebilirsiniz. Hakkınızda hukuki sonuç doğuran veya sizi benzer şekilde önemli ölçüde etkileyen, profil oluşturma dahil yalnızca otomatik işlemeye dayalı kararlar vermeyiz.",
+          "Türkiye'de bulunuyorsanız KVKK'nın 11. maddesinde sayılan haklara sahipsiniz: kişisel verilerinizin işlenip işlenmediğini öğrenme ve işlenmişse buna ilişkin bilgi talep etme; işlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme; yurt içinde veya yurt dışında kişisel verilerinizin aktarıldığı üçüncü kişileri bilme; eksik veya yanlış işlenmiş verilerin düzeltilmesini ve silinmesini veya yok edilmesini ve bu işlemlerin üçüncü kişilere bildirilmesini isteme; münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme ve kanuna aykırı işleme sebebiyle zarara uğramanız halinde zararın giderilmesini talep etme. Bu haklarınızı kullanmak için talebinizi Türkçe olarak {{email}} adresine veya yazılı olarak {{address}} adresine iletebilirsiniz. Başvurunuzda adınızı ve soyadınızı, Türkiye Cumhuriyeti vatandaşıysanız T.C. kimlik numaranızı, yabancıysanız uyruğunuzu ve pasaport ya da kimlik numaranızı, tebligata esas adresinizi veya e-posta adresinizi ve talep konunuzu belirtiniz. Kimliğinizi doğrulamak amacıyla sizden ek bilgi isteyebiliriz. Talebiniz, niteliğine göre en kısa sürede ve en geç otuz gün içinde ücretsiz olarak sonuçlandırılır; işlemin ayrıca bir maliyet gerektirmesi halinde Kişisel Verileri Koruma Kurulunca belirlenen tarifedeki ücret alınabilir. Başvurunuzun reddedilmesi, verilen cevabın yetersiz bulunması veya süresinde cevap verilmemesi halinde, cevabı öğrendiğiniz tarihten itibaren otuz gün ve her halde başvuru tarihinden itibaren altmış gün içinde Kişisel Verileri Koruma Kuruluna şikâyette bulunabilirsiniz."
         ]
       },
       "ccpa": {
@@ -185,19 +196,19 @@ window.FIWO_LEGAL.tr = {
       "changes": {
         "h": "17. Bu politikadaki değişiklikler",
         "b": [
-          "Uygulama veya yasal gereklilikler değiştiğinde bu politikayı güncelleyebiliriz. Güncel sürüm, yürürlük tarihiyle birlikte her zaman bu sayfada yer alır. Değişiklikler önemli nitelikteyse, uygun olduğu durumlarda sizi uygulama içinde veya mağaza sayfası aracılığıyla bilgilendiririz."
+          "Uygulama veya yasal gereklilikler değiştiğinde bu politikayı güncelleyebiliriz. Her güncelleme, güncellenmiş yürürlük tarihiyle birlikte bu sayfada yayımlanır; bu nedenle sayfayı zaman zaman kontrol etmenizi öneririz."
         ]
       },
       "contact": {
         "h": "18. İletişim",
         "b": [
-          "Bu politika veya verilerinizle ilgili her türlü soru için {{email}} adresinden {{controller}} ile iletişime geçin."
+          "Bu politika veya verilerinizle ilgili her türlü soru için {{email}} adresinden veya {{phone}} numaralı telefondan {{controller}} ile iletişime geçin. Posta adresi: {{address}}."
         ]
       },
       "language": {
         "h": "19. Geçerli dil",
         "b": [
-          "Bu politika birkaç dilde sunulmaktadır. İngilizce sürüm ile bir çeviri arasında herhangi bir farklılık veya tutarsızlık olması halinde İngilizce sürüm esas alınır ve hukuken bağlayıcıdır."
+          "Bu politika birkaç dilde sunulmaktadır. İngilizce sürüm ile bir çeviri arasında herhangi bir farklılık veya tutarsızlık olması halinde İngilizce sürüm esas alınır ve hukuken bağlayıcıdır. Türkiye'deki kullanıcılar bakımından, KVKK ve Türk tüketici mevzuatı uyarınca verilmesi gereken bilgilendirmelerde Türkçe metin esas alınır."
         ]
       }
     }
@@ -209,7 +220,7 @@ window.FIWO_LEGAL.tr = {
       "provider": {
         "h": "1. Sağlayıcı",
         "b": [
-          "{{app}}, bireysel bir geliştirici olan {{controller}} (“biz”, “bize”) tarafından sağlanmaktadır. İletişim: {{email}}."
+          "{{app}}, adresi {{address}} olan bireysel geliştirici {{controller}} (“biz”, “bize”) tarafından sağlanmaktadır. İletişim: {{email}} veya {{phone}} numaralı telefon."
         ]
       },
       "eligibility": {
@@ -240,7 +251,8 @@ window.FIWO_LEGAL.tr = {
       "data": {
         "h": "5. Verileriniz ve yedeklemeler",
         "b": [
-          "Profiliniz, antrenmanlarınız ve geçmişiniz yalnızca cihazınızda saklanır (bkz. Gizlilik Politikası). Bu verilerin bir kopyasını tutmayız ve silme, cihaz kaybı, uygulamanın yeniden yüklenmesi veya benzeri olaylar nedeniyle kaybolan verileri geri yükleyemeyiz. Cihaz yedeklemelerinizden siz sorumlusunuz."
+          "Profiliniz, antrenmanlarınız ve geçmişiniz yalnızca cihazınızda saklanır (bkz. Gizlilik Politikası). Bu verilerin bir kopyasını tutmayız ve silme, cihaz kaybı, uygulamanın yeniden yüklenmesi veya benzeri olaylar nedeniyle kaybolan verileri geri yükleyemeyiz. Cihaz yedeklemelerinizden siz sorumlusunuz.",
+          "Bu durum FIWO Coffee için geçerli değildir: mevcut bir abonelik, aynı mağaza hesabıyla Satın Alımları Geri Yükle'ye dokunularak yeni bir cihazda veya uygulama yeniden yüklendikten sonra geri yüklenebilir (bkz. 9. bölüm)."
         ]
       },
       "facilities": {
@@ -258,18 +270,21 @@ window.FIWO_LEGAL.tr = {
       "ads": {
         "h": "8. Reklamcılık",
         "b": [
-          "{{app}} uygulamasının ücretsiz sürümü, Gizlilik Politikası'nda açıklandığı şekilde reklamlarla desteklenmektedir. Bazı özelliklerin kilidi ödüllü bir reklam izlenerek geçici olarak açılabilir; ödül yalnızca reklam, reklam sağlayıcısının gerektirdiği şekilde izlendiğinde verilir. Reklamların kullanılabilirliği reklam sağlayıcısına bağlıdır ve garanti edilmez."
+          "{{app}} uygulamasının ücretsiz sürümü, Gizlilik Politikası'nda açıklandığı şekilde reklamlarla desteklenir. İstatistik ekranının ve Yakındaki Yerler'in kilidi ya etkin bir FIWO Coffee aboneliğiyle ya da her biri için 24 saatliğine, ödüllü bir reklam sonuna kadar izlenerek açılır; ödül yalnızca reklam, reklam sağlayıcısının gerektirdiği şekilde izlendiğinde verilir ve reklamı erken kapatırsanız özellik kilitli kalır. Reklamların kullanılabilirliği reklam sağlayıcısına bağlıdır ve garanti edilmez. Örneğin reklamlara onay vermediğiniz veya çevrimdışı olduğunuz için hiç reklam gösterilemiyorsa, özellik FIWO Coffee ile kullanılabilir kalır; ücretsiz erişim süresi yoktur. Antrenmanlar, egzersiz kütüphanesi ve antrenman geçmişiniz her zaman ücretsizdir."
         ]
       },
       "subscriptions": {
         "h": "9. Abonelikler (sunulması halinde)",
         "b": [
-          "Şu anda abonelik sunulmamaktadır. Gelecekteki bir sürüm isteğe bağlı ücretli bir abonelik sunarsa, uygulama mağazasının koşullarına ek olarak aşağıdakiler geçerlidir:",
+          "{{app}}, reklamları kaldıran ve istatistiklerle Yakındaki Yerler'in kilidini açan, otomatik yenilenen isteğe bağlı bir abonelik olan FIWO Coffee'yi sunar. Uygulama mağazasının koşullarına ek olarak aşağıdakiler geçerlidir:",
           [
-            "Satın alımlar Apple App Store veya Google Play hesabınız üzerinden yapılır ve faturalandırılır. Fiyatlar, abonelik süresi ve özellikleri satın alma öncesinde gösterilir.",
-            "Abonelikler, mevcut dönemin bitiminden en az 24 saat önce (veya mağazanın öngördüğü süre içinde) iptal edilmedikçe her dönemin sonunda otomatik olarak yenilenir. Aboneliklerinizi mağaza hesabı ayarlarınızdan yönetebilir ve iptal edebilirsiniz.",
-            "İadeler ilgili mağaza tarafından kendi politikaları çerçevesinde ele alınır; mağaza satın alımları için doğrudan iade yapamayız.",
-            "Uygulanabildiği durumlarda tüketicilere tanınan cayma hakları dahil olmak üzere yasal haklarınız saklıdır."
+            "Satın alımlar Apple App Store veya Google Play hesabınız (ya da Rusya'ya yönelik olası bir gelecek sürümde RuStore hesabınız) üzerinden yapılır ve faturalandırılır. Fiyatlar, abonelik süresi ve özellikleri satın almadan önce gösterilir.",
+            "Abonelikler, mevcut dönemin bitiminden en az 24 saat önce (veya mağazanın öngördüğü süre içinde) iptal edilmedikçe her dönemin sonunda otomatik olarak yenilenir.",
+            "Aboneliğinizi mağaza hesabı ayarlarınızdan dilediğiniz zaman sona erdirebilirsiniz; bu durumda yenileme durur ve ücreti ödenmiş dönemin sonuna kadar erişiminiz devam eder.",
+            "{{app}} uygulamasında kullanıcı hesabı yoktur. Mevcut bir aboneliği yeni bir cihazda veya uygulamayı yeniden yükledikten sonra kullanmak için satın almada kullanılan mağaza hesabının aynısıyla oturum açın ve uygulamada Satın Alımları Geri Yükle'ye dokunun. Abonelikler farklı mağaza hesapları arasında taşınamaz.",
+            "Türkiye'deki tüketiciler için: Mesafeli Sözleşmeler Yönetmeliği uyarınca, onayınızla ifasına başlanmış olan elektronik ortamda anında ifa edilen hizmetler ve tüketiciye anında teslim edilen gayrimaddi mallara ilişkin sözleşmelerde cayma hakkı kullanılamaz.",
+            "İade talepleri ilgili mağaza üzerinden, mağazanın politikalarına göre yapılır; {{email}} adresinden bize de ulaşabilirsiniz, mağazanın izin verdiği ölçüde yardımcı oluruz.",
+            "Uygulanabildiği durumlarda tüketicilerin cayma hakları da dahil olmak üzere yasal haklarınız saklıdır."
           ]
         ]
       },
@@ -295,7 +310,7 @@ window.FIWO_LEGAL.tr = {
       "warranty": {
         "h": "12. Erişilebilirlik ve garanti reddi",
         "b": [
-          "Uygulama “olduğu gibi” ve “mevcut olduğu şekilde” sunulmaktadır. Yasaların izin verdiği ölçüde, uygulamanın veya içeriğinin kesintisiz, hatasız, doğru veya belirli bir amaca uygun olacağına dair hiçbir garanti vermeyiz. Özellikler herhangi bir zamanda değiştirilebilir, askıya alınabilir veya sonlandırılabilir."
+          "Uygulama “olduğu gibi” ve “mevcut olduğu şekilde” sunulmaktadır. Yasaların izin verdiği ölçüde, uygulamanın veya içeriğinin kesintisiz, hatasız, doğru veya belirli bir amaca uygun olacağına dair hiçbir garanti vermeyiz. Özellikler herhangi bir zamanda değiştirilebilir, askıya alınabilir veya sonlandırılabilir. Bu durum, dijital içeriğe ilişkin yasal ayıba karşı tekeffül de dahil olmak üzere tüketici olarak sahip olduğunuz yasal hakları etkilemez."
         ]
       },
       "liability": {
@@ -319,25 +334,25 @@ window.FIWO_LEGAL.tr = {
       "changes": {
         "h": "16. Bu Koşullardaki değişiklikler",
         "b": [
-          "Uygulama veya yasal gereklilikler değiştiğinde bu Koşulları güncelleyebiliriz. Güncel sürüm, yürürlük tarihiyle birlikte bu sayfada yayımlanır. Bir değişikliğin yürürlük tarihinden sonra uygulamayı kullanmaya devam etmeniz, güncellenmiş Koşulları kabul ettiğiniz anlamına gelir; kabul etmiyorsanız lütfen uygulamayı kullanmayı bırakın."
+          "Uygulama veya yasal gereklilikler değiştiğinde bu Koşulları güncelleyebiliriz. Her güncelleme, güncellenmiş yürürlük tarihiyle birlikte bu sayfada yayımlanır. Bir güncellemeyi kabul etmiyorsanız, değişiklik sizin için geçerli hale gelmeden önce uygulamayı kullanmayı bırakabilir ve varsa aboneliğinizi iptal edebilirsiniz; yürürlük tarihinden sonra uygulamayı kullanmaya devam etmeniz güncellenmiş Koşulları kabul ettiğiniz anlamına gelir."
         ]
       },
       "law": {
         "h": "17. Uygulanacak hukuk ve uyuşmazlıklar",
         "b": [
-          "Bu Koşullar, kanunlar ihtilafı kuralları ve Milletlerarası Mal Satımına İlişkin Sözleşmeler Hakkında Birleşmiş Milletler Antlaşması hariç olmak üzere, Türkiye Cumhuriyeti hukukuna tabidir. Tüketiciyseniz, ikamet ettiğiniz ülkenin hukukunun emredici hükümlerinden de yararlanırsınız ve yürürlükteki tüketici mevzuatı uyarınca yetkili mahkemelerde dava açabilirsiniz. Bu Koşulların herhangi bir hükmünün geçersiz sayılması halinde kalan hükümler yürürlükte kalır."
+          "Bu Koşullar, kanunlar ihtilafı kuralları ve Milletlerarası Mal Satımına İlişkin Sözleşmeler Hakkında Birleşmiş Milletler Antlaşması hariç olmak üzere, Türkiye Cumhuriyeti hukukuna tabidir. Tüketiciyseniz, ikamet ettiğiniz ülkenin hukukunun emredici hükümlerinden de yararlanırsınız ve yürürlükteki tüketici mevzuatı uyarınca yetkili mahkemelerde dava açabilirsiniz. Bu Koşulların herhangi bir hükmünün geçersiz sayılması halinde kalan hükümler yürürlükte kalır. Türkiye'de yerleşik bir tüketiciyseniz, Ticaret Bakanlığınca her yıl ilan edilen parasal sınırlar dahilinde yerleşim yerinizdeki veya tüketici işleminin yapıldığı yerdeki tüketici hakem heyetine ya da tüketici mahkemesine de başvurabilirsiniz."
         ]
       },
       "contact": {
         "h": "18. İletişim",
         "b": [
-          "Bu Koşullarla ilgili sorularınız için {{email}} adresinden {{controller}} ile iletişime geçin."
+          "Bu Koşullarla ilgili sorularınız için {{email}} adresinden veya {{phone}} numaralı telefondan {{controller}} ile iletişime geçin. Posta adresi: {{address}}."
         ]
       },
       "language": {
         "h": "19. Geçerli dil",
         "b": [
-          "Bu Koşullar birkaç dilde sunulmaktadır. İngilizce sürüm ile bir çeviri arasında herhangi bir farklılık veya tutarsızlık olması halinde İngilizce sürüm esas alınır ve hukuken bağlayıcıdır."
+          "Bu Koşullar birkaç dilde sunulmaktadır. İngilizce sürüm ile bir çeviri arasında herhangi bir farklılık veya tutarsızlık olması halinde İngilizce sürüm esas alınır ve hukuken bağlayıcıdır. Türkiye'deki kullanıcılar bakımından, KVKK ve Türk tüketici mevzuatı uyarınca verilmesi gereken bilgilendirmelerde Türkçe metin esas alınır."
         ]
       }
     }

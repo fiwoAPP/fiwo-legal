@@ -13,8 +13,10 @@ window.FIWO_LEGAL.it = {
     "termsLink": "Termini di utilizzo",
     "termsDesc": "Le regole per l’utilizzo di {{app}}, comprese le disposizioni su salute e abbonamenti.",
     "effectiveLabel": "Data di entrata in vigore",
-    "effectiveDate": "dicembre 2026",
+    "effectiveDate": "8 dicembre 2026",
     "controllerLabel": "Sviluppatore e titolare del trattamento",
+    "addressLabel": "Indirizzo",
+    "phoneLabel": "Telefono",
     "contactLabel": "Contatti",
     "contents": "Indice",
     "backToHub": "Pagina legale principale",
@@ -29,8 +31,9 @@ window.FIWO_LEGAL.it = {
       "controller": {
         "h": "1. Titolare del trattamento",
         "b": [
-          "Lo sviluppatore e titolare del trattamento di {{app}} è {{controller}}, sviluppatore individuale. Per questioni relative alla privacy può contattare lo sviluppatore all’indirizzo {{email}}.",
-          "Laddove la presente informativa utilizza i termini «noi», «ci» o «lo sviluppatore», si intende {{controller}}."
+          "Lo sviluppatore e titolare del trattamento di {{app}} è {{controller}}, sviluppatore individuale, il cui indirizzo è {{address}}. Per questioni relative alla privacy può contattare lo sviluppatore all’indirizzo {{email}} o telefonicamente al numero {{phone}}.",
+          "Laddove la presente informativa utilizza i termini «noi», «ci» o «lo sviluppatore», si intende {{controller}}.",
+          "Per gli utenti in Turchia, {{controller}} è il titolare del trattamento (veri sorumlusu) ai sensi della legge turca n. 6698 sulla protezione dei dati personali (KVKK). Le informazioni richieste dalla KVKK sono riportate nella presente informativa, in particolare nelle sezioni da 4 a 13."
         ]
       },
       "scope": {
@@ -48,16 +51,16 @@ window.FIWO_LEGAL.it = {
       "localData": {
         "h": "4. Dati memorizzati esclusivamente sul Suo dispositivo",
         "b": [
-          "Le seguenti informazioni sono memorizzate localmente sul Suo dispositivo, nella memoria privata dell’app (un database locale Hive e le preferenze dell’app del sistema operativo). Non vengono caricate presso lo sviluppatore:",
+          "Le seguenti informazioni sono memorizzate localmente sul Suo dispositivo, nella memoria privata dell’app (un database locale e le preferenze dell’app del sistema operativo). Non vengono caricate presso lo sviluppatore:",
           [
             "Le informazioni del profilo che sceglie di inserire, quali nome o soprannome, fascia d’età, genere, altezza, peso corporeo attuale e obiettivo, obiettivi di fitness, obiettivo settimanale di allenamenti e sport preferiti.",
             "I Suoi allenamenti, gli allenamenti pianificati, i piani mensili, la cronologia degli allenamenti, i record personali, il registro del peso corporeo e le statistiche da essi derivate.",
             "Le impostazioni dell’app, quali lingua, tema, unità di misura, preferenze relative a promemoria e notifiche.",
             "I contenuti scaricati e le cache: la libreria di esercizi e allenamenti, i file di dati sugli impianti sportivi, le immagini e le cache relative alle mappe.",
-            "Semplici contatori di utilizzo impiegati dalle funzioni pubblicitarie (ad esempio l’ora di scadenza di uno sblocco delle statistiche di 24 ore e il numero di allenamenti completati), memorizzati nelle preferenze dell’app."
+            "Semplici contatori e orari utilizzati dalle funzioni pubblicitarie (ad esempio quando termina lo sblocco di 24 ore delle statistiche o di Luoghi vicini e il numero di allenamenti completati), nonché le scelte sulla privacy che ha effettuato nel messaggio di consenso descritto nella sezione 6."
           ],
           "Il peso corporeo, l’altezza e informazioni analoghe possono essere considerati dati relativi alla salute. Poiché tali informazioni restano sul Suo dispositivo, lo sviluppatore non vi ha accesso. L’inserimento delle informazioni del profilo è facoltativo e non è previsto da obblighi di legge o contrattuali; se non le fornisce, alcune funzioni personalizzate, come il monitoraggio degli obiettivi, potrebbero essere limitate.",
-          "Può cancellare i dati locali in qualsiasi momento tramite le opzioni di ripristino e di cancellazione della cronologia nella schermata Profilo dell’app, oppure eliminando l’app. A seconda delle impostazioni del Suo sistema operativo, i dati dell’app possono essere inclusi anche nei backup del dispositivo o nel cloud (ad esempio iCloud o i backup di Google), che sono controllati da Lei e dal fornitore della Sua piattaforma."
+          "Può cancellare i dati locali in qualsiasi momento tramite le opzioni di ripristino e di cancellazione della cronologia nella schermata Profilo dell’app, oppure eliminando l’app. A seconda delle impostazioni del Suo sistema operativo, i dati dell’app possono essere inclusi anche nei backup del dispositivo o nel cloud (ad esempio iCloud o i backup di Google), che sono controllati da Lei e dal fornitore della Sua piattaforma. Su Android l’app consente il backup automatico del sistema operativo, per cui i dati dell’app (comprese le registrazioni del peso corporeo) possono essere inclusi nel Suo backup Google se il backup è attivato nelle impostazioni del dispositivo."
         ]
       },
       "network": {
@@ -65,36 +68,40 @@ window.FIWO_LEGAL.it = {
         "b": [
           "Come qualsiasi richiesta via Internet, le richieste elencate di seguito rivelano necessariamente l’indirizzo IP del Suo dispositivo e informazioni tecniche standard (quali l’ora della richiesta e informazioni di base sul client) al server che le riceve. L’app invia quanto segue:",
           [
-            "Aggiornamenti dei contenuti: l’app scarica gli aggiornamenti della libreria di allenamenti ed esercizi dai nostri server di distribuzione dei contenuti. Tali richieste di verifica della versione contengono esclusivamente i numeri di versione dei contenuti e nessun dato personale.",
-            "Strutture sportive nelle vicinanze: i dati sulle strutture, derivati da OpenStreetMap e relativi a 54 paesi, sono forniti sotto forma di pacchetti compressi di dati cartografici tramite una rete di distribuzione dei contenuti (CDN). Il dispositivo determina localmente quale pacchetto regionale è necessario, senza inviare le coordinate GPS esatte; tuttavia, il nome del pacchetto regionale richiesto può indicare l’area approssimativa in cui si sta effettuando la ricerca.",
+            "Aggiornamenti dei contenuti: l’app scarica gli aggiornamenti di esercizi, allenamenti e piani di allenamento tramite un servizio di Cloudflare che inoltra la richiesta a Google, dove i contenuti sono gestiti. Oltre ai dati tecnici descritti sopra, che solo Cloudflare riceve dal Suo dispositivo, queste richieste contengono soltanto i numeri di versione dei contenuti e un identificativo dell’app.",
+            "Strutture sportive nelle vicinanze: i dati sulle strutture ricavati da OpenStreetMap, relativi a 54 Paesi, sono forniti come pacchetti compressi di dati cartografici tramite la rete di distribuzione dei contenuti di Cloudflare. Il Suo dispositivo determina localmente quale pacchetto regionale è necessario, senza inviare le Sue coordinate GPS esatte; il nome del pacchetto regionale richiesto può tuttavia indicare la zona approssimativa della ricerca.",
             "Visualizzazione della mappa: le immagini della mappa vengono caricate dai tile server di OpenStreetMap (tile.openstreetmap.org) per l’area mostrata sullo schermo, il che rivela al tile server l’area della mappa visualizzata.",
             "Indirizzi degli impianti: per mostrare l’indirizzo di un impianto selezionato, l’app invia le coordinate di tale impianto (non la Sua posizione) e la lingua dell’app al servizio di geocodifica Nominatim della OpenStreetMap Foundation.",
-            "Contenuti multimediali degli esercizi: i video degli esercizi sono riprodotti tramite il player YouTube incorporato e le immagini di anteprima sono caricate da YouTube e da altri servizi di hosting di immagini. Quando riproduce un video, Google/YouTube può trattare informazioni secondo la propria informativa sulla privacy.",
+            "Contenuti multimediali degli esercizi: quando apre un esercizio con un video, il player YouTube integrato e la relativa immagine di anteprima vengono caricati dai server di Google (youtube.com, img.youtube.com), anche se non avvia il video. In questo modo il Suo indirizzo IP e le informazioni sul dispositivo vengono resi noti a Google/YouTube (Google Ireland Limited / Google LLC), che può impostare o leggere identificativi secondo la propria informativa sulla privacy. Alcune immagini degli esercizi possono essere caricate anche da altri host di immagini indicati nella libreria degli esercizi.",
             "Pubblicità e, se attivati in una versione futura, abbonamenti: si vedano le sezioni 6 e 7."
           ],
+          "Come la maggior parte dei servizi online, Cloudflare (che riceve queste richieste direttamente dal Suo dispositivo) e Google (che riceve solo le richieste di contenuti inoltrate da Cloudflare) trattano i dati tecnici delle richieste che ricevono per fornire i contenuti e proteggere il servizio dagli abusi, e possono conservarli per un periodo limitato nei loro normali registri di server e di sicurezza secondo le proprie informative sulla privacy. Lo sviluppatore utilizza tali informazioni solo per gestire e proteggere il servizio e non per identificarLa o creare profili.",
           "Le seguenti azioni avvengono solo quando è Lei ad avviarle e passano il controllo a un’altra app: l’apertura delle indicazioni stradali trasmette la destinazione ad Apple Mappe (Apple Maps) o a Google Maps; l’aggiunta di un allenamento pianificato al calendario apre l’editor del calendario di sistema su iOS o Google Calendar su Android; l’invio di un feedback o di una segnalazione di bug apre la Sua app di posta elettronica con un messaggio precompilato (si veda la sezione 9)."
         ]
       },
       "ads": {
         "h": "6. Pubblicità e consenso",
         "b": [
-          "La versione gratuita di {{app}} mostra annunci pubblicitari. Gli annunci compaiono come annunci con premio facoltativi (ad esempio per sbloccare la schermata delle statistiche per 24 ore) e come occasionali annunci a schermo intero (ad esempio all’apertura delle indicazioni stradali o dopo alcuni allenamenti completati). Gli annunci sono forniti da Google AdMob (Google Ireland Limited / Google LLC).",
+          "La versione gratuita di {{app}} mostra annunci: annunci con premio, che sbloccano la schermata delle statistiche o Luoghi vicini per 24 ore ciascuno, e occasionali annunci a schermo intero dopo alcuni allenamenti completati. Gli annunci sono forniti da Google AdMob (Google Ireland Limited / Google LLC).",
           "Google agisce sotto la propria responsabilità e può raccogliere e trattare informazioni sul dispositivo e sull’utilizzo, quali indirizzo IP, identificativo pubblicitario (su Android, l’ID pubblicità di Google), informazioni sul dispositivo e sul sistema operativo, dati di interazione con l’app e con gli annunci, posizione approssimativa ricavata dall’indirizzo IP e dati diagnostici, al fine di pubblicare, misurare e, ove consentito, personalizzare gli annunci, nonché di prevenire le frodi.",
-          "Consenso nel SEE, nel Regno Unito e in Svizzera: prima di qualsiasi richiesta di annunci, l’app utilizza la User Messaging Platform (UMP) di Google, una soluzione di gestione del consenso certificata nell’ambito dell’IAB Transparency and Consent Framework, per stabilire se sia necessario il consenso. In caso affermativo, viene visualizzato un messaggio di consenso e gli annunci vengono richiesti solo in conformità alle Sue scelte; se non acconsente alla pubblicità personalizzata, Google può mostrare annunci non personalizzati o limitati. Al di fuori di tali regioni non viene mostrato alcun messaggio di consenso, salvo ove richiesto dalla legge.",
+          "Consenso: prima di richiedere qualsiasi annuncio, l’app utilizza la User Messaging Platform (UMP) di Google, una soluzione di gestione del consenso certificata nell’ambito dell’IAB Transparency and Consent Framework, per stabilire se è richiesto il Suo consenso. Questo controllo viene sempre eseguito e non viene saltato a causa delle impostazioni di lingua o di area geografica del Suo dispositivo. Dove il consenso è richiesto (attualmente in particolare nel SEE, nel Regno Unito e in Svizzera), viene mostrato un messaggio di consenso e gli annunci vengono richiesti solo in base alle Sue scelte; se non acconsente alla pubblicità personalizzata, Google può mostrare annunci non personalizzati o limitati, e se le Sue scelte non consentono alcuna richiesta di annunci, non viene richiesto alcun annuncio. Altrove non viene mostrato alcun messaggio di consenso, salvo ove richiesto dalla legge. Senza consenso non Le vengono mostrati annunci; le statistiche e Luoghi vicini restano allora disponibili con un abbonamento FIWO Coffee (vedere sotto), mentre gli allenamenti, la libreria degli esercizi e la cronologia degli allenamenti restano sempre gratuiti. Se la regione del Suo dispositivo è impostata sulla Turchia, l’app richiede a Google solo annunci non personalizzati, per cui non è necessario il Suo consenso alla pubblicità personalizzata (comportamentale); Google può comunque utilizzare dati limitati, come l’indirizzo IP, per pubblicare e misurare gli annunci e prevenire le frodi.",
           "{{app}} non mostra la richiesta App Tracking Transparency di Apple e non richiede l’accesso all’identificativo pubblicitario di iOS (IDFA).",
-          "Come modificare le Sue scelte: può reimpostare il Suo ID pubblicità o disattivare la personalizzazione degli annunci nelle impostazioni del dispositivo (Android: Impostazioni > Google > Annunci oppure Privacy > Annunci; iOS: Impostazioni > Privacy e sicurezza > Pubblicità di Apple). Per modificare una decisione di consenso espressa nel messaggio di consenso UMP, può cancellare i dati dell’app o reinstallarla, dopodiché il messaggio di consenso verrà nuovamente mostrato ove richiesto, oppure contattarci all’indirizzo {{email}}. Si tratta di una soluzione temporanea, valida fino a quando nell’app non sarà disponibile un’impostazione delle opzioni sulla privacy che consenta di visualizzare e modificare il consenso direttamente nell’app.",
+          "Come modificare le Sue scelte: può reimpostare il Suo ID pubblicità o disattivare la personalizzazione degli annunci nelle impostazioni del dispositivo (Android: Impostazioni > Google > Annunci oppure Privacy > Annunci; iOS: Impostazioni > Privacy e sicurezza > Pubblicità Apple). Se nella Sua area è richiesto il consenso, la schermata Profilo dell’app offre l’impostazione «Opzioni privacy», dove può rivedere o modificare il Suo consenso in qualsiasi momento. Può anche contattarci all’indirizzo {{email}}.",
+          "Statistiche e Luoghi vicini: queste due funzioni vengono sbloccate da un abbonamento FIWO Coffee attivo oppure, per 24 ore ciascuna, guardando fino alla fine un annuncio con premio (ove richiesto, dopo aver acconsentito alla pubblicità). Se chiude un annuncio con premio prima che termini, la funzione resta bloccata. Se non è possibile mostrare alcun annuncio, ad esempio perché non ha acconsentito alla pubblicità, è offline o non è disponibile alcun annuncio, l’app propone invece FIWO Coffee; non esiste alcuna finestra di accesso gratuita. Gli allenamenti, la libreria degli esercizi e la cronologia degli allenamenti non vengono mai bloccati.",
+          "Fornitori specifici per area geografica: l’app contiene predisposizioni per una possibile futura versione per la Russia che utilizzerebbe Yandex Mobile Ads (YANDEX LLC) per la pubblicità e RuStore per i pagamenti. Attualmente questi fornitori non sono attivi in nessuna versione dell’app e non viene loro inviato alcun dato. Le impostazioni di lingua o di area geografica del Suo dispositivo, da sole, non fanno mai passare l’app a questi fornitori. Prima della loro attivazione la presente informativa sarà aggiornata e il controllo del consenso descritto sopra si applicherà anche a loro.",
           "Ulteriori informazioni: norme di Google sull’utilizzo dei dati provenienti dalle app dei partner (https://policies.google.com/technologies/partner-sites)."
         ]
       },
       "subscriptions": {
         "h": "7. Acquisti in-app e abbonamenti",
         "b": [
-          "Alla data della presente informativa, {{app}} non vende abbonamenti né altri acquisti in-app; tale funzionalità è disattivata nell’app. Una versione futura potrebbe offrire un abbonamento facoltativo senza pubblicità. In tal caso si applica quanto segue:",
+          "{{app}} offre FIWO Coffee, un abbonamento facoltativo a rinnovo automatico che rimuove la pubblicità e sblocca le statistiche e Luoghi vicini. Si applica quanto segue:",
           [
-            "I pagamenti sono elaborati esclusivamente da Apple (App Store) o da Google (Google Play). Lo sviluppatore non riceve né conserva mai i dati della carta di pagamento.",
-            "Lo stato dell’abbonamento è gestito tramite RevenueCat, Inc. RevenueCat riceve un identificativo utente anonimo generato per l’app, le informazioni di acquisto e di transazione provenienti dallo store e informazioni di base sul dispositivo e sull’app, al fine di verificare i diritti di accesso e ripristinare gli acquisti.",
-            "Lo stato del Suo abbonamento viene verificato presso tali servizi e non viene memorizzato in modo permanente dall’app sul Suo dispositivo.",
-            "Disdette, rimborsi e questioni di fatturazione sono gestiti dal rispettivo store secondo i propri termini."
+            "I pagamenti sono elaborati esclusivamente dallo store di app che utilizza: Apple (App Store), Google (Google Play) oppure, in una possibile futura versione per la Russia, RuStore. Lo sviluppatore non riceve né conserva mai i dati della Sua carta di pagamento.",
+            "Lo stato dell’abbonamento è gestito tramite RevenueCat, Inc. Poiché {{app}} non prevede account utente, RevenueCat riceve un identificativo anonimo generato per la Sua installazione (non il Suo nome né il Suo indirizzo e-mail), le informazioni su acquisti e transazioni provenienti dallo store e informazioni di base sul dispositivo e sull’app, per verificare i diritti di accesso e ripristinare gli acquisti.",
+            "{{app}} non conserva in modo permanente lo stato del Suo abbonamento; questo viene verificato presso tali servizi. Il componente per gli abbonamenti integrato nell’app può conservare una copia locale temporanea dell’ultimo stato, ad esempio affinché l’app funzioni anche offline.",
+            "Nuovo dispositivo o reinstallazione: l’identificativo anonimo cambia quando reinstalla l’app o cambia dispositivo. Per recuperare un abbonamento esistente, utilizzi lo stesso account App Store, Google Play (o RuStore) usato per l’acquisto e tocchi «Ripristina acquisti» nell’app. Al momento del ripristino, RevenueCat collega l’acquisto effettuato nello store al nuovo identificativo anonimo di quell’installazione.",
+            "Disdette e rimborsi sono gestiti tramite lo store interessato (vedere la sezione 9 delle Condizioni d’uso)."
           ]
         ]
       },
@@ -121,44 +128,48 @@ window.FIWO_LEGAL.it = {
         ]
       },
       "legalBases": {
-        "h": "10. Basi giuridiche (SEE / Regno Unito)",
+        "h": "10. Basi giuridiche (SEE / Regno Unito / Turchia)",
         "b": [
           "Ove si applichi il Regolamento generale sulla protezione dei dati (GDPR) o lo UK GDPR, i trattamenti sopra descritti si fondano su:",
           [
             "esecuzione di un contratto (art. 6, par. 1, lett. b) GDPR): fornitura delle funzioni dell’app da Lei utilizzate, quali il download dei contenuti e dei dati sugli impianti;",
             "legittimo interesse (art. 6, par. 1, lett. f) GDPR): gestione, protezione e miglioramento dell’app e offerta di una versione gratuita finanziata dalla pubblicità, qualora i Suoi interessi non prevalgano su tali interessi;",
-            "consenso (art. 6, par. 1, lett. a) GDPR e norme applicabili in materia di e-privacy): pubblicità personalizzata e archiviazione di informazioni sul Suo dispositivo o accesso alle stesse a fini pubblicitari, come raccolto tramite il messaggio di consenso UMP, nonché autorizzazioni facoltative del dispositivo, quali la posizione. Può revocare il consenso in qualsiasi momento, senza pregiudicare la liceità del trattamento effettuato prima della revoca;",
+            "Consenso (art. 6, par. 1, lett. a) GDPR e norme applicabili in materia di e-privacy): pubblicità personalizzata e archiviazione di informazioni sul Suo dispositivo o accesso alle stesse a fini pubblicitari, come raccolto tramite il messaggio di consenso UMP. Può revocare il consenso in qualsiasi momento, senza pregiudicare la liceità del trattamento effettuato prima della revoca. Le autorizzazioni del dispositivo, come la posizione, sono richieste dal Suo sistema operativo; i relativi dati sono trattati solo sul Suo dispositivo;",
             "obblighi di legge (art. 6, par. 1, lett. c) GDPR), ove applicabile."
-          ]
+          ],
+          "Ove si applichi la KVKK turca, i dati personali sono raccolti in forma elettronica, con mezzi automatizzati, tramite l’app e i servizi descritti nelle sezioni da 5 a 7, per le finalità descritte nella presente informativa. Sono trattati sulle basi giuridiche dell’articolo 5, comma 2, della KVKK: il trattamento è direttamente connesso alla conclusione o all’esecuzione di un contratto (fornitura delle funzioni dell’app) oppure è necessario per i legittimi interessi del titolare (gestione, sicurezza e finanziamento dell’app tramite pubblicità), purché non pregiudichi i Suoi diritti e libertà fondamentali. Gli utenti la cui regione del dispositivo è la Turchia ricevono per impostazione predefinita solo annunci non personalizzati (vedere la sezione 6); non viene quindi utilizzata pubblicità basata su un profilo personale né viene richiesto un consenso esplicito a tal fine. Ove sia richiesto il consenso esplicito per qualsiasi altro trattamento, esso viene richiesto separatamente dalla presente informativa e può essere revocato in qualsiasi momento."
         ]
       },
       "transfers": {
         "h": "11. Trasferimenti internazionali",
         "b": [
-          "I fornitori terzi menzionati nella presente informativa (quali Google, Cloudflare, la OpenStreetMap Foundation e RevenueCat) possono trattare dati in paesi diversi dal Suo, anche al di fuori del SEE, del Regno Unito e della Svizzera. Ove richiesto, tali trasferimenti si basano su garanzie adeguate, quali decisioni di adeguatezza o le clausole contrattuali tipo della Commissione europea, come descritto nella documentazione dei fornitori stessi."
+          "I fornitori terzi menzionati nella presente informativa (come Google, Cloudflare, la OpenStreetMap Foundation e RevenueCat) possono trattare dati al di fuori del Suo Paese, in particolare negli Stati Uniti, nell’Unione europea e nel Regno Unito. Ove si applichi il GDPR o il GDPR del Regno Unito, tali trasferimenti si basano su garanzie adeguate, come decisioni di adeguatezza o le clausole contrattuali tipo della Commissione europea, come descritto nella documentazione dei fornitori stessi.",
+          "Per gli utenti in Turchia: i servizi elencati nelle sezioni da 5 a 7 sono forniti da fornitori stabiliti all’estero (in particolare negli Stati Uniti, nell’UE e nel Regno Unito). Quando i dati vengono inviati dal Suo dispositivo direttamente a fornitori che agiscono come titolari autonomi (come Google per la pubblicità e YouTube, o la OpenStreetMap Foundation), tali fornitori sono responsabili del trasferimento secondo le proprie condizioni. Quando trasferiamo dati personali all’estero in qualità di titolare, lo facciamo solo in conformità all’articolo 9 della KVKK: sulla base di una decisione di adeguatezza, di garanzie adeguate (come contratti tipo notificati all’Autorità per la protezione dei dati personali entro cinque giorni lavorativi dalla firma) oppure, per i trasferimenti occasionali, di una delle eccezioni dell’articolo 9, comma 6.",
+          "Se i fornitori specifici per area geografica menzionati nella sezione 6 verranno attivati in una versione futura, i dati potranno essere trattati anche in Russia; la presente informativa sarà aggiornata prima che ciò avvenga."
         ]
       },
       "retention": {
         "h": "12. Conservazione",
         "b": [
-          "I dati memorizzati sul Suo dispositivo vi restano finché non li cancella nell’app o non disinstalla l’app. Lo sviluppatore non ne conserva copie. Le e-mail di assistenza sono conservate solo per il tempo necessario a gestire la Sua richiesta. I dati trattati da fornitori terzi sono conservati secondo le rispettive politiche."
+          "I dati memorizzati sul Suo dispositivo vi restano finché non li cancella nell’app o non disinstalla l’app. Lo sviluppatore non ne conserva copie. Le e-mail di assistenza sono conservate solo per il tempo necessario a gestire la Sua richiesta. I dati trattati da fornitori terzi sono conservati secondo le rispettive politiche. I registri tecnici delle richieste dei fornitori di infrastruttura come Cloudflare e Google sono conservati solo per i periodi limitati stabiliti dalle loro informative."
         ]
       },
       "gdprRights": {
-        "h": "13. I Suoi diritti nel SEE, nel Regno Unito e in Svizzera",
+        "h": "13. I Suoi diritti (SEE, Regno Unito, Svizzera e Turchia)",
         "b": [
           "Alle condizioni previste dalla legge applicabile, Lei ha il diritto di:",
           [
-            "accedere ai dati personali che deteniamo che La riguardano;",
+            "accedere ai dati personali che La riguardano in nostro possesso;",
             "ottenere la rettifica dei dati inesatti;",
             "ottenere la cancellazione dei Suoi dati;",
             "ottenere la limitazione del trattamento;",
-            "alla portabilità dei dati;",
+            "ricevere i Suoi dati in un formato strutturato, di uso comune e leggibile da dispositivo automatico (portabilità dei dati);",
             "opporsi al trattamento basato sul legittimo interesse, compresa la profilazione;",
             "revocare il consenso in qualsiasi momento;",
             "proporre reclamo a un’autorità di controllo per la protezione dei dati, in particolare nel paese in cui risiede abitualmente, lavora oppure in cui si è verificata la presunta violazione."
           ],
-          "Poiché i dati della Sua app restano sul Suo dispositivo, può esercitare la maggior parte di tali diritti direttamente nell’app (visualizzazione, modifica, ripristino o cancellazione). Per qualsiasi altra richiesta, ci contatti all’indirizzo {{email}}. Per i dati trattati dai fornitori di pubblicità o dagli store, può anche rivolgersi direttamente a tali fornitori. Non adottiamo decisioni basate unicamente sul trattamento automatizzato, compresa la profilazione, che producano effetti giuridici che La riguardano o che incidano in modo analogo significativamente sulla Sua persona."
+          "Poiché i dati della Sua app restano sul Suo dispositivo, può esercitare la maggior parte di tali diritti direttamente nell’app (visualizzazione, modifica, ripristino o cancellazione). Per qualsiasi altra richiesta, ci contatti all’indirizzo {{email}}. Per i dati trattati dai fornitori di pubblicità o dagli store, può anche rivolgersi direttamente a tali fornitori. Non adottiamo decisioni basate unicamente sul trattamento automatizzato, compresa la profilazione, che producano effetti giuridici che La riguardano o che incidano in modo analogo significativamente sulla Sua persona.",
+          "Se si trova in Turchia, dispone dei diritti previsti dall’articolo 11 della KVKK: sapere se i Suoi dati personali sono trattati e richiedere informazioni al riguardo; conoscere la finalità del trattamento e se i dati sono utilizzati in modo conforme; conoscere i terzi a cui i Suoi dati personali sono trasferiti in Turchia o all’estero; chiedere la rettifica dei dati incompleti o inesatti e la loro cancellazione o distruzione, nonché che i terzi ne siano informati; opporsi a un risultato a Lei sfavorevole derivante esclusivamente da un’analisi automatizzata; e chiedere il risarcimento del danno causato da un trattamento illecito. Per esercitare questi diritti, invii la Sua richiesta in lingua turca a {{email}} o per iscritto a {{address}}, indicando nome e cognome, il numero di identità della Repubblica di Turchia (per i cittadini turchi) oppure la cittadinanza e il numero di passaporto o documento d’identità (per gli stranieri), l’indirizzo o l’indirizzo e-mail per le comunicazioni e l’oggetto della richiesta. Potremo chiederLe informazioni per verificare la Sua identità. Risponderemo il prima possibile e al più tardi entro 30 giorni, gratuitamente; se la risposta comporta un costo aggiuntivo, può essere addebitata una tariffa secondo il tariffario stabilito dal Consiglio per la protezione dei dati personali. Se la Sua richiesta viene respinta, la risposta è insufficiente o non rispondiamo nei termini, può presentare un reclamo al Consiglio turco per la protezione dei dati personali (Kişisel Verileri Koruma Kurulu) entro 30 giorni dalla conoscenza della nostra risposta e, in ogni caso, entro 60 giorni dalla Sua richiesta."
         ]
       },
       "ccpa": {
@@ -184,19 +195,19 @@ window.FIWO_LEGAL.it = {
       "changes": {
         "h": "17. Modifiche alla presente informativa",
         "b": [
-          "Possiamo aggiornare la presente informativa in caso di modifiche all’app o ai requisiti di legge. La versione vigente è sempre disponibile in questa pagina con la relativa data di entrata in vigore. In caso di modifiche sostanziali, La informeremo all’interno dell’app o, ove opportuno, tramite la scheda dell’app nello store."
+          "Possiamo aggiornare la presente informativa quando cambiano l’app o i requisiti di legge. Ogni aggiornamento è pubblicato in questa pagina con una data di efficacia aggiornata; La invitiamo quindi a consultarla periodicamente."
         ]
       },
       "contact": {
         "h": "18. Contatti",
         "b": [
-          "Per qualsiasi domanda sulla presente informativa o sui Suoi dati, contatti {{controller}} all’indirizzo {{email}}."
+          "Per qualsiasi domanda sulla presente informativa o sui Suoi dati, contatti {{controller}} all’indirizzo {{email}} o telefonicamente al numero {{phone}}. Indirizzo postale: {{address}}."
         ]
       },
       "language": {
         "h": "19. Lingua prevalente",
         "b": [
-          "La presente informativa è disponibile in più lingue. In caso di discrepanza o incoerenza tra la versione inglese e una traduzione, prevale la versione inglese, che è giuridicamente vincolante."
+          "La presente informativa è disponibile in più lingue. In caso di discrepanza o incoerenza tra la versione inglese e una traduzione, prevale la versione inglese, che è giuridicamente vincolante. Per gli utenti in Turchia, per le informazioni richieste dalla KVKK e dalla normativa turca a tutela dei consumatori prevale la versione in lingua turca."
         ]
       }
     }
@@ -208,7 +219,7 @@ window.FIWO_LEGAL.it = {
       "provider": {
         "h": "1. Fornitore",
         "b": [
-          "{{app}} è fornita da {{controller}}, sviluppatore individuale («noi»). Contatti: {{email}}."
+          "{{app}} è fornita da {{controller}}, sviluppatore individuale («noi»), il cui indirizzo è {{address}}. Contatti: {{email}} o telefonicamente al numero {{phone}}."
         ]
       },
       "eligibility": {
@@ -239,7 +250,8 @@ window.FIWO_LEGAL.it = {
       "data": {
         "h": "5. I Suoi dati e i backup",
         "b": [
-          "Il Suo profilo, i Suoi allenamenti e la Sua cronologia sono memorizzati esclusivamente sul Suo dispositivo (si veda l’Informativa sulla privacy). Non ne deteniamo alcuna copia e non possiamo ripristinare dati persi a seguito di cancellazione, smarrimento del dispositivo, reinstallazione dell’app o eventi analoghi. Lei è responsabile dei backup del Suo dispositivo."
+          "Il Suo profilo, i Suoi allenamenti e la Sua cronologia sono memorizzati esclusivamente sul Suo dispositivo (si veda l’Informativa sulla privacy). Non ne deteniamo alcuna copia e non possiamo ripristinare dati persi a seguito di cancellazione, smarrimento del dispositivo, reinstallazione dell’app o eventi analoghi. Lei è responsabile dei backup del Suo dispositivo.",
+          "Ciò non vale per FIWO Coffee: un abbonamento esistente può essere ripristinato su un nuovo dispositivo o dopo la reinstallazione dell’app toccando «Ripristina acquisti» con lo stesso account dello store (vedere la sezione 9)."
         ]
       },
       "facilities": {
@@ -257,18 +269,21 @@ window.FIWO_LEGAL.it = {
       "ads": {
         "h": "8. Pubblicità",
         "b": [
-          "La versione gratuita di {{app}} è finanziata dalla pubblicità, come descritto nell’Informativa sulla privacy. Alcune funzioni possono essere sbloccate temporaneamente guardando un annuncio con premio; il premio viene concesso solo quando l’annuncio è stato guardato secondo quanto richiesto dal fornitore di pubblicità. La disponibilità degli annunci dipende dal fornitore di pubblicità e non è garantita."
+          "La versione gratuita di {{app}} è sostenuta dalla pubblicità, come descritto nell’Informativa sulla privacy. La schermata delle statistiche e Luoghi vicini vengono sbloccati da un abbonamento FIWO Coffee attivo oppure, per 24 ore ciascuno, guardando fino alla fine un annuncio con premio; il premio viene concesso solo se l’annuncio è stato guardato come richiesto dal fornitore di annunci e, se lo chiude prima, la funzione resta bloccata. La disponibilità degli annunci dipende dal fornitore di annunci e non è garantita. Se non è possibile mostrare alcun annuncio, ad esempio perché non ha acconsentito alla pubblicità o è offline, la funzione resta disponibile tramite FIWO Coffee; non esiste alcuna finestra di accesso gratuita. Gli allenamenti, la libreria degli esercizi e la cronologia degli allenamenti sono sempre disponibili gratuitamente."
         ]
       },
       "subscriptions": {
         "h": "9. Abbonamenti (se offerti)",
         "b": [
-          "Attualmente non sono offerti abbonamenti. Se una versione futura offrirà un abbonamento a pagamento facoltativo, si applicherà quanto segue, in aggiunta ai termini dell’app store:",
+          "{{app}} offre FIWO Coffee, un abbonamento facoltativo a rinnovo automatico che rimuove la pubblicità e sblocca le statistiche e Luoghi vicini. Oltre alle condizioni dello store, si applica quanto segue:",
           [
-            "Gli acquisti sono effettuati e addebitati tramite l’account Apple App Store o Google Play. Prezzi, durata dell’abbonamento e relative funzionalità sono indicati prima dell’acquisto.",
-            "Gli abbonamenti si rinnovano automaticamente alla fine di ciascun periodo, salvo disdetta almeno 24 ore prima della fine del periodo in corso (o entro il termine richiesto dallo store). Può gestire e disdire gli abbonamenti nelle impostazioni del Suo account dello store.",
-            "I rimborsi sono gestiti dal rispettivo store secondo le proprie politiche; non possiamo emettere direttamente rimborsi per acquisti effettuati negli store.",
-            "Restano impregiudicati i diritti previsti dalla legge, compreso, ove applicabile, il diritto di recesso dei consumatori."
+            "Gli acquisti sono effettuati e addebitati tramite il Suo account Apple App Store o Google Play (oppure, in una possibile futura versione per la Russia, il Suo account RuStore). Prezzi, durata dell’abbonamento e funzionalità sono indicati prima dell’acquisto.",
+            "Gli abbonamenti si rinnovano automaticamente alla fine di ogni periodo, salvo disdetta almeno 24 ore prima della fine del periodo in corso (o entro il termine richiesto dallo store).",
+            "Può disdire l’abbonamento in qualsiasi momento nelle impostazioni del Suo account dello store; il rinnovo si interrompe e l’accesso prosegue fino alla fine del periodo pagato.",
+            "{{app}} non prevede account utente. Per utilizzare un abbonamento esistente su un nuovo dispositivo o dopo la reinstallazione dell’app, acceda con lo stesso account dello store usato per l’acquisto e tocchi «Ripristina acquisti» nell’app. Gli abbonamenti non possono essere trasferiti tra account dello store diversi.",
+            "Consumatori in Turchia: ai sensi del Regolamento turco sui contratti a distanza, il diritto di recesso non si applica ai servizi prestati istantaneamente in forma elettronica né ai beni immateriali consegnati istantaneamente, una volta iniziata l’esecuzione con il Suo consenso.",
+            "I rimborsi si richiedono tramite lo store interessato secondo le sue regole; può anche contattarci all’indirizzo {{email}} e La aiuteremo nella misura consentita dallo store.",
+            "Restano salvi i diritti previsti dalla legge, compreso il diritto di recesso dei consumatori ove applicabile."
           ]
         ]
       },
@@ -294,7 +309,7 @@ window.FIWO_LEGAL.it = {
       "warranty": {
         "h": "12. Disponibilità ed esclusione di garanzie",
         "b": [
-          "L’app è fornita «così com’è» e «come disponibile». Nella misura consentita dalla legge, non garantiamo che l’app o i suoi contenuti siano ininterrotti, privi di errori, accurati o idonei a uno scopo particolare. Le funzioni possono essere modificate, sospese o interrotte in qualsiasi momento."
+          "L’app è fornita «così com’è» e «come disponibile». Nella misura consentita dalla legge, non garantiamo che l’app o i suoi contenuti siano ininterrotti, privi di errori, accurati o idonei a uno scopo particolare. Le funzioni possono essere modificate, sospese o interrotte in qualsiasi momento. Ciò non pregiudica i Suoi diritti di legge in quanto consumatore, compresa la garanzia legale di conformità per i contenuti digitali."
         ]
       },
       "liability": {
@@ -318,25 +333,25 @@ window.FIWO_LEGAL.it = {
       "changes": {
         "h": "16. Modifiche ai presenti Termini",
         "b": [
-          "Possiamo aggiornare i presenti Termini in caso di modifiche all’app o ai requisiti di legge. La versione vigente è pubblicata in questa pagina con la relativa data di entrata in vigore. L’utilizzo continuato dell’app dopo la data di entrata in vigore di una modifica costituisce accettazione dei Termini aggiornati; se non li accetta, La preghiamo di smettere di utilizzare l’app."
+          "Possiamo aggiornare le presenti Condizioni quando cambiano l’app o i requisiti di legge. Ogni aggiornamento è pubblicato in questa pagina con una data di efficacia aggiornata. Se non è d’accordo con un aggiornamento, può smettere di utilizzare l’app e, se del caso, disdire l’abbonamento prima che la modifica Le si applichi; l’uso continuato dopo la data di efficacia comporta l’accettazione delle Condizioni aggiornate."
         ]
       },
       "law": {
         "h": "17. Legge applicabile e controversie",
         "b": [
-          "I presenti Termini sono disciplinati dalla legge della Repubblica di Türkiye (Türkiye Cumhuriyeti), con esclusione delle relative norme sul conflitto di leggi e della Convenzione delle Nazioni Unite sui contratti di compravendita internazionale di merci. Se Lei è un consumatore, beneficia inoltre delle disposizioni inderogabili della legge del Suo paese di residenza e può agire dinanzi ai giudici competenti ai sensi della normativa applicabile a tutela dei consumatori. Qualora una disposizione dei presenti Termini sia ritenuta invalida, le restanti disposizioni restano in vigore."
+          "I presenti Termini sono disciplinati dalla legge della Repubblica di Türkiye (Türkiye Cumhuriyeti), con esclusione delle relative norme sul conflitto di leggi e della Convenzione delle Nazioni Unite sui contratti di compravendita internazionale di merci. Se Lei è un consumatore, beneficia inoltre delle disposizioni inderogabili della legge del Suo paese di residenza e può agire dinanzi ai giudici competenti ai sensi della normativa applicabile a tutela dei consumatori. Qualora una disposizione dei presenti Termini sia ritenuta invalida, le restanti disposizioni restano in vigore. Se è un consumatore residente in Turchia, può inoltre rivolgersi alla commissione arbitrale per i consumatori (tüketici hakem heyeti) o al tribunale dei consumatori (tüketici mahkemesi) del luogo di residenza o del luogo in cui è stata conclusa l’operazione, entro i limiti di valore pubblicati ogni anno dal Ministero del Commercio."
         ]
       },
       "contact": {
         "h": "18. Contatti",
         "b": [
-          "Per domande sui presenti Termini, contatti {{controller}} all’indirizzo {{email}}."
+          "Per domande sui presenti Termini, contatti {{controller}} all’indirizzo {{email}} o telefonicamente al numero {{phone}}. Indirizzo postale: {{address}}."
         ]
       },
       "language": {
         "h": "19. Lingua prevalente",
         "b": [
-          "I presenti Termini sono disponibili in più lingue. In caso di discrepanza o incoerenza tra la versione inglese e una traduzione, prevale la versione inglese, che è giuridicamente vincolante."
+          "I presenti Termini sono disponibili in più lingue. In caso di discrepanza o incoerenza tra la versione inglese e una traduzione, prevale la versione inglese, che è giuridicamente vincolante. Per gli utenti in Turchia, per le informazioni richieste dalla KVKK e dalla normativa turca a tutela dei consumatori prevale la versione in lingua turca."
         ]
       }
     }

@@ -13,7 +13,158 @@
 <body data-page="privacy">
   <header id="site-header"><span class="brand"><span class="brand-mark" aria-hidden="true">F</span>FIWO</span></header>
   <main id="content">
-    <noscript><p>Please enable JavaScript to view this document. Bitte aktivieren Sie JavaScript. Lütfen JavaScript'i etkinleştirin.</p></noscript>
+    <!-- Static English fallback (no JavaScript); the script replaces it with the localized page. Generated from locales/en.js. -->
+    <article class="doc-body static-legal" lang="en">
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective date:</strong> 8 December 2026 &middot; <strong>Developer and data controller:</strong> Sergen ALTINÖZ &middot; <strong>Address:</strong> Saraylar Mh 464 Sk No:1 Kat:7 D:12 Merkezefendi - 20010 Türkiye (TR) &middot; <strong>Phone:</strong> <a href="tel:+908503350362">+908503350362</a> &middot; <strong>Contact:</strong> <a href="mailto:fiwoapp.support@gmail.com">fiwoapp.support@gmail.com</a></p>
+      <p>Translations are provided for convenience. In case of any discrepancy, the English version is legally binding. Other languages: <a href="privacy.html?lang=tr" lang="tr">Türkçe</a>, <a href="privacy.html?lang=ru" lang="ru">Русский</a>, <a href="privacy.html?lang=de" lang="de">Deutsch</a>, <a href="privacy.html?lang=es" lang="es">Español</a>, <a href="privacy.html?lang=fr" lang="fr">Français</a>, <a href="privacy.html?lang=it" lang="it">Italiano</a>, <a href="privacy.html?lang=pt" lang="pt">Português</a>, <a href="privacy.html?lang=pl" lang="pl">Polski</a>, <a href="privacy.html?lang=nl" lang="nl">Nederlands</a>, <a href="privacy.html?lang=uk" lang="uk">Українська</a>, <a href="privacy.html?lang=hr" lang="hr">Hrvatski</a>.</p>
+      <p>This Privacy Policy explains how the FIWO mobile application (distributed on app stores as "FIWO: Gym, Workouts &amp; Spots", hereinafter referred to as "FIWO" or "the app") handles information. FIWO is designed to be local-first: your profile, workouts and history are stored on your device, you do not need an account, and the developer does not operate a server that stores your personal data.</p>
+      <section>
+        <h2>1. Who is responsible</h2>
+        <p>The developer and data controller for FIWO is Sergen ALTINÖZ, an individual developer, whose address is Saraylar Mh 464 Sk No:1 Kat:7 D:12 Merkezefendi - 20010 Türkiye (TR). You can contact the developer about privacy matters at <a href="mailto:fiwoapp.support@gmail.com">fiwoapp.support@gmail.com</a> or by phone at <a href="tel:+908503350362">+908503350362</a>.</p>
+        <p>Where this policy refers to "we", "us" or "the developer", it means Sergen ALTINÖZ.</p>
+        <p>For users in Türkiye, Sergen ALTINÖZ is the data controller (veri sorumlusu) under the Turkish Personal Data Protection Law No. 6698 (KVKK). The information required by the KVKK is set out in this policy, in particular in sections 4 to 13.</p>
+      </section>
+      <section>
+        <h2>2. Scope</h2>
+        <p>This policy applies to the FIWO apps for iOS and Android and to the data processing they trigger. It does not apply to third-party apps, websites or services that FIWO opens or links to (for example map apps, YouTube, your e-mail app or app stores), which are governed by their own privacy policies.</p>
+      </section>
+      <section>
+        <h2>3. No account, no developer server for personal data</h2>
+        <p>FIWO has no user accounts, no sign-in and no registration. The developer does not run a backend that receives, stores or analyses your profile, workouts, body measurements or precise location. Network requests made by the app (described in section 5) only download content or are sent to the third-party services described below.</p>
+      </section>
+      <section>
+        <h2>4. Data stored only on your device</h2>
+        <p>The following information is stored locally on your device in the app's private storage (a local database and the operating system's app preferences). It is not uploaded to the developer:</p>
+        <ul>
+          <li>Profile information you choose to enter, such as a name or nickname, age range, gender, height, current and target body weight, fitness goals, weekly workout goal and favourite sports.</li>
+          <li>Your workouts, planned workouts, monthly plans, workout history, personal records, body-weight log and statistics derived from them.</li>
+          <li>App settings such as language, theme, units, reminder and notification preferences.</li>
+          <li>Downloaded content and caches: the exercise and workout library, sports facility data files, images and map-related caches.</li>
+          <li>Simple counters and times used by the advertising features (for example when the 24-hour unlock of the statistics or of Nearby Places ends, and the number of completed workouts), and the privacy choices you made in the consent message described in section 6.</li>
+        </ul>
+        <p>Body weight, height and similar information may be considered health-related data. Because this information stays on your device, the developer does not have access to it. Entering profile information is voluntary and not required by law or contract; if you do not provide it, some personalised features, such as goal tracking, may be limited.</p>
+        <p>You can delete local data at any time using the reset and clear-history options in the app's Profile screen, or by deleting the app. Depending on your operating system settings, app data may also be included in your device or cloud backups (for example iCloud or Google backups), which are controlled by you and your platform provider. On Android, the app allows the operating system's automatic backup, so your app data (including body-weight entries) may be included in your Google backup if backup is turned on in your device settings.</p>
+      </section>
+      <section>
+        <h2>5. Network requests and third-party services</h2>
+        <p>Like any internet request, the requests listed below necessarily reveal your device's IP address and standard technical information (such as the time of the request and basic client information) to the server that receives them. The app sends the following:</p>
+        <ul>
+          <li>Content updates: the app downloads exercise, workout and training-plan updates through a Cloudflare service, which forwards the request to Google, where the content is maintained. Apart from the technical data described above, which only Cloudflare receives from your device, these requests contain only content version numbers and an app identifier.</li>
+          <li>Nearby sports facilities: facility data derived from OpenStreetMap, covering 54 countries, is delivered as compressed map data packages through Cloudflare's content delivery network. Your device determines locally which regional package is needed, without sending your exact GPS coordinates; however, the name of the requested regional package may indicate the approximate area you are searching.</li>
+          <li>Map display: map images are loaded from the OpenStreetMap tile servers (tile.openstreetmap.org) for the area shown on the screen, which reveals the displayed map area to the tile server.</li>
+          <li>Facility addresses: to show the address of a selected facility, the app sends that facility's coordinates (not your own position) and your app language to the Nominatim geocoding service of the OpenStreetMap Foundation.</li>
+          <li>Exercise media: when you open an exercise that has a video, the embedded YouTube player and its preview image are loaded from Google's servers (youtube.com, img.youtube.com), even if you do not play the video. This reveals your IP address and device information to Google/YouTube (Google Ireland Limited / Google LLC), which may set or read identifiers under its own privacy policy. Some exercise images may also be loaded from other image hosts referenced in the exercise library.</li>
+          <li>Advertising and, if enabled in a future version, subscriptions: see sections 6 and 7.</li>
+        </ul>
+        <p>Like most online services, Cloudflare (which receives these requests directly from your device) and Google (which only receives the content requests forwarded by Cloudflare) process the technical data of the requests they receive to deliver the content and to protect the service against abuse, and may keep it for a limited time in their standard server and security logs under their own privacy policies. The developer uses such information only to operate and secure the service and does not use it to identify you or to build profiles.</p>
+        <p>The following actions only happen when you start them, and hand over to another app: opening directions passes the destination to Apple Maps or Google Maps; adding a planned workout to your calendar opens the system calendar editor on iOS or Google Calendar on Android; sending feedback or a bug report opens your own e-mail app with a pre-filled message (see section 9).</p>
+      </section>
+      <section>
+        <h2>6. Advertising and consent</h2>
+        <p>The free version of FIWO shows advertisements: rewarded ads, which unlock the statistics screen or Nearby Places for 24 hours each, and occasional full-screen ads after some completed workouts. Ads are served by Google AdMob (Google Ireland Limited / Google LLC).</p>
+        <p>Google acts under its own responsibility and may collect and process device and usage information such as IP address, the advertising identifier (on Android, the Google advertising ID), device and operating system information, app interaction and ad interaction data, approximate location derived from the IP address, and diagnostic data, in order to deliver, measure and, where permitted, personalise ads and to prevent fraud.</p>
+        <p>Consent: before any ad is requested, the app uses Google's User Messaging Platform (UMP), a consent management solution certified under the IAB Transparency and Consent Framework, to determine whether your consent is required. This check always runs; it is not skipped because of your device's language or region settings. Where consent is required (currently in particular in the EEA, the United Kingdom and Switzerland), a consent message is displayed and ads are only requested according to your choices; if you do not consent to personalised advertising, Google may serve non-personalised or limited ads, and if your choices do not allow any ad requests, no ads are requested at all. Elsewhere, no consent message is shown unless required by law. Without consent, no ads are shown to you; the statistics and Nearby Places then remain available with a FIWO Coffee subscription (see below), while workouts, the exercise library and your workout history always remain free. If your device's region is set to Türkiye, the app requests only non-personalised ads from Google, so no consent to personalised (behavioural) advertising is needed; Google may still use limited data, such as the IP address, to deliver and measure ads and to prevent fraud.</p>
+        <p>FIWO does not show Apple's App Tracking Transparency prompt and does not request access to the iOS advertising identifier (IDFA).</p>
+        <p>How to change your choices: you can reset your advertising ID or opt out of ad personalisation in your device settings (Android: Settings &gt; Google &gt; Ads or Privacy &gt; Ads; iOS: Settings &gt; Privacy &amp; Security &gt; Apple Advertising). Where consent is required in your region, the app's Profile screen offers a Privacy Options setting where you can review or change your consent at any time. You can also contact us at <a href="mailto:fiwoapp.support@gmail.com">fiwoapp.support@gmail.com</a>.</p>
+        <p>Statistics and Nearby Places: these two features are unlocked either by an active FIWO Coffee subscription or, for 24 hours each, by watching a rewarded ad to the end (where required, after you have consented to ads). If you close a rewarded ad before it has finished, the feature stays locked. If no ad can be shown, for example because you have not consented to ads, you are offline or no ad is available, the app offers FIWO Coffee instead; there is no free access window. Workouts, the exercise library and your workout history are never locked.</p>
+        <p>Region-specific providers: the app contains preparations for a possible future version for Russia that would use Yandex Mobile Ads (YANDEX LLC) for advertising and RuStore for payments. These providers are currently not active in any version of the app, and no data is sent to them. Your device's language or region settings alone never switch the app to these providers. Before they are activated, this policy will be updated, and the consent check described above will also apply to them.</p>
+        <p>More information: Google's policy on how it uses data from partner apps (<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>).</p>
+      </section>
+      <section>
+        <h2>7. In-app purchases and subscriptions</h2>
+        <p>FIWO offers FIWO Coffee, an optional auto-renewing subscription that removes ads and unlocks the statistics and Nearby Places. The following applies:</p>
+        <ul>
+          <li>Payments are processed exclusively by the app store you use: Apple (App Store), Google (Google Play) or, in a possible future version for Russia, RuStore. The developer never receives or stores your payment card details.</li>
+          <li>Subscription status is managed through RevenueCat, Inc. Because FIWO has no user accounts, RevenueCat receives an anonymous identifier generated for your installation (not your name or e-mail address), purchase and transaction information from the store, and basic device and app information, in order to verify entitlements and restore purchases.</li>
+          <li>FIWO itself does not store your subscription status permanently; it is checked with these services. The subscription component built into the app may keep a temporary local copy of the latest status, for example so that the app also works offline.</li>
+          <li>New device or reinstall: the anonymous identifier changes when you reinstall the app or switch devices. To get an existing subscription back, use the same App Store, Google Play (or RuStore) account that you used for the purchase and tap Restore Purchases in the app. When you restore, RevenueCat links the store purchase to the new anonymous identifier of that installation.</li>
+          <li>Cancellation and refunds are processed through the respective store (see section 9 of the Terms of Use).</li>
+        </ul>
+      </section>
+      <section>
+        <h2>8. Device permissions</h2>
+        <p>The app requests only the following permissions, and only for the purposes described. You can refuse or withdraw any optional permission in your device settings; the related feature will then not be available.</p>
+        <ul>
+          <li>Location (Android: approximate and precise location; iOS: location while using the app): used on your device to find nearby sports facilities and to show your position on the map. Location is not collected in the background and is not sent to the developer.</li>
+          <li>Notifications: used to show workout reminders and plan notifications that are scheduled locally on your device. No push-notification server is used.</li>
+          <li>Reminder scheduling: allows locally scheduled reminders to fire on time, to be restored after the device restarts and to vibrate when they arrive.</li>
+          <li>Calendar (iOS: calendar access): used only when you choose to add a planned workout to your calendar through the system calendar editor.</li>
+          <li>Contacts (iOS): the iOS calendar event editor may suggest contacts and locations while you edit an event. FIWO itself does not read, store or transmit your contacts.</li>
+          <li>Internet access: required for the network functions described in section 5.</li>
+          <li>Advertising ID (Android): allows Google, as described in section 6, to use the Google advertising ID, subject to your device settings and consent choices.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>9. Support and feedback e-mails</h2>
+        <p>If you choose to send feedback, a bug report or a facility correction, the app opens your own e-mail app with a pre-filled message. Before you send it you can see and edit everything it contains: your message, and technical details such as platform, operating system version, app version and build number, app language, local time and screen size, and, for facility reports, the facility's name and coordinates. Nothing is sent unless you send the e-mail yourself.</p>
+        <p>We use these e-mails only to answer you and to improve the app, and keep them only as long as necessary for that purpose. Your e-mail provider processes the message under its own terms.</p>
+      </section>
+      <section>
+        <h2>10. Legal bases (EEA / UK / Türkiye)</h2>
+        <p>Where the GDPR or UK GDPR applies, the processing described above is based on:</p>
+        <ul>
+          <li>Performance of a contract (Art. 6(1)(b) GDPR): providing the app's functions you use, such as downloading content and facility data;</li>
+          <li>Legitimate interests (Art. 6(1)(f) GDPR): operating, securing and improving the app and offering a free, ad-supported version, where your interests do not override these interests;</li>
+          <li>Consent (Art. 6(1)(a) GDPR and applicable e-privacy rules): personalised advertising and the storage of or access to information on your device for advertising, as collected through the UMP consent message. You can withdraw consent at any time without affecting the lawfulness of processing before withdrawal. Device permissions such as location are requested by your operating system; the related data is processed only on your device;</li>
+          <li>Legal obligations (Art. 6(1)(c) GDPR), where applicable.</li>
+        </ul>
+        <p>Where the Turkish KVKK applies, personal data is collected electronically, by automated means, through the app and the services described in sections 5 to 7, for the purposes described in this policy. It is processed on the legal grounds in Article 5(2) of the KVKK: the processing is directly related to the establishment or performance of a contract (providing the app's functions), or it is necessary for the legitimate interests of the data controller (operating, securing and financing the app through advertising), provided that your fundamental rights and freedoms are not harmed. Users whose device region is Türkiye receive only non-personalised ads by default (see section 6), so advertising based on a personal profile is not used and no explicit consent for it is requested. Where explicit consent is required for any other processing, it is requested separately from this policy and can be withdrawn at any time.</p>
+      </section>
+      <section>
+        <h2>11. International transfers</h2>
+        <p>The third-party providers mentioned in this policy (such as Google, Cloudflare, the OpenStreetMap Foundation and RevenueCat) may process data in countries outside your own, in particular in the United States, the European Union and the United Kingdom. Where the GDPR or UK GDPR applies, these transfers rely on appropriate safeguards such as adequacy decisions or the European Commission's Standard Contractual Clauses, as described in the providers' own documentation.</p>
+        <p>For users in Türkiye: the services listed in sections 5 to 7 are operated by providers established abroad (in particular in the United States, the EU and the United Kingdom). Where data is sent from your device directly to providers that act as independent data controllers (such as Google for advertising and YouTube, or the OpenStreetMap Foundation), those providers are responsible for the transfer under their own terms. Where we transfer personal data abroad as data controller, we do so only in accordance with Article 9 of the KVKK: on the basis of an adequacy decision, appropriate safeguards (such as standard contracts notified to the Personal Data Protection Authority within five business days of signature), or, for occasional transfers, one of the exceptions in Article 9(6).</p>
+        <p>If the region-specific providers mentioned in section 6 are activated in a future version, data may also be processed in Russia; this policy will be updated before that happens.</p>
+      </section>
+      <section>
+        <h2>12. Retention</h2>
+        <p>Data stored on your device remains there until you delete it in the app or uninstall the app. The developer does not keep copies of it. Support e-mails are kept only as long as needed to handle your request. Data processed by third-party providers is retained according to their own policies. Technical request logs of infrastructure providers such as Cloudflare and Google are kept only for the limited periods set out in their own policies.</p>
+      </section>
+      <section>
+        <h2>13. Your rights (EEA, UK, Switzerland and Türkiye)</h2>
+        <p>Subject to the conditions of applicable law, you have the right to:</p>
+        <ul>
+          <li>access the personal data we hold about you;</li>
+          <li>have inaccurate data rectified;</li>
+          <li>have your data erased;</li>
+          <li>restrict processing;</li>
+          <li>receive your data in a structured, commonly used and machine-readable format (data portability);</li>
+          <li>object to processing based on legitimate interests, including profiling;</li>
+          <li>withdraw consent at any time;</li>
+          <li>lodge a complaint with a data protection supervisory authority, in particular in the country of your habitual residence, place of work or place of the alleged infringement.</li>
+        </ul>
+        <p>Because your app data stays on your device, you can exercise most of these rights directly in the app (view, edit, reset or delete). For any other request, contact us at <a href="mailto:fiwoapp.support@gmail.com">fiwoapp.support@gmail.com</a>. For data processed by advertising or store providers, you can also contact those providers directly. We do not make decisions based solely on automated processing, including profiling, that produce legal effects concerning you or similarly significantly affect you.</p>
+        <p>If you are in Türkiye, you have the rights set out in Article 11 of the KVKK: to learn whether your personal data is processed and to request information about it; to learn the purpose of the processing and whether the data is used accordingly; to know the third parties to whom your personal data is transferred in Türkiye or abroad; to request the rectification of incomplete or inaccurate data and its erasure or destruction, and that third parties are notified of this; to object to a result to your detriment arising exclusively from automated analysis; and to claim compensation for damage caused by unlawful processing. To exercise these rights, send your request in Turkish to <a href="mailto:fiwoapp.support@gmail.com">fiwoapp.support@gmail.com</a> or in writing to Saraylar Mh 464 Sk No:1 Kat:7 D:12 Merkezefendi - 20010 Türkiye (TR), stating your name and surname, your T.R. identity number (for Turkish citizens) or your nationality and passport or identity number (for foreigners), your address or e-mail address for notifications, and the subject of your request. We may ask for information to verify your identity. We will answer as soon as possible and within 30 days at the latest, free of charge; if answering involves an additional cost, a fee may be charged under the tariff set by the Personal Data Protection Board. If your request is rejected, the answer is insufficient or we do not answer in time, you may lodge a complaint with the Personal Data Protection Board (Kişisel Verileri Koruma Kurulu) within 30 days of learning of our answer, and in any case within 60 days of your application.</p>
+      </section>
+      <section>
+        <h2>14. Notice for California and other US state residents (CCPA/CPRA)</h2>
+        <p>In the preceding 12 months, through the advertising SDKs integrated in the app, the following categories of personal information may have been collected by our advertising partners: identifiers (such as advertising ID and IP address), internet or other electronic network activity information (such as ad interactions), and approximate geolocation derived from the IP address. Profile, workout and precise location data stay on your device and are not collected by us.</p>
+        <p>We do not sell personal information for money. The use of personalised advertising may, however, be considered "sharing" for cross-context behavioural advertising or a "sale" under some US state laws. You can opt out by turning off ad personalisation or deleting/resetting your advertising ID in your device settings, as described in section 6, or by contacting us at <a href="mailto:fiwoapp.support@gmail.com">fiwoapp.support@gmail.com</a>.</p>
+        <p>We do not knowingly sell or share personal information of consumers under 16. We do not use or disclose sensitive personal information for purposes that would give rise to a right to limit the use and disclosure of sensitive personal information. You have the right to know, access, correct and delete personal information and the right not to be discriminated against for exercising your rights. Requests can be submitted to <a href="mailto:fiwoapp.support@gmail.com">fiwoapp.support@gmail.com</a>; we will verify requests in a manner appropriate to the information involved.</p>
+      </section>
+      <section>
+        <h2>15. Children</h2>
+        <p>FIWO is intended for users aged 13 and over. In the EEA and other jurisdictions that set a higher age of digital consent, you must be at least 16 years old (or the minimum age in your country) or have permission from a parent or legal guardian. The app is not directed at children, and we do not knowingly collect personal data from children. If you believe a child has provided personal data, contact us at <a href="mailto:fiwoapp.support@gmail.com">fiwoapp.support@gmail.com</a>.</p>
+      </section>
+      <section>
+        <h2>16. Security</h2>
+        <p>The app uses encrypted HTTPS connections for its network requests and keeps your app data in the app's private storage, protected by your operating system. No method of storage or transmission is completely secure; please protect your device with a screen lock and keep its software up to date.</p>
+      </section>
+      <section>
+        <h2>17. Changes to this policy</h2>
+        <p>We may update this policy when the app or legal requirements change. Every update is published on this page with an updated effective date, so please check it from time to time.</p>
+      </section>
+      <section>
+        <h2>18. Contact</h2>
+        <p>For any questions about this policy or your data, contact Sergen ALTINÖZ at <a href="mailto:fiwoapp.support@gmail.com">fiwoapp.support@gmail.com</a> or by phone at <a href="tel:+908503350362">+908503350362</a>. Postal address: Saraylar Mh 464 Sk No:1 Kat:7 D:12 Merkezefendi - 20010 Türkiye (TR).</p>
+      </section>
+      <section>
+        <h2>19. Governing language</h2>
+        <p>This policy is available in several languages. In case of any discrepancy or inconsistency between the English version and a translation, the English version prevails and is legally binding. For users in Türkiye, the Turkish version prevails for the information required by the KVKK and by Turkish consumer law.</p>
+      </section>
+      <p><a href="terms.html">Terms of Use</a> &middot; <a href="index.html">Legal home</a></p>
+    </article>
   </main>
   <footer id="site-footer"></footer>
 </body>

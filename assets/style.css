@@ -310,7 +310,7 @@ main {
 .btn-ghost:hover { border-color: var(--accent); }
 
 .contact-row { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
-.email-link { font-weight: 600; }
+.email-link, .phone-link { font-weight: 600; }
 
 .copy-btn {
   display: inline-flex;
@@ -627,7 +627,7 @@ main {
   .pill { flex: 1 0 auto; text-align: center; padding: 6px 12px; }
   main { padding: 24px 16px 56px; }
   .meta-strip { grid-template-columns: 1fr 1fr; }
-  .meta-contact, .meta-item:last-child { grid-column: 1 / -1; }
+  .meta-address, .meta-phone, .meta-contact, .meta-item:last-child { grid-column: 1 / -1; }
   .support { align-items: flex-start; }
   .fab { right: 14px; bottom: 14px; }
 }

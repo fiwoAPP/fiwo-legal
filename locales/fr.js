@@ -13,8 +13,10 @@ window.FIWO_LEGAL.fr = {
     "termsLink": "Conditions d’utilisation",
     "termsDesc": "Les règles d’utilisation de {{app}}, y compris les dispositions relatives à la santé et aux abonnements.",
     "effectiveLabel": "Date d’entrée en vigueur",
-    "effectiveDate": "décembre 2026",
+    "effectiveDate": "8 décembre 2026",
     "controllerLabel": "Développeur et responsable du traitement",
+    "addressLabel": "Adresse",
+    "phoneLabel": "Téléphone",
     "contactLabel": "Contact",
     "contents": "Sommaire",
     "backToHub": "Accueil juridique",
@@ -29,8 +31,9 @@ window.FIWO_LEGAL.fr = {
       "controller": {
         "h": "1. Responsable du traitement",
         "b": [
-          "Le développeur et responsable du traitement de {{app}} est {{controller}}, développeur indépendant. Vous pouvez contacter le développeur pour toute question relative à la protection des données à l’adresse {{email}}.",
-          "Lorsque la présente politique emploie les termes « nous » ou « le développeur », elle désigne {{controller}}."
+          "Le développeur et responsable du traitement de {{app}} est {{controller}}, développeur indépendant, dont l’adresse est {{address}}. Vous pouvez contacter le développeur pour toute question relative à la protection des données à l’adresse {{email}} ou par téléphone au {{phone}}.",
+          "Lorsque la présente politique emploie les termes « nous » ou « le développeur », elle désigne {{controller}}.",
+          "Pour les utilisateurs en Turquie, {{controller}} est le responsable du traitement (veri sorumlusu) au sens de la loi turque n° 6698 sur la protection des données personnelles (KVKK). Les informations exigées par la KVKK figurent dans la présente politique, en particulier aux sections 4 à 13."
         ]
       },
       "scope": {
@@ -48,16 +51,16 @@ window.FIWO_LEGAL.fr = {
       "localData": {
         "h": "4. Données stockées uniquement sur votre appareil",
         "b": [
-          "Les informations suivantes sont stockées localement sur votre appareil, dans l’espace de stockage privé de l’application (une base de données locale Hive et les préférences d’application du système d’exploitation). Elles ne sont pas transmises au développeur :",
+          "Les informations suivantes sont stockées localement sur votre appareil, dans l’espace de stockage privé de l’application (une base de données locale et les préférences d’application du système d’exploitation). Elles ne sont pas transmises au développeur :",
           [
             "Les informations de profil que vous choisissez de saisir, telles qu’un nom ou pseudonyme, une tranche d’âge, le genre, la taille, le poids actuel et le poids cible, les objectifs de forme physique, l’objectif hebdomadaire d’entraînements et les sports favoris.",
             "Vos entraînements, entraînements planifiés, plans mensuels, historique d’entraînement, records personnels, journal du poids corporel et les statistiques qui en découlent.",
             "Les paramètres de l’application tels que la langue, le thème, les unités, ainsi que les préférences de rappels et de notifications.",
             "Le contenu téléchargé et les caches : la bibliothèque d’exercices et d’entraînements, les fichiers de données sur les installations sportives, les images et les caches liés aux cartes.",
-            "De simples compteurs d’utilisation employés par les fonctions publicitaires (par exemple l’heure de fin d’un déblocage des statistiques pendant 24 heures et le nombre d’entraînements terminés), stockés dans les préférences de l’application."
+            "Des compteurs et horodatages simples utilisés par les fonctions publicitaires (par exemple la fin du déblocage de 24 heures des statistiques ou des Lieux à proximité, ainsi que le nombre d’entraînements terminés), ainsi que les choix de confidentialité que vous avez effectués dans le message de consentement décrit à la section 6."
           ],
           "Le poids corporel, la taille et les informations similaires peuvent être considérés comme des données relatives à la santé. Ces informations restant sur votre appareil, le développeur n’y a pas accès. La saisie des informations de profil est facultative et n’est imposée ni par la loi ni par un contrat ; si vous ne les fournissez pas, certaines fonctionnalités personnalisées, comme le suivi des objectifs, peuvent être limitées.",
-          "Vous pouvez supprimer les données locales à tout moment au moyen des options de réinitialisation et d’effacement de l’historique de l’écran Profil de l’application, ou en supprimant l’application. Selon les paramètres de votre système d’exploitation, les données de l’application peuvent également être incluses dans les sauvegardes de votre appareil ou dans le nuage (par exemple iCloud ou les sauvegardes Google), qui sont contrôlées par vous et par le fournisseur de votre plateforme."
+          "Vous pouvez supprimer les données locales à tout moment au moyen des options de réinitialisation et d’effacement de l’historique de l’écran Profil de l’application, ou en supprimant l’application. Selon les paramètres de votre système d’exploitation, les données de l’application peuvent également être incluses dans les sauvegardes de votre appareil ou dans le nuage (par exemple iCloud ou les sauvegardes Google), qui sont contrôlées par vous et par le fournisseur de votre plateforme. Sur Android, l’application autorise la sauvegarde automatique du système d’exploitation ; les données de l’application (y compris les relevés de poids) peuvent donc être incluses dans votre sauvegarde Google si la sauvegarde est activée dans les paramètres de votre appareil."
         ]
       },
       "network": {
@@ -65,36 +68,40 @@ window.FIWO_LEGAL.fr = {
         "b": [
           "Comme toute requête sur Internet, les requêtes énumérées ci-dessous révèlent nécessairement l’adresse IP de votre appareil et des informations techniques usuelles (telles que l’heure de la requête et des informations de base sur le client) au serveur qui les reçoit. L’application envoie les requêtes suivantes :",
           [
-            "Mises à jour du contenu : l’application télécharge les mises à jour de la bibliothèque d’entraînements et d’exercices depuis nos serveurs de diffusion de contenu. Ces requêtes de vérification de version ne contiennent que les numéros de version du contenu et aucune donnée personnelle.",
-            "Installations sportives à proximité : les données relatives aux installations, issues d’OpenStreetMap et couvrant 54 pays, sont fournies sous forme de paquets compressés de données cartographiques via un réseau de diffusion de contenu (CDN). Votre appareil détermine localement le paquet régional nécessaire, sans transmettre vos coordonnées GPS exactes ; toutefois, le nom du paquet régional demandé peut indiquer la zone approximative dans laquelle vous effectuez votre recherche.",
+            "Mises à jour du contenu : l’application télécharge les mises à jour des exercices, entraînements et programmes d’entraînement via un service de Cloudflare, qui transmet la requête à Google, où le contenu est géré. Outre les données techniques décrites ci-dessus, que seul Cloudflare reçoit de votre appareil, ces requêtes ne contiennent que des numéros de version du contenu et un identifiant de l’application.",
+            "Installations sportives à proximité : les données d’installations issues d’OpenStreetMap, couvrant 54 pays, sont fournies sous forme de paquets compressés de données cartographiques via le réseau de diffusion de contenu de Cloudflare. Votre appareil détermine localement le paquet régional nécessaire, sans envoyer vos coordonnées GPS exactes ; le nom du paquet régional demandé peut toutefois indiquer la zone approximative de votre recherche.",
             "Affichage de la carte : les images cartographiques sont chargées depuis les serveurs de tuiles d’OpenStreetMap (tile.openstreetmap.org) pour la zone affichée à l’écran, ce qui révèle au serveur de tuiles la zone de carte affichée.",
             "Adresses des installations : pour afficher l’adresse d’une installation sélectionnée, l’application envoie les coordonnées de cette installation (et non votre propre position) ainsi que la langue de l’application au service de géocodage Nominatim de l’OpenStreetMap Foundation.",
-            "Médias des exercices : les vidéos d’exercices sont lues au moyen du lecteur YouTube intégré et les images d’aperçu sont chargées depuis YouTube et d’autres hébergeurs d’images. Lorsque vous lisez une vidéo, Google/YouTube peut traiter des informations conformément à sa propre politique de confidentialité.",
+            "Médias des exercices : lorsque vous ouvrez un exercice comportant une vidéo, le lecteur YouTube intégré et son image d’aperçu sont chargés depuis les serveurs de Google (youtube.com, img.youtube.com), même si vous ne lancez pas la vidéo. Votre adresse IP et des informations sur votre appareil sont ainsi communiquées à Google/YouTube (Google Ireland Limited / Google LLC), qui peut déposer ou lire des identifiants conformément à sa propre politique de confidentialité. Certaines images d’exercices peuvent également être chargées depuis d’autres hébergeurs d’images indiqués dans la bibliothèque d’exercices.",
             "Publicité et, si cette fonction est activée dans une version ultérieure, abonnements : voir les sections 6 et 7."
           ],
+          "Comme la plupart des services en ligne, Cloudflare (qui reçoit ces requêtes directement de votre appareil) et Google (qui ne reçoit que les requêtes de contenu transmises par Cloudflare) traitent les données techniques des requêtes qu’ils reçoivent afin de fournir le contenu et de protéger le service contre les abus, et peuvent les conserver pendant une durée limitée dans leurs journaux standard de serveur et de sécurité, conformément à leurs propres politiques de confidentialité. Le développeur utilise ces informations uniquement pour exploiter et sécuriser le service, et non pour vous identifier ou établir des profils.",
           "Les actions suivantes n’ont lieu que lorsque vous les lancez et renvoient vers une autre application : l’ouverture d’un itinéraire transmet la destination à Apple Plans (Apple Maps) ou à Google Maps ; l’ajout d’un entraînement planifié à votre agenda ouvre l’éditeur d’agenda du système sur iOS ou Google Agenda sur Android ; l’envoi d’un commentaire ou d’un rapport de bogue ouvre votre propre application de messagerie avec un message prérempli (voir la section 9)."
         ]
       },
       "ads": {
         "h": "6. Publicité et consentement",
         "b": [
-          "La version gratuite de {{app}} affiche des publicités. Les publicités apparaissent sous la forme de publicités avec récompense facultatives (par exemple pour débloquer l’écran des statistiques pendant 24 heures) et de publicités plein écran occasionnelles (par exemple lors de l’ouverture d’un itinéraire ou après certains entraînements terminés). Les publicités sont diffusées par Google AdMob (Google Ireland Limited / Google LLC).",
+          "La version gratuite de {{app}} affiche des publicités : des publicités avec récompense, qui débloquent l’écran des statistiques ou les Lieux à proximité pendant 24 heures chacun, et des publicités plein écran occasionnelles après certains entraînements terminés. Les publicités sont diffusées par Google AdMob (Google Ireland Limited / Google LLC).",
           "Google agit sous sa propre responsabilité et peut collecter et traiter des informations relatives à l’appareil et à son utilisation, telles que l’adresse IP, l’identifiant publicitaire (sur Android, l’identifiant publicitaire Google), des informations sur l’appareil et le système d’exploitation, des données d’interaction avec l’application et les publicités, la localisation approximative déduite de l’adresse IP et des données de diagnostic, afin de diffuser, de mesurer et, lorsque cela est autorisé, de personnaliser les publicités, ainsi que de prévenir la fraude.",
-          "Consentement dans l’EEE, au Royaume-Uni et en Suisse : avant toute demande de publicité, l’application utilise la User Messaging Platform (UMP) de Google, une solution de gestion du consentement certifiée dans le cadre de l’IAB Transparency and Consent Framework, afin de déterminer si un consentement est requis. Si tel est le cas, un message de consentement s’affiche et les publicités ne sont demandées que conformément à vos choix ; si vous ne consentez pas à la publicité personnalisée, Google peut diffuser des publicités non personnalisées ou limitées. En dehors de ces régions, aucun message de consentement n’est affiché, sauf si la loi l’exige.",
+          "Consentement : avant toute demande de publicité, l’application utilise la User Messaging Platform (UMP) de Google, une solution de gestion du consentement certifiée dans le cadre de l’IAB Transparency and Consent Framework, pour déterminer si votre consentement est requis. Cette vérification a toujours lieu ; elle n’est pas ignorée en raison des paramètres de langue ou de région de votre appareil. Lorsque le consentement est requis (actuellement, notamment dans l’EEE, au Royaume-Uni et en Suisse), un message de consentement s’affiche et les publicités ne sont demandées que conformément à vos choix ; si vous ne consentez pas à la publicité personnalisée, Google peut diffuser des publicités non personnalisées ou limitées, et si vos choix n’autorisent aucune demande de publicité, aucune publicité n’est demandée. Ailleurs, aucun message de consentement n’est affiché, sauf si la loi l’exige. Sans consentement, aucune publicité ne vous est affichée ; les statistiques et les Lieux à proximité restent alors disponibles avec un abonnement FIWO Coffee (voir ci-dessous), tandis que les entraînements, la bibliothèque d’exercices et votre historique d’entraînement restent toujours gratuits. Si la région de votre appareil est réglée sur la Turquie, l’application ne demande à Google que des publicités non personnalisées ; votre consentement à la publicité personnalisée (comportementale) n’est donc pas nécessaire. Google peut toutefois utiliser des données limitées, comme l’adresse IP, pour diffuser et mesurer les publicités et prévenir la fraude.",
           "{{app}} n’affiche pas la demande App Tracking Transparency d’Apple et ne demande pas l’accès à l’identifiant publicitaire iOS (IDFA).",
-          "Comment modifier vos choix : vous pouvez réinitialiser votre identifiant publicitaire ou désactiver la personnalisation des publicités dans les paramètres de votre appareil (Android : Paramètres > Google > Annonces ou Confidentialité > Annonces ; iOS : Réglages > Confidentialité et sécurité > Publicité Apple). Pour modifier une décision de consentement prise dans le message de consentement UMP, vous pouvez effacer les données de l’application ou la réinstaller, après quoi le message de consentement s’affiche à nouveau lorsque cela est requis, ou nous contacter à l’adresse {{email}}. Il s’agit d’une solution provisoire, applicable jusqu’à ce qu’un paramètre d’options de confidentialité permettant de consulter et de modifier votre consentement directement dans l’application soit disponible.",
+          "Comment modifier vos choix : vous pouvez réinitialiser votre identifiant publicitaire ou désactiver la personnalisation des publicités dans les paramètres de votre appareil (Android : Paramètres > Google > Annonces ou Confidentialité > Annonces ; iOS : Réglages > Confidentialité et sécurité > Publicité Apple). Lorsque le consentement est requis dans votre région, l’écran Profil de l’application propose le réglage « Options de confidentialité », où vous pouvez consulter ou modifier votre consentement à tout moment. Vous pouvez également nous contacter à {{email}}.",
+          "Statistiques et Lieux à proximité : ces deux fonctions sont débloquées soit par un abonnement FIWO Coffee actif, soit, pendant 24 heures chacune, en regardant jusqu’au bout une publicité avec récompense (lorsque c’est requis, après avoir consenti à la publicité). Si vous fermez une telle publicité avant la fin, la fonction reste verrouillée. Si aucune publicité ne peut être affichée, par exemple parce que vous n’avez pas consenti à la publicité, que vous êtes hors ligne ou qu’aucune publicité n’est disponible, l’application propose FIWO Coffee à la place ; il n’existe aucune fenêtre d’accès gratuite. Les entraînements, la bibliothèque d’exercices et votre historique d’entraînement ne sont jamais verrouillés.",
+          "Fournisseurs propres à une région : l’application contient des préparatifs pour une éventuelle future version destinée à la Russie, qui utiliserait Yandex Mobile Ads (YANDEX LLC) pour la publicité et RuStore pour les paiements. Ces fournisseurs ne sont actuellement actifs dans aucune version de l’application et aucune donnée ne leur est transmise. Les paramètres de langue ou de région de votre appareil ne font jamais, à eux seuls, basculer l’application vers ces fournisseurs. Avant leur activation, la présente politique sera mise à jour, et la vérification du consentement décrite ci-dessus s’appliquera également à eux.",
           "Pour en savoir plus : règles de Google relatives à l’utilisation des données des applications partenaires (https://policies.google.com/technologies/partner-sites)."
         ]
       },
       "subscriptions": {
         "h": "7. Achats intégrés et abonnements",
         "b": [
-          "À la date de la présente politique, {{app}} ne vend ni abonnements ni autres achats intégrés ; cette fonctionnalité est désactivée dans l’application. Une version ultérieure pourra proposer un abonnement facultatif sans publicité. Dans ce cas, les dispositions suivantes s’appliquent :",
+          "{{app}} propose FIWO Coffee, un abonnement facultatif à renouvellement automatique qui supprime les publicités et débloque les statistiques et les Lieux à proximité. Les règles suivantes s’appliquent :",
           [
-            "Les paiements sont traités exclusivement par Apple (App Store) ou Google (Google Play). Le développeur ne reçoit ni ne conserve jamais les données de votre carte de paiement.",
-            "Le statut de l’abonnement est géré par l’intermédiaire de RevenueCat, Inc. RevenueCat reçoit un identifiant utilisateur anonyme généré pour l’application, des informations d’achat et de transaction provenant de la boutique ainsi que des informations de base sur l’appareil et l’application, afin de vérifier les droits d’accès et de restaurer les achats.",
-            "Le statut de votre abonnement est vérifié auprès de ces services et n’est pas stocké de manière permanente par l’application sur votre appareil.",
-            "Les résiliations, remboursements et questions de facturation sont traités par la boutique concernée conformément à ses conditions."
+            "Les paiements sont traités exclusivement par la boutique d’applications que vous utilisez : Apple (App Store), Google (Google Play) ou, dans une éventuelle future version pour la Russie, RuStore. Le développeur ne reçoit ni ne conserve jamais les données de votre carte de paiement.",
+            "Le statut de l’abonnement est géré par RevenueCat, Inc. Comme {{app}} n’a pas de comptes utilisateur, RevenueCat reçoit un identifiant anonyme généré pour votre installation (et non votre nom ou votre adresse e-mail), les informations d’achat et de transaction de la boutique ainsi que des informations de base sur l’appareil et l’application, afin de vérifier les droits d’accès et de restaurer les achats.",
+            "{{app}} ne conserve pas elle-même votre statut d’abonnement de façon permanente ; il est vérifié auprès de ces services. Le composant d’abonnement intégré à l’application peut conserver une copie locale temporaire du dernier statut, par exemple pour que l’application fonctionne aussi hors ligne.",
+            "Nouvel appareil ou réinstallation : l’identifiant anonyme change lorsque vous réinstallez l’application ou changez d’appareil. Pour récupérer un abonnement existant, utilisez le même compte App Store, Google Play (ou RuStore) que lors de l’achat et touchez « Restaurer les achats » dans l’application. Lors de la restauration, RevenueCat associe l’achat effectué dans la boutique au nouvel identifiant anonyme de cette installation.",
+            "Les résiliations et les remboursements sont traités par la boutique concernée (voir la section 9 des Conditions d’utilisation)."
           ]
         ]
       },
@@ -121,31 +128,34 @@ window.FIWO_LEGAL.fr = {
         ]
       },
       "legalBases": {
-        "h": "10. Bases juridiques (EEE / Royaume-Uni)",
+        "h": "10. Bases juridiques (EEE / Royaume-Uni / Turquie)",
         "b": [
           "Lorsque le RGPD ou le RGPD britannique (UK GDPR) s’applique, les traitements décrits ci-dessus reposent sur :",
           [
             "l’exécution d’un contrat (article 6, paragraphe 1, point b), du RGPD) : la fourniture des fonctions de l’application que vous utilisez, telles que le téléchargement du contenu et des données relatives aux installations ;",
             "l’intérêt légitime (article 6, paragraphe 1, point f), du RGPD) : l’exploitation, la sécurisation et l’amélioration de l’application ainsi que la proposition d’une version gratuite financée par la publicité, lorsque vos intérêts ne prévalent pas sur ces intérêts ;",
-            "le consentement (article 6, paragraphe 1, point a), du RGPD et règles applicables en matière de vie privée dans les communications électroniques) : la publicité personnalisée et le stockage d’informations sur votre appareil ou l’accès à celles-ci à des fins publicitaires, tels que recueillis au moyen du message de consentement UMP, ainsi que les autorisations facultatives de l’appareil telles que la localisation. Vous pouvez retirer votre consentement à tout moment, sans que cela porte atteinte à la licéité du traitement fondé sur le consentement effectué avant ce retrait ;",
+            "Consentement (art. 6, paragraphe 1, point a), du RGPD et règles applicables en matière de vie privée électronique) : publicité personnalisée et stockage d’informations sur votre appareil ou accès à celles-ci à des fins publicitaires, tels que recueillis via le message de consentement UMP. Vous pouvez retirer votre consentement à tout moment, sans que cela porte atteinte à la licéité du traitement fondé sur le consentement effectué avant ce retrait. Les autorisations de l’appareil, comme la localisation, sont demandées par votre système d’exploitation ; les données correspondantes sont traitées uniquement sur votre appareil ;",
             "les obligations légales (article 6, paragraphe 1, point c), du RGPD), le cas échéant."
-          ]
+          ],
+          "Lorsque la KVKK turque s’applique, les données personnelles sont collectées par voie électronique, par des moyens automatisés, via l’application et les services décrits aux sections 5 à 7, aux fins décrites dans la présente politique. Elles sont traitées sur les fondements juridiques de l’article 5, paragraphe 2, de la KVKK : le traitement est directement lié à la conclusion ou à l’exécution d’un contrat (fourniture des fonctions de l’application) ou est nécessaire aux intérêts légitimes du responsable du traitement (exploitation, sécurisation et financement de l’application par la publicité), à condition de ne pas porter atteinte à vos droits et libertés fondamentaux. Les utilisateurs dont la région de l’appareil est la Turquie ne reçoivent par défaut que des publicités non personnalisées (voir la section 6) ; aucune publicité fondée sur un profil personnel n’est donc utilisée et aucun consentement explicite n’est demandé à cet effet. Lorsqu’un consentement explicite est requis pour un autre traitement, il est demandé séparément de la présente politique et peut être retiré à tout moment."
         ]
       },
       "transfers": {
         "h": "11. Transferts internationaux",
         "b": [
-          "Les fournisseurs tiers mentionnés dans la présente politique (tels que Google, Cloudflare, l’OpenStreetMap Foundation et RevenueCat) peuvent traiter des données dans des pays autres que le vôtre, y compris en dehors de l’EEE, du Royaume-Uni et de la Suisse. Lorsque cela est requis, ces transferts reposent sur des garanties appropriées telles que des décisions d’adéquation ou les clauses contractuelles types de la Commission européenne, comme décrit dans la documentation propre à ces fournisseurs."
+          "Les prestataires tiers mentionnés dans la présente politique (tels que Google, Cloudflare, l’OpenStreetMap Foundation et RevenueCat) peuvent traiter des données en dehors de votre pays, notamment aux États-Unis, dans l’Union européenne et au Royaume-Uni. Lorsque le RGPD ou le RGPD britannique s’applique, ces transferts reposent sur des garanties appropriées, telles que des décisions d’adéquation ou les clauses contractuelles types de la Commission européenne, comme décrit dans la documentation des prestataires.",
+          "Pour les utilisateurs en Turquie : les services énumérés aux sections 5 à 7 sont fournis par des prestataires établis à l’étranger (notamment aux États-Unis, dans l’UE et au Royaume-Uni). Lorsque des données sont envoyées directement depuis votre appareil à des prestataires agissant en tant que responsables du traitement indépendants (comme Google pour la publicité et YouTube, ou l’OpenStreetMap Foundation), ces prestataires sont responsables du transfert selon leurs propres conditions. Lorsque nous transférons des données personnelles à l’étranger en tant que responsable du traitement, nous le faisons uniquement conformément à l’article 9 de la KVKK : sur la base d’une décision d’adéquation, de garanties appropriées (telles que des contrats types notifiés à l’Autorité de protection des données personnelles dans les cinq jours ouvrables suivant leur signature) ou, pour les transferts occasionnels, de l’une des exceptions de l’article 9, paragraphe 6.",
+          "Si les fournisseurs propres à une région mentionnés à la section 6 sont activés dans une future version, des données pourront également être traitées en Russie ; la présente politique sera mise à jour auparavant."
         ]
       },
       "retention": {
         "h": "12. Durée de conservation",
         "b": [
-          "Les données stockées sur votre appareil y demeurent jusqu’à ce que vous les supprimiez dans l’application ou que vous désinstalliez l’application. Le développeur n’en conserve aucune copie. Les courriels d’assistance ne sont conservés que le temps nécessaire au traitement de votre demande. Les données traitées par des fournisseurs tiers sont conservées conformément à leurs propres politiques."
+          "Les données stockées sur votre appareil y demeurent jusqu’à ce que vous les supprimiez dans l’application ou que vous désinstalliez l’application. Le développeur n’en conserve aucune copie. Les courriels d’assistance ne sont conservés que le temps nécessaire au traitement de votre demande. Les données traitées par des fournisseurs tiers sont conservées conformément à leurs propres politiques. Les journaux techniques de requêtes des prestataires d’infrastructure tels que Cloudflare et Google ne sont conservés que pendant les durées limitées fixées par leurs propres politiques."
         ]
       },
       "gdprRights": {
-        "h": "13. Vos droits dans l’EEE, au Royaume-Uni et en Suisse",
+        "h": "13. Vos droits (EEE, Royaume-Uni, Suisse et Turquie)",
         "b": [
           "Sous réserve des conditions prévues par la législation applicable, vous avez le droit :",
           [
@@ -153,12 +163,13 @@ window.FIWO_LEGAL.fr = {
             "de faire rectifier des données inexactes ;",
             "de faire effacer vos données ;",
             "d’obtenir la limitation du traitement ;",
-            "à la portabilité des données ;",
+            "recevoir vos données dans un format structuré, couramment utilisé et lisible par machine (portabilité des données) ;",
             "de vous opposer au traitement fondé sur l’intérêt légitime, y compris au profilage ;",
             "de retirer votre consentement à tout moment ;",
             "d’introduire une réclamation auprès d’une autorité de contrôle de la protection des données, notamment dans le pays de votre résidence habituelle, de votre lieu de travail ou du lieu où la violation alléguée a été commise."
           ],
-          "Les données de votre application restant sur votre appareil, vous pouvez exercer la plupart de ces droits directement dans l’application (consultation, modification, réinitialisation ou suppression). Pour toute autre demande, contactez-nous à l’adresse {{email}}. Pour les données traitées par les fournisseurs de publicité ou les boutiques d’applications, vous pouvez également contacter directement ces fournisseurs. Nous ne prenons aucune décision fondée exclusivement sur un traitement automatisé, y compris le profilage, produisant des effets juridiques vous concernant ou vous affectant de manière significative de façon similaire."
+          "Les données de votre application restant sur votre appareil, vous pouvez exercer la plupart de ces droits directement dans l’application (consultation, modification, réinitialisation ou suppression). Pour toute autre demande, contactez-nous à l’adresse {{email}}. Pour les données traitées par les fournisseurs de publicité ou les boutiques d’applications, vous pouvez également contacter directement ces fournisseurs. Nous ne prenons aucune décision fondée exclusivement sur un traitement automatisé, y compris le profilage, produisant des effets juridiques vous concernant ou vous affectant de manière significative de façon similaire.",
+          "Si vous vous trouvez en Turquie, vous disposez des droits prévus à l’article 11 de la KVKK : savoir si vos données personnelles sont traitées et demander des informations à ce sujet ; connaître la finalité du traitement et si les données sont utilisées conformément à celle-ci ; connaître les tiers auxquels vos données personnelles sont transférées en Turquie ou à l’étranger ; demander la rectification de données incomplètes ou inexactes ainsi que leur effacement ou leur destruction, et que les tiers en soient informés ; vous opposer à un résultat défavorable découlant exclusivement d’une analyse automatisée ; et demander réparation du préjudice causé par un traitement illicite. Pour exercer ces droits, adressez votre demande en turc à {{email}} ou par écrit à {{address}} en indiquant vos nom et prénom, votre numéro d’identité de la République de Turquie (pour les citoyens turcs) ou votre nationalité et votre numéro de passeport ou de pièce d’identité (pour les étrangers), votre adresse ou votre adresse e-mail pour les notifications, ainsi que l’objet de votre demande. Nous pouvons vous demander des informations pour vérifier votre identité. Nous répondrons dans les meilleurs délais et au plus tard dans un délai de 30 jours, gratuitement ; si la réponse entraîne un coût supplémentaire, des frais peuvent être perçus selon le barème fixé par le Conseil de protection des données personnelles. Si votre demande est rejetée, si la réponse est insuffisante ou si nous ne répondons pas dans le délai, vous pouvez introduire une réclamation auprès du Conseil turc de protection des données personnelles (Kişisel Verileri Koruma Kurulu) dans les 30 jours suivant la date à laquelle vous avez pris connaissance de notre réponse et, en tout état de cause, dans les 60 jours suivant votre demande."
         ]
       },
       "ccpa": {
@@ -184,19 +195,19 @@ window.FIWO_LEGAL.fr = {
       "changes": {
         "h": "17. Modifications de la présente politique",
         "b": [
-          "Nous pouvons mettre à jour la présente politique lorsque l’application ou les exigences légales évoluent. La version en vigueur est toujours disponible sur cette page avec sa date d’entrée en vigueur. Si les modifications sont substantielles, nous vous en informerons dans l’application ou, le cas échéant, au moyen de la fiche de l’application dans la boutique."
+          "Nous pouvons mettre à jour la présente politique lorsque l’application ou les exigences légales évoluent. Chaque mise à jour est publiée sur cette page avec une date d’entrée en vigueur actualisée ; nous vous invitons donc à la consulter régulièrement."
         ]
       },
       "contact": {
         "h": "18. Contact",
         "b": [
-          "Pour toute question concernant la présente politique ou vos données, contactez {{controller}} à l’adresse {{email}}."
+          "Pour toute question concernant la présente politique ou vos données, contactez {{controller}} à l’adresse {{email}} ou par téléphone au {{phone}}. Adresse postale : {{address}}."
         ]
       },
       "language": {
         "h": "19. Langue faisant foi",
         "b": [
-          "La présente politique est disponible en plusieurs langues. En cas de divergence ou d’incohérence entre la version anglaise et une traduction, la version anglaise prévaut et est seule juridiquement contraignante."
+          "La présente politique est disponible en plusieurs langues. En cas de divergence ou d’incohérence entre la version anglaise et une traduction, la version anglaise prévaut et est seule juridiquement contraignante. Pour les utilisateurs en Turquie, la version turque prévaut pour les informations exigées par la KVKK et par le droit turc de la consommation."
         ]
       }
     }
@@ -208,7 +219,7 @@ window.FIWO_LEGAL.fr = {
       "provider": {
         "h": "1. Fournisseur",
         "b": [
-          "{{app}} est fournie par {{controller}}, développeur indépendant (« nous »). Contact : {{email}}."
+          "{{app}} est fournie par {{controller}}, développeur indépendant (« nous »), dont l’adresse est {{address}}. Contact : {{email}} ou par téléphone au {{phone}}."
         ]
       },
       "eligibility": {
@@ -239,7 +250,8 @@ window.FIWO_LEGAL.fr = {
       "data": {
         "h": "5. Vos données et sauvegardes",
         "b": [
-          "Votre profil, vos entraînements et votre historique sont stockés uniquement sur votre appareil (voir la Politique de confidentialité). Nous n’en détenons aucune copie et ne pouvons pas restaurer des données perdues à la suite d’une suppression, de la perte de l’appareil, de la réinstallation de l’application ou d’événements similaires. Vous êtes responsable des sauvegardes de votre appareil."
+          "Votre profil, vos entraînements et votre historique sont stockés uniquement sur votre appareil (voir la Politique de confidentialité). Nous n’en détenons aucune copie et ne pouvons pas restaurer des données perdues à la suite d’une suppression, de la perte de l’appareil, de la réinstallation de l’application ou d’événements similaires. Vous êtes responsable des sauvegardes de votre appareil.",
+          "Cela ne s’applique pas à FIWO Coffee : un abonnement existant peut être restauré sur un nouvel appareil ou après la réinstallation de l’application en touchant « Restaurer les achats » avec le même compte de boutique (voir la section 9)."
         ]
       },
       "facilities": {
@@ -257,17 +269,20 @@ window.FIWO_LEGAL.fr = {
       "ads": {
         "h": "8. Publicité",
         "b": [
-          "La version gratuite de {{app}} est financée par la publicité, comme décrit dans la Politique de confidentialité. Certaines fonctions peuvent être débloquées temporairement en regardant une publicité avec récompense ; la récompense n’est accordée que lorsque la publicité a été regardée conformément aux exigences du fournisseur de publicité. La disponibilité des publicités dépend du fournisseur de publicité et n’est pas garantie."
+          "La version gratuite de {{app}} est financée par la publicité, comme décrit dans la Politique de confidentialité. L’écran des statistiques et les Lieux à proximité sont débloqués soit par un abonnement FIWO Coffee actif, soit, pendant 24 heures chacun, en regardant jusqu’au bout une publicité avec récompense ; la récompense n’est accordée que si la publicité a été regardée comme l’exige le fournisseur publicitaire, et si vous la fermez avant, la fonction reste verrouillée. La disponibilité des publicités dépend du fournisseur publicitaire et n’est pas garantie. Si aucune publicité ne peut être affichée, par exemple parce que vous n’avez pas consenti à la publicité ou que vous êtes hors ligne, la fonction reste accessible via FIWO Coffee ; il n’existe aucune fenêtre d’accès gratuite. Les entraînements, la bibliothèque d’exercices et votre historique d’entraînement sont toujours accessibles gratuitement."
         ]
       },
       "subscriptions": {
         "h": "9. Abonnements (s’ils sont proposés)",
         "b": [
-          "Aucun abonnement n’est actuellement proposé. Si une version ultérieure propose un abonnement payant facultatif, les dispositions suivantes s’appliquent en complément des conditions de la boutique d’applications :",
+          "{{app}} propose FIWO Coffee, un abonnement facultatif à renouvellement automatique qui supprime les publicités et débloque les statistiques et les Lieux à proximité. Outre les conditions de la boutique d’applications, les règles suivantes s’appliquent :",
           [
-            "Les achats sont effectués et facturés via votre compte Apple App Store ou Google Play. Les prix, la durée de l’abonnement et ses fonctionnalités sont indiqués avant l’achat.",
-            "Les abonnements sont renouvelés automatiquement à la fin de chaque période, sauf résiliation au moins 24 heures avant la fin de la période en cours (ou dans le délai exigé par la boutique). Vous pouvez gérer et résilier vos abonnements dans les paramètres de votre compte de la boutique.",
-            "Les remboursements sont traités par la boutique concernée conformément à ses politiques ; nous ne pouvons pas procéder directement au remboursement d’achats effectués dans une boutique.",
+            "Les achats sont effectués et facturés via votre compte Apple App Store ou Google Play (ou, dans une éventuelle future version pour la Russie, votre compte RuStore). Les prix, la durée de l’abonnement et ses fonctionnalités sont indiqués avant l’achat.",
+            "Les abonnements se renouvellent automatiquement à la fin de chaque période, sauf résiliation au moins 24 heures avant la fin de la période en cours (ou dans le délai exigé par la boutique).",
+            "Vous pouvez résilier l’abonnement à tout moment dans les réglages de votre compte de boutique ; le renouvellement s’arrête alors et l’accès se poursuit jusqu’à la fin de la période payée.",
+            "{{app}} n’a pas de comptes utilisateur. Pour utiliser un abonnement existant sur un nouvel appareil ou après la réinstallation de l’application, connectez-vous avec le même compte de boutique que lors de l’achat et touchez « Restaurer les achats » dans l’application. Les abonnements ne peuvent pas être transférés entre différents comptes de boutique.",
+            "Consommateurs en Turquie : en vertu du règlement turc sur les contrats à distance, le droit de rétractation ne s’applique pas aux services exécutés instantanément sous forme électronique ni aux biens immatériels livrés instantanément, dès lors que l’exécution a commencé avec votre accord.",
+            "Les remboursements sont demandés auprès de la boutique concernée selon ses règles ; vous pouvez aussi nous contacter à {{email}}, et nous vous aiderons dans la mesure où la boutique le permet.",
             "Les droits légaux, y compris le droit de rétractation des consommateurs le cas échéant, ne sont pas affectés."
           ]
         ]
@@ -294,7 +309,7 @@ window.FIWO_LEGAL.fr = {
       "warranty": {
         "h": "12. Disponibilité et exclusion de garanties",
         "b": [
-          "L’application est fournie « en l’état » et « selon disponibilité ». Dans la mesure permise par la loi, nous ne garantissons pas que l’application ou son contenu sera ininterrompu, exempt d’erreurs, exact ou adapté à un usage particulier. Les fonctionnalités peuvent être modifiées, suspendues ou supprimées à tout moment."
+          "L’application est fournie « en l’état » et « selon disponibilité ». Dans la mesure permise par la loi, nous ne garantissons pas que l’application ou son contenu sera ininterrompu, exempt d’erreurs, exact ou adapté à un usage particulier. Les fonctionnalités peuvent être modifiées, suspendues ou supprimées à tout moment. Cela n’affecte pas vos droits légaux en tant que consommateur, y compris la garantie légale de conformité des contenus numériques."
         ]
       },
       "liability": {
@@ -318,25 +333,25 @@ window.FIWO_LEGAL.fr = {
       "changes": {
         "h": "16. Modifications des présentes Conditions",
         "b": [
-          "Nous pouvons mettre à jour les présentes Conditions lorsque l’application ou les exigences légales évoluent. La version en vigueur est publiée sur cette page avec sa date d’entrée en vigueur. La poursuite de l’utilisation de l’application après la date d’entrée en vigueur d’une modification vaut acceptation des Conditions mises à jour ; si vous ne les acceptez pas, veuillez cesser d’utiliser l’application."
+          "Nous pouvons mettre à jour les présentes Conditions lorsque l’application ou les exigences légales évoluent. Chaque mise à jour est publiée sur cette page avec une date d’entrée en vigueur actualisée. Si vous n’êtes pas d’accord avec une mise à jour, vous pouvez cesser d’utiliser l’application et, le cas échéant, résilier votre abonnement avant que la modification ne s’applique à vous ; la poursuite de l’utilisation après la date d’entrée en vigueur vaut acceptation des Conditions mises à jour."
         ]
       },
       "law": {
         "h": "17. Droit applicable et litiges",
         "b": [
-          "Les présentes Conditions sont régies par le droit de la République de Türkiye (Türkiye Cumhuriyeti), à l’exclusion de ses règles de conflit de lois et de la Convention des Nations unies sur les contrats de vente internationale de marchandises. Si vous êtes un consommateur, vous bénéficiez également des dispositions impératives du droit de votre pays de résidence et vous pouvez engager une procédure devant les juridictions compétentes en vertu du droit de la consommation applicable. Si une disposition des présentes Conditions est déclarée invalide, les autres dispositions restent en vigueur."
+          "Les présentes Conditions sont régies par le droit de la République de Türkiye (Türkiye Cumhuriyeti), à l’exclusion de ses règles de conflit de lois et de la Convention des Nations unies sur les contrats de vente internationale de marchandises. Si vous êtes un consommateur, vous bénéficiez également des dispositions impératives du droit de votre pays de résidence et vous pouvez engager une procédure devant les juridictions compétentes en vertu du droit de la consommation applicable. Si une disposition des présentes Conditions est déclarée invalide, les autres dispositions restent en vigueur. Si vous êtes un consommateur résidant en Turquie, vous pouvez également saisir la commission d’arbitrage de la consommation (tüketici hakem heyeti) ou le tribunal de la consommation (tüketici mahkemesi) de votre lieu de résidence ou du lieu de la transaction, dans les limites financières publiées chaque année par le ministère du Commerce."
         ]
       },
       "contact": {
         "h": "18. Contact",
         "b": [
-          "Pour toute question concernant les présentes Conditions, contactez {{controller}} à l’adresse {{email}}."
+          "Pour toute question concernant les présentes Conditions, contactez {{controller}} à l’adresse {{email}} ou par téléphone au {{phone}}. Adresse postale : {{address}}."
         ]
       },
       "language": {
         "h": "19. Langue faisant foi",
         "b": [
-          "Les présentes Conditions sont disponibles en plusieurs langues. En cas de divergence ou d’incohérence entre la version anglaise et une traduction, la version anglaise prévaut et est seule juridiquement contraignante."
+          "Les présentes Conditions sont disponibles en plusieurs langues. En cas de divergence ou d’incohérence entre la version anglaise et une traduction, la version anglaise prévaut et est seule juridiquement contraignante. Pour les utilisateurs en Turquie, la version turque prévaut pour les informations exigées par la KVKK et par le droit turc de la consommation."
         ]
       }
     }

@@ -9,7 +9,8 @@
  * strings = bulleted list.
  *
  * Tokens replaced at render time by assets/i18n.js (keep them verbatim):
- *   {{app}} = FIWO, {{controller}} = developer name, {{email}} = contact
+ *   {{app}} = FIWO, {{controller}} = developer name, {{address}} = postal
+ *   address, {{phone}} = phone number (tel link), {{email}} = contact
  *   e-mail (link), {{date}} = ui.effectiveDate, {{storeTitle}} =
  *   ui.storeTitle (the localized App Store / Google Play title; FIWO stays
  *   the legal brand name in every language).
@@ -26,8 +27,10 @@ window.FIWO_LEGAL.en = {
     "termsLink": "Terms of Use",
     "termsDesc": "The rules for using {{app}}, including health and subscription terms.",
     "effectiveLabel": "Effective date",
-    "effectiveDate": "December 2026",
+    "effectiveDate": "8 December 2026",
     "controllerLabel": "Developer and data controller",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
     "contactLabel": "Contact",
     "contents": "Contents",
     "backToHub": "Legal home",
@@ -42,8 +45,9 @@ window.FIWO_LEGAL.en = {
       "controller": {
         "h": "1. Who is responsible",
         "b": [
-          "The developer and data controller for {{app}} is {{controller}}, an individual developer. You can contact the developer about privacy matters at {{email}}.",
-          "Where this policy refers to \"we\", \"us\" or \"the developer\", it means {{controller}}."
+          "The developer and data controller for {{app}} is {{controller}}, an individual developer, whose address is {{address}}. You can contact the developer about privacy matters at {{email}} or by phone at {{phone}}.",
+          "Where this policy refers to \"we\", \"us\" or \"the developer\", it means {{controller}}.",
+          "For users in Türkiye, {{controller}} is the data controller (veri sorumlusu) under the Turkish Personal Data Protection Law No. 6698 (KVKK). The information required by the KVKK is set out in this policy, in particular in sections 4 to 13."
         ]
       },
       "scope": {
@@ -61,16 +65,16 @@ window.FIWO_LEGAL.en = {
       "localData": {
         "h": "4. Data stored only on your device",
         "b": [
-          "The following information is stored locally on your device in the app's private storage (a local Hive database and the operating system's app preferences). It is not uploaded to the developer:",
+          "The following information is stored locally on your device in the app's private storage (a local database and the operating system's app preferences). It is not uploaded to the developer:",
           [
             "Profile information you choose to enter, such as a name or nickname, age range, gender, height, current and target body weight, fitness goals, weekly workout goal and favourite sports.",
             "Your workouts, planned workouts, monthly plans, workout history, personal records, body-weight log and statistics derived from them.",
             "App settings such as language, theme, units, reminder and notification preferences.",
             "Downloaded content and caches: the exercise and workout library, sports facility data files, images and map-related caches.",
-            "Simple usage counters used by the advertising features (for example the end time of a 24-hour statistics unlock and the number of completed workouts), stored in the app preferences."
+            "Simple counters and times used by the advertising features (for example when the 24-hour unlock of the statistics or of Nearby Places ends, and the number of completed workouts), and the privacy choices you made in the consent message described in section 6."
           ],
           "Body weight, height and similar information may be considered health-related data. Because this information stays on your device, the developer does not have access to it. Entering profile information is voluntary and not required by law or contract; if you do not provide it, some personalised features, such as goal tracking, may be limited.",
-          "You can delete local data at any time using the reset and clear-history options in the app's Profile screen, or by deleting the app. Depending on your operating system settings, app data may also be included in your device or cloud backups (for example iCloud or Google backups), which are controlled by you and your platform provider."
+          "You can delete local data at any time using the reset and clear-history options in the app's Profile screen, or by deleting the app. Depending on your operating system settings, app data may also be included in your device or cloud backups (for example iCloud or Google backups), which are controlled by you and your platform provider. On Android, the app allows the operating system's automatic backup, so your app data (including body-weight entries) may be included in your Google backup if backup is turned on in your device settings."
         ]
       },
       "network": {
@@ -78,36 +82,40 @@ window.FIWO_LEGAL.en = {
         "b": [
           "Like any internet request, the requests listed below necessarily reveal your device's IP address and standard technical information (such as the time of the request and basic client information) to the server that receives them. The app sends the following:",
           [
-            "Content updates: the app downloads workout and exercise library updates from our content delivery servers. These version-check requests contain only content version numbers and no personal data.",
-            "Nearby sports facilities: facility data derived from OpenStreetMap, covering 54 countries, is delivered as compressed map data packages through a content delivery network (CDN). Your device determines locally which regional package is needed, without sending your exact GPS coordinates; however, the name of the requested regional package may indicate the approximate area you are searching.",
+            "Content updates: the app downloads exercise, workout and training-plan updates through a Cloudflare service, which forwards the request to Google, where the content is maintained. Apart from the technical data described above, which only Cloudflare receives from your device, these requests contain only content version numbers and an app identifier.",
+            "Nearby sports facilities: facility data derived from OpenStreetMap, covering 54 countries, is delivered as compressed map data packages through Cloudflare's content delivery network. Your device determines locally which regional package is needed, without sending your exact GPS coordinates; however, the name of the requested regional package may indicate the approximate area you are searching.",
             "Map display: map images are loaded from the OpenStreetMap tile servers (tile.openstreetmap.org) for the area shown on the screen, which reveals the displayed map area to the tile server.",
             "Facility addresses: to show the address of a selected facility, the app sends that facility's coordinates (not your own position) and your app language to the Nominatim geocoding service of the OpenStreetMap Foundation.",
-            "Exercise media: exercise videos are played through the embedded YouTube player and preview images are loaded from YouTube and other image hosts. When you play a video, Google/YouTube may process information according to its own privacy policy.",
+            "Exercise media: when you open an exercise that has a video, the embedded YouTube player and its preview image are loaded from Google's servers (youtube.com, img.youtube.com), even if you do not play the video. This reveals your IP address and device information to Google/YouTube (Google Ireland Limited / Google LLC), which may set or read identifiers under its own privacy policy. Some exercise images may also be loaded from other image hosts referenced in the exercise library.",
             "Advertising and, if enabled in a future version, subscriptions: see sections 6 and 7."
           ],
+          "Like most online services, Cloudflare (which receives these requests directly from your device) and Google (which only receives the content requests forwarded by Cloudflare) process the technical data of the requests they receive to deliver the content and to protect the service against abuse, and may keep it for a limited time in their standard server and security logs under their own privacy policies. The developer uses such information only to operate and secure the service and does not use it to identify you or to build profiles.",
           "The following actions only happen when you start them, and hand over to another app: opening directions passes the destination to Apple Maps or Google Maps; adding a planned workout to your calendar opens the system calendar editor on iOS or Google Calendar on Android; sending feedback or a bug report opens your own e-mail app with a pre-filled message (see section 9)."
         ]
       },
       "ads": {
         "h": "6. Advertising and consent",
         "b": [
-          "The free version of {{app}} shows advertisements. Ads appear as optional rewarded ads (for example to unlock the statistics screen for 24 hours) and as occasional full-screen ads (for example when opening directions or after some completed workouts). Ads are served by Google AdMob (Google Ireland Limited / Google LLC).",
+          "The free version of {{app}} shows advertisements: rewarded ads, which unlock the statistics screen or Nearby Places for 24 hours each, and occasional full-screen ads after some completed workouts. Ads are served by Google AdMob (Google Ireland Limited / Google LLC).",
           "Google acts under its own responsibility and may collect and process device and usage information such as IP address, the advertising identifier (on Android, the Google advertising ID), device and operating system information, app interaction and ad interaction data, approximate location derived from the IP address, and diagnostic data, in order to deliver, measure and, where permitted, personalise ads and to prevent fraud.",
-          "Consent in the EEA, the United Kingdom and Switzerland: before any ad is requested, the app uses Google's User Messaging Platform (UMP), a consent management solution certified under the IAB Transparency and Consent Framework, to determine whether consent is required. If it is, a consent message is displayed and ads are only requested according to your choices; if you do not consent to personalised advertising, Google may serve non-personalised or limited ads. Outside these regions no consent message is shown unless required by law.",
+          "Consent: before any ad is requested, the app uses Google's User Messaging Platform (UMP), a consent management solution certified under the IAB Transparency and Consent Framework, to determine whether your consent is required. This check always runs; it is not skipped because of your device's language or region settings. Where consent is required (currently in particular in the EEA, the United Kingdom and Switzerland), a consent message is displayed and ads are only requested according to your choices; if you do not consent to personalised advertising, Google may serve non-personalised or limited ads, and if your choices do not allow any ad requests, no ads are requested at all. Elsewhere, no consent message is shown unless required by law. Without consent, no ads are shown to you; the statistics and Nearby Places then remain available with a FIWO Coffee subscription (see below), while workouts, the exercise library and your workout history always remain free. If your device's region is set to Türkiye, the app requests only non-personalised ads from Google, so no consent to personalised (behavioural) advertising is needed; Google may still use limited data, such as the IP address, to deliver and measure ads and to prevent fraud.",
           "{{app}} does not show Apple's App Tracking Transparency prompt and does not request access to the iOS advertising identifier (IDFA).",
-          "How to change your choices: you can reset your advertising ID or opt out of ad personalisation in your device settings (Android: Settings > Google > Ads or Privacy > Ads; iOS: Settings > Privacy & Security > Apple Advertising). To change a consent decision made in the UMP consent message, you can clear the app's data or reinstall the app, after which the consent message is shown again where required, or contact us at {{email}}. This is a temporary arrangement until a privacy options setting for reviewing and changing your consent is available directly in the app.",
+          "How to change your choices: you can reset your advertising ID or opt out of ad personalisation in your device settings (Android: Settings > Google > Ads or Privacy > Ads; iOS: Settings > Privacy & Security > Apple Advertising). Where consent is required in your region, the app's Profile screen offers a Privacy Options setting where you can review or change your consent at any time. You can also contact us at {{email}}.",
+          "Statistics and Nearby Places: these two features are unlocked either by an active FIWO Coffee subscription or, for 24 hours each, by watching a rewarded ad to the end (where required, after you have consented to ads). If you close a rewarded ad before it has finished, the feature stays locked. If no ad can be shown, for example because you have not consented to ads, you are offline or no ad is available, the app offers FIWO Coffee instead; there is no free access window. Workouts, the exercise library and your workout history are never locked.",
+          "Region-specific providers: the app contains preparations for a possible future version for Russia that would use Yandex Mobile Ads (YANDEX LLC) for advertising and RuStore for payments. These providers are currently not active in any version of the app, and no data is sent to them. Your device's language or region settings alone never switch the app to these providers. Before they are activated, this policy will be updated, and the consent check described above will also apply to them.",
           "More information: Google's policy on how it uses data from partner apps (https://policies.google.com/technologies/partner-sites)."
         ]
       },
       "subscriptions": {
         "h": "7. In-app purchases and subscriptions",
         "b": [
-          "At the time of this policy, {{app}} does not sell subscriptions or other in-app purchases; this functionality is disabled in the app. A future version may offer an optional, ad-free subscription. If it does, the following applies:",
+          "{{app}} offers FIWO Coffee, an optional auto-renewing subscription that removes ads and unlocks the statistics and Nearby Places. The following applies:",
           [
-            "Payments are processed exclusively by Apple (App Store) or Google (Google Play). The developer never receives or stores your payment card details.",
-            "Subscription status is managed through RevenueCat, Inc. RevenueCat receives an anonymous app user identifier generated for the app, purchase and transaction information from the store, and basic device and app information, in order to verify entitlements and restore purchases.",
-            "Your subscription status is checked with these services and is not stored permanently by the app on your device.",
-            "Cancellation, refunds and billing questions are handled by the respective store under its terms."
+            "Payments are processed exclusively by the app store you use: Apple (App Store), Google (Google Play) or, in a possible future version for Russia, RuStore. The developer never receives or stores your payment card details.",
+            "Subscription status is managed through RevenueCat, Inc. Because {{app}} has no user accounts, RevenueCat receives an anonymous identifier generated for your installation (not your name or e-mail address), purchase and transaction information from the store, and basic device and app information, in order to verify entitlements and restore purchases.",
+            "{{app}} itself does not store your subscription status permanently; it is checked with these services. The subscription component built into the app may keep a temporary local copy of the latest status, for example so that the app also works offline.",
+            "New device or reinstall: the anonymous identifier changes when you reinstall the app or switch devices. To get an existing subscription back, use the same App Store, Google Play (or RuStore) account that you used for the purchase and tap Restore Purchases in the app. When you restore, RevenueCat links the store purchase to the new anonymous identifier of that installation.",
+            "Cancellation and refunds are processed through the respective store (see section 9 of the Terms of Use)."
           ]
         ]
       },
@@ -134,31 +142,34 @@ window.FIWO_LEGAL.en = {
         ]
       },
       "legalBases": {
-        "h": "10. Legal bases (EEA / UK)",
+        "h": "10. Legal bases (EEA / UK / Türkiye)",
         "b": [
           "Where the GDPR or UK GDPR applies, the processing described above is based on:",
           [
             "Performance of a contract (Art. 6(1)(b) GDPR): providing the app's functions you use, such as downloading content and facility data;",
             "Legitimate interests (Art. 6(1)(f) GDPR): operating, securing and improving the app and offering a free, ad-supported version, where your interests do not override these interests;",
-            "Consent (Art. 6(1)(a) GDPR and applicable e-privacy rules): personalised advertising and the storage of or access to information on your device for advertising, as collected through the UMP consent message, and optional device permissions such as location. You can withdraw consent at any time without affecting the lawfulness of processing before withdrawal;",
+            "Consent (Art. 6(1)(a) GDPR and applicable e-privacy rules): personalised advertising and the storage of or access to information on your device for advertising, as collected through the UMP consent message. You can withdraw consent at any time without affecting the lawfulness of processing before withdrawal. Device permissions such as location are requested by your operating system; the related data is processed only on your device;",
             "Legal obligations (Art. 6(1)(c) GDPR), where applicable."
-          ]
+          ],
+          "Where the Turkish KVKK applies, personal data is collected electronically, by automated means, through the app and the services described in sections 5 to 7, for the purposes described in this policy. It is processed on the legal grounds in Article 5(2) of the KVKK: the processing is directly related to the establishment or performance of a contract (providing the app's functions), or it is necessary for the legitimate interests of the data controller (operating, securing and financing the app through advertising), provided that your fundamental rights and freedoms are not harmed. Users whose device region is Türkiye receive only non-personalised ads by default (see section 6), so advertising based on a personal profile is not used and no explicit consent for it is requested. Where explicit consent is required for any other processing, it is requested separately from this policy and can be withdrawn at any time."
         ]
       },
       "transfers": {
         "h": "11. International transfers",
         "b": [
-          "The third-party providers mentioned in this policy (such as Google, Cloudflare, the OpenStreetMap Foundation and RevenueCat) may process data in countries outside your own, including countries outside the EEA, the United Kingdom and Switzerland. Where required, these transfers rely on appropriate safeguards such as adequacy decisions or the European Commission's Standard Contractual Clauses, as described in the providers' own documentation."
+          "The third-party providers mentioned in this policy (such as Google, Cloudflare, the OpenStreetMap Foundation and RevenueCat) may process data in countries outside your own, in particular in the United States, the European Union and the United Kingdom. Where the GDPR or UK GDPR applies, these transfers rely on appropriate safeguards such as adequacy decisions or the European Commission's Standard Contractual Clauses, as described in the providers' own documentation.",
+          "For users in Türkiye: the services listed in sections 5 to 7 are operated by providers established abroad (in particular in the United States, the EU and the United Kingdom). Where data is sent from your device directly to providers that act as independent data controllers (such as Google for advertising and YouTube, or the OpenStreetMap Foundation), those providers are responsible for the transfer under their own terms. Where we transfer personal data abroad as data controller, we do so only in accordance with Article 9 of the KVKK: on the basis of an adequacy decision, appropriate safeguards (such as standard contracts notified to the Personal Data Protection Authority within five business days of signature), or, for occasional transfers, one of the exceptions in Article 9(6).",
+          "If the region-specific providers mentioned in section 6 are activated in a future version, data may also be processed in Russia; this policy will be updated before that happens."
         ]
       },
       "retention": {
         "h": "12. Retention",
         "b": [
-          "Data stored on your device remains there until you delete it in the app or uninstall the app. The developer does not keep copies of it. Support e-mails are kept only as long as needed to handle your request. Data processed by third-party providers is retained according to their own policies."
+          "Data stored on your device remains there until you delete it in the app or uninstall the app. The developer does not keep copies of it. Support e-mails are kept only as long as needed to handle your request. Data processed by third-party providers is retained according to their own policies. Technical request logs of infrastructure providers such as Cloudflare and Google are kept only for the limited periods set out in their own policies."
         ]
       },
       "gdprRights": {
-        "h": "13. Your rights in the EEA, UK and Switzerland",
+        "h": "13. Your rights (EEA, UK, Switzerland and Türkiye)",
         "b": [
           "Subject to the conditions of applicable law, you have the right to:",
           [
@@ -171,7 +182,8 @@ window.FIWO_LEGAL.en = {
             "withdraw consent at any time;",
             "lodge a complaint with a data protection supervisory authority, in particular in the country of your habitual residence, place of work or place of the alleged infringement."
           ],
-          "Because your app data stays on your device, you can exercise most of these rights directly in the app (view, edit, reset or delete). For any other request, contact us at {{email}}. For data processed by advertising or store providers, you can also contact those providers directly. We do not make decisions based solely on automated processing, including profiling, that produce legal effects concerning you or similarly significantly affect you."
+          "Because your app data stays on your device, you can exercise most of these rights directly in the app (view, edit, reset or delete). For any other request, contact us at {{email}}. For data processed by advertising or store providers, you can also contact those providers directly. We do not make decisions based solely on automated processing, including profiling, that produce legal effects concerning you or similarly significantly affect you.",
+          "If you are in Türkiye, you have the rights set out in Article 11 of the KVKK: to learn whether your personal data is processed and to request information about it; to learn the purpose of the processing and whether the data is used accordingly; to know the third parties to whom your personal data is transferred in Türkiye or abroad; to request the rectification of incomplete or inaccurate data and its erasure or destruction, and that third parties are notified of this; to object to a result to your detriment arising exclusively from automated analysis; and to claim compensation for damage caused by unlawful processing. To exercise these rights, send your request in Turkish to {{email}} or in writing to {{address}}, stating your name and surname, your T.R. identity number (for Turkish citizens) or your nationality and passport or identity number (for foreigners), your address or e-mail address for notifications, and the subject of your request. We may ask for information to verify your identity. We will answer as soon as possible and within 30 days at the latest, free of charge; if answering involves an additional cost, a fee may be charged under the tariff set by the Personal Data Protection Board. If your request is rejected, the answer is insufficient or we do not answer in time, you may lodge a complaint with the Personal Data Protection Board (Kişisel Verileri Koruma Kurulu) within 30 days of learning of our answer, and in any case within 60 days of your application."
         ]
       },
       "ccpa": {
@@ -197,19 +209,19 @@ window.FIWO_LEGAL.en = {
       "changes": {
         "h": "17. Changes to this policy",
         "b": [
-          "We may update this policy when the app or legal requirements change. The current version is always available on this page with its effective date. If changes are material, we will inform you within the app or through the store listing where appropriate."
+          "We may update this policy when the app or legal requirements change. Every update is published on this page with an updated effective date, so please check it from time to time."
         ]
       },
       "contact": {
         "h": "18. Contact",
         "b": [
-          "For any questions about this policy or your data, contact {{controller}} at {{email}}."
+          "For any questions about this policy or your data, contact {{controller}} at {{email}} or by phone at {{phone}}. Postal address: {{address}}."
         ]
       },
       "language": {
         "h": "19. Governing language",
         "b": [
-          "This policy is available in several languages. In case of any discrepancy or inconsistency between the English version and a translation, the English version prevails and is legally binding."
+          "This policy is available in several languages. In case of any discrepancy or inconsistency between the English version and a translation, the English version prevails and is legally binding. For users in Türkiye, the Turkish version prevails for the information required by the KVKK and by Turkish consumer law."
         ]
       }
     }
@@ -221,7 +233,7 @@ window.FIWO_LEGAL.en = {
       "provider": {
         "h": "1. Provider",
         "b": [
-          "{{app}} is provided by {{controller}}, an individual developer (\"we\", \"us\"). Contact: {{email}}."
+          "{{app}} is provided by {{controller}}, an individual developer (\"we\", \"us\"), whose address is {{address}}. Contact: {{email}} or by phone at {{phone}}."
         ]
       },
       "eligibility": {
@@ -252,7 +264,8 @@ window.FIWO_LEGAL.en = {
       "data": {
         "h": "5. Your data and backups",
         "b": [
-          "Your profile, workouts and history are stored only on your device (see the Privacy Policy). We do not hold a copy and cannot restore data that is lost through deletion, device loss, reinstalling the app or similar events. You are responsible for your device backups."
+          "Your profile, workouts and history are stored only on your device (see the Privacy Policy). We do not hold a copy and cannot restore data that is lost through deletion, device loss, reinstalling the app or similar events. You are responsible for your device backups.",
+          "This does not apply to FIWO Coffee: an existing subscription can be restored on a new device or after reinstalling the app by tapping Restore Purchases with the same store account (see section 9)."
         ]
       },
       "facilities": {
@@ -270,17 +283,20 @@ window.FIWO_LEGAL.en = {
       "ads": {
         "h": "8. Advertising",
         "b": [
-          "The free version of {{app}} is supported by advertising, as described in the Privacy Policy. Some features may be temporarily unlocked by watching a rewarded ad; the reward is granted only when the ad has been watched as required by the ad provider. Ad availability depends on the ad provider and is not guaranteed."
+          "The free version of {{app}} is supported by advertising, as described in the Privacy Policy. The statistics screen and Nearby Places are unlocked either by an active FIWO Coffee subscription or, for 24 hours each, by watching a rewarded ad to the end; the reward is granted only when the ad has been watched as required by the ad provider, and if you close it early the feature stays locked. Ad availability depends on the ad provider and is not guaranteed. If no ad can be shown, for example because you have not consented to ads or you are offline, the feature remains available through FIWO Coffee; there is no free access window. Workouts, the exercise library and your workout history are always available free of charge."
         ]
       },
       "subscriptions": {
         "h": "9. Subscriptions (if offered)",
         "b": [
-          "Subscriptions are currently not offered. If a future version offers an optional paid subscription, the following applies in addition to the terms of the app store:",
+          "{{app}} offers FIWO Coffee, an optional auto-renewing subscription that removes ads and unlocks the statistics and Nearby Places. In addition to the terms of the app store, the following applies:",
           [
-            "Purchases are made and billed through your Apple App Store or Google Play account. Prices, the subscription period and its features are shown before purchase.",
-            "Subscriptions renew automatically at the end of each period unless cancelled at least 24 hours before the end of the current period (or within the period required by the store). You can manage and cancel subscriptions in your store account settings.",
-            "Refunds are handled by the respective store under its policies; we cannot issue refunds for store purchases directly.",
+            "Purchases are made and billed through your Apple App Store or Google Play account (or, in a possible future version for Russia, your RuStore account). Prices, the subscription period and its features are shown before purchase.",
+            "Subscriptions renew automatically at the end of each period unless cancelled at least 24 hours before the end of the current period (or within the period required by the store).",
+            "You may cancel the subscription at any time in your store account settings; renewal then stops and access continues until the end of the paid period.",
+            "{{app}} has no user accounts. To use an existing subscription on a new device or after reinstalling the app, sign in with the same store account used for the purchase and tap Restore Purchases in the app. Subscriptions cannot be moved between different store accounts.",
+            "Consumers in Türkiye: under the Distance Contracts Regulation, the right of withdrawal does not apply to services performed instantly in electronic form or to intangible goods delivered instantly, once performance has begun with your approval.",
+            "Refunds are requested through the respective store under its policies; you can also contact us at {{email}}, and we will assist where the store allows.",
             "Statutory rights, including withdrawal rights for consumers where applicable, are not affected."
           ]
         ]
@@ -307,7 +323,7 @@ window.FIWO_LEGAL.en = {
       "warranty": {
         "h": "12. Availability and disclaimer of warranties",
         "b": [
-          "The app is provided \"as is\" and \"as available\". To the extent permitted by law, we make no warranties that the app or its content will be uninterrupted, error-free, accurate or suitable for a particular purpose. Features may be changed, suspended or discontinued at any time."
+          "The app is provided \"as is\" and \"as available\". To the extent permitted by law, we make no warranties that the app or its content will be uninterrupted, error-free, accurate or suitable for a particular purpose. Features may be changed, suspended or discontinued at any time. This does not affect your statutory rights as a consumer, including the legal guarantee of conformity for digital content."
         ]
       },
       "liability": {
@@ -331,25 +347,25 @@ window.FIWO_LEGAL.en = {
       "changes": {
         "h": "16. Changes to these Terms",
         "b": [
-          "We may update these Terms when the app or legal requirements change. The current version is published on this page with its effective date. Continued use of the app after the effective date of a change constitutes acceptance of the updated Terms; if you do not agree, please stop using the app."
+          "We may update these Terms when the app or legal requirements change. Every update is published on this page with an updated effective date. If you do not agree with an update, you may stop using the app and, where applicable, cancel any subscription before the change applies to you; continued use after the effective date means that you accept the updated Terms."
         ]
       },
       "law": {
         "h": "17. Governing law and disputes",
         "b": [
-          "These Terms are governed by the laws of the Republic of Türkiye (Türkiye Cumhuriyeti), excluding its conflict-of-law rules and the UN Convention on Contracts for the International Sale of Goods. If you are a consumer, you also benefit from the mandatory provisions of the law of your country of residence, and you may bring proceedings in the courts competent under applicable consumer law. If any provision of these Terms is held invalid, the remaining provisions remain in effect."
+          "These Terms are governed by the laws of the Republic of Türkiye (Türkiye Cumhuriyeti), excluding its conflict-of-law rules and the UN Convention on Contracts for the International Sale of Goods. If you are a consumer, you also benefit from the mandatory provisions of the law of your country of residence, and you may bring proceedings in the courts competent under applicable consumer law. If any provision of these Terms is held invalid, the remaining provisions remain in effect. If you are a consumer residing in Türkiye, you may also apply to the consumer arbitration committee (tüketici hakem heyeti) or the consumer court (tüketici mahkemesi) at your place of residence or where the transaction took place, within the monetary limits announced annually by the Ministry of Trade."
         ]
       },
       "contact": {
         "h": "18. Contact",
         "b": [
-          "For questions about these Terms, contact {{controller}} at {{email}}."
+          "For questions about these Terms, contact {{controller}} at {{email}} or by phone at {{phone}}. Postal address: {{address}}."
         ]
       },
       "language": {
         "h": "19. Governing language",
         "b": [
-          "These Terms are available in several languages. In case of any discrepancy or inconsistency between the English version and a translation, the English version prevails and is legally binding."
+          "These Terms are available in several languages. In case of any discrepancy or inconsistency between the English version and a translation, the English version prevails and is legally binding. For users in Türkiye, the Turkish version prevails for the information required by the KVKK and by Turkish consumer law."
         ]
       }
     }
