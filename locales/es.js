@@ -14,7 +14,7 @@ window.FIWO_LEGAL.es = {
     "termsLink": "Condiciones de uso",
     "termsDesc": "Las normas de uso de {{app}}, incluidas las condiciones sobre salud y suscripciones.",
     "effectiveLabel": "Fecha de entrada en vigor",
-    "effectiveDate": "8 de diciembre de 2026",
+    "effectiveDate": "20 de diciembre de 2026",
     "controllerLabel": "Desarrollador y responsable del tratamiento",
     "addressLabel": "Dirección",
     "phoneLabel": "Teléfono",
@@ -74,7 +74,7 @@ window.FIWO_LEGAL.es = {
             "Visualización del mapa: las imágenes del mapa se cargan desde los servidores de teselas de OpenStreetMap (tile.openstreetmap.org) para la zona mostrada en la pantalla, lo que revela al servidor de teselas la zona del mapa visualizada.",
             "Direcciones de las instalaciones: para mostrar la dirección de una instalación seleccionada, la aplicación envía las coordenadas de dicha instalación (no su propia posición) y el idioma de su aplicación al servicio de geocodificación Nominatim de la OpenStreetMap Foundation.",
             "Contenido multimedia de los ejercicios: cuando abre un ejercicio que tiene vídeo, el reproductor de YouTube integrado y su imagen de vista previa se cargan desde servidores de Google (youtube.com, img.youtube.com), aunque no reproduzca el vídeo. Esto revela su dirección IP y la información de su dispositivo a Google/YouTube (Google Ireland Limited / Google LLC), que puede establecer o leer identificadores conforme a su propia política de privacidad. Algunas imágenes de ejercicios también pueden cargarse desde otros servidores de imágenes indicados en la biblioteca de ejercicios.",
-            "Publicidad y, si se habilitan en una versión futura, suscripciones: véanse las secciones 6 y 7."
+            "Publicidad y suscripciones: véanse las secciones 6 y 7."
           ],
           "Como la mayoría de los servicios en línea, Cloudflare (que recibe estas solicitudes directamente de su dispositivo) y Google (que solo recibe las solicitudes de contenido reenviadas por Cloudflare) tratan los datos técnicos de las solicitudes que reciben para entregar el contenido y proteger el servicio frente a abusos, y pueden conservarlos durante un tiempo limitado en sus registros estándar de servidor y de seguridad conforme a sus propias políticas de privacidad. El desarrollador utiliza esta información solo para operar y proteger el servicio, y no para identificarle ni crear perfiles.",
           "Las siguientes acciones solo se producen cuando usted las inicia y se transfieren a otra aplicación: al abrir indicaciones para llegar, el destino se transmite a Apple Mapas o Google Maps; al añadir un entrenamiento planificado a su calendario, se abre el editor de calendario del sistema en iOS o Google Calendar en Android; al enviar comentarios o un informe de errores, se abre su propia aplicación de correo electrónico con un mensaje previamente rellenado (véase la sección 9)."
@@ -275,13 +275,13 @@ window.FIWO_LEGAL.es = {
         ]
       },
       "subscriptions": {
-        "h": "9. Suscripciones (si se ofrecen)",
+        "h": "9. Suscripciones",
         "b": [
           "{{app}} ofrece FIWO Coffee, una suscripción opcional de renovación automática que elimina los anuncios y desbloquea las estadísticas y Lugares cercanos. Está disponible en dos modalidades: mensual (FIWO Coffee Monthly, se renueva cada mes) y anual (FIWO Coffee Annual, se renueva cada año). Además de las condiciones de la tienda de aplicaciones, se aplica lo siguiente:",
           [
             "Las compras se realizan y facturan a través de su cuenta de Apple App Store o Google Play (o, en una posible versión futura para Rusia, de su cuenta de RuStore). Los precios, el periodo de suscripción y sus funciones se muestran antes de la compra. En la App Store, el pago se carga a su cuenta de Apple ID al confirmar la compra.",
-            "Las suscripciones se renuevan automáticamente al final de cada periodo, salvo que se cancelen al menos 24 horas antes del final del periodo en curso (o dentro del plazo que exija la tienda). La renovación se carga a su cuenta dentro de las 24 horas anteriores al final del periodo en curso.",
-            "Puede cancelar la suscripción en cualquier momento en los ajustes de su cuenta de la tienda; la renovación se detiene y el acceso continúa hasta el final del periodo pagado. En iOS, después de la compra puede gestionar su suscripción y desactivar la renovación automática en los ajustes de su cuenta de Apple ID (App Store).",
+            "Las suscripciones se renuevan automáticamente al final de cada periodo hasta que se cancelen. App Store: la suscripción se renueva salvo que se cancele al menos 24 horas antes del final del periodo en curso, y la renovación se carga a su cuenta dentro de las 24 horas anteriores al final de ese periodo. Google Play: para evitar la siguiente renovación, cancele antes de que termine el periodo en curso (la fecha de renovación se muestra en sus suscripciones de Google Play); la renovación se cobra según las normas de Google Play.",
+            "Puede cancelar la suscripción en cualquier momento en los ajustes de su cuenta de la tienda; la renovación se detiene y el acceso continúa hasta el final del periodo pagado. En iOS, después de la compra puede gestionar su suscripción y desactivar la renovación automática en los ajustes de su cuenta de Apple ID (App Store). En Android, puede gestionar o cancelar su suscripción en la aplicación Google Play: Google Play > Pagos y suscripciones > Suscripciones.",
             "Si se ofrece una prueba gratuita, la parte no utilizada del periodo de prueba se pierde al comprar una suscripción.",
             "{{app}} no tiene cuentas de usuario. Para usar una suscripción existente en un nuevo dispositivo o tras reinstalar la aplicación, inicie sesión con la misma cuenta de la tienda que utilizó para la compra y toque «Restaurar compras» en la aplicación. Las suscripciones no pueden trasladarse entre cuentas de tienda diferentes.",
             "Consumidores en Turquía: conforme al Reglamento turco de contratos a distancia, el derecho de desistimiento no se aplica a los servicios prestados de forma instantánea por medios electrónicos ni a los bienes inmateriales entregados de forma instantánea, una vez iniciada la ejecución con su aprobación.",

@@ -13,7 +13,7 @@ window.FIWO_LEGAL.pl = {
     "termsLink": "Warunki korzystania",
     "termsDesc": "Zasady korzystania z aplikacji {{app}}, w tym postanowienia dotyczące zdrowia i subskrypcji.",
     "effectiveLabel": "Data wejścia w życie",
-    "effectiveDate": "8 grudnia 2026 r.",
+    "effectiveDate": "20 grudnia 2026 r.",
     "controllerLabel": "Deweloper i administrator danych",
     "addressLabel": "Adres",
     "phoneLabel": "Telefon",
@@ -73,7 +73,7 @@ window.FIWO_LEGAL.pl = {
             "Wyświetlanie mapy: obrazy mapy są ładowane z serwerów kafelków OpenStreetMap (tile.openstreetmap.org) dla obszaru widocznego na ekranie, co ujawnia serwerowi kafelków wyświetlany obszar mapy.",
             "Adresy obiektów: aby wyświetlić adres wybranego obiektu, aplikacja wysyła współrzędne tego obiektu (a nie własną pozycję Użytkownika) oraz język aplikacji do usługi geokodowania Nominatim prowadzonej przez OpenStreetMap Foundation.",
             "Multimedia ćwiczeń: gdy Użytkownik otwiera ćwiczenie z filmem, wbudowany odtwarzacz YouTube i jego obraz podglądu są ładowane z serwerów Google (youtube.com, img.youtube.com), nawet jeśli film nie zostanie odtworzony. Ujawnia to adres IP i informacje o urządzeniu Użytkownika Google/YouTube (Google Ireland Limited / Google LLC), które może zapisywać lub odczytywać identyfikatory zgodnie z własną polityką prywatności. Niektóre obrazy ćwiczeń mogą być też ładowane z innych serwerów obrazów wskazanych w bibliotece ćwiczeń.",
-            "Reklamy oraz, jeśli zostaną włączone w przyszłej wersji, subskrypcje: zob. sekcje 6 i 7."
+            "Reklamy i subskrypcje: zob. sekcje 6 i 7."
           ],
           "Jak większość usług internetowych, Cloudflare (które otrzymuje te żądania bezpośrednio z urządzenia Użytkownika) i Google (które otrzymuje wyłącznie żądania treści przekazane przez Cloudflare) przetwarzają dane techniczne otrzymanych żądań, aby dostarczać treści i chronić usługę przed nadużyciami, i mogą je przechowywać przez ograniczony czas w standardowych dziennikach serwera i bezpieczeństwa zgodnie z własnymi politykami prywatności. Deweloper wykorzystuje takie informacje wyłącznie do obsługi i zabezpieczenia usługi, a nie do identyfikacji Użytkownika ani tworzenia profili.",
           "Następujące działania mają miejsce wyłącznie wtedy, gdy Użytkownik je zainicjuje, i przekazują obsługę innej aplikacji: otwarcie wskazówek dojazdu przekazuje cel podróży do Apple Maps lub Google Maps; dodanie zaplanowanego treningu do kalendarza otwiera systemowy edytor kalendarza w iOS lub Kalendarz Google w Androidzie; wysłanie opinii lub zgłoszenia błędu otwiera własną aplikację poczty e-mail Użytkownika z wstępnie wypełnioną wiadomością (zob. sekcja 9)."
@@ -274,13 +274,13 @@ window.FIWO_LEGAL.pl = {
         ]
       },
       "subscriptions": {
-        "h": "9. Subskrypcje (jeśli są oferowane)",
+        "h": "9. Subskrypcje",
         "b": [
           "{{app}} oferuje FIWO Coffee – opcjonalną, automatycznie odnawianą subskrypcję, która usuwa reklamy i odblokowuje statystyki oraz Miejsca w pobliżu. Jest dostępna w dwóch wariantach: miesięcznym (FIWO Coffee Monthly, odnawiana co miesiąc) i rocznym (FIWO Coffee Annual, odnawiana co rok). Oprócz warunków sklepu z aplikacjami obowiązują następujące zasady:",
           [
             "Zakupy są dokonywane i rozliczane za pośrednictwem konta Apple App Store lub Google Play Użytkownika (albo, w ewentualnej przyszłej wersji dla Rosji, konta RuStore). Ceny, okres subskrypcji i jej funkcje są wyświetlane przed zakupem. W App Store płatność jest pobierana z konta Apple ID Użytkownika w momencie potwierdzenia zakupu.",
-            "Subskrypcje odnawiają się automatycznie na koniec każdego okresu, chyba że zostaną anulowane co najmniej 24 godziny przed końcem bieżącego okresu (lub w terminie wymaganym przez sklep). Opłata za odnowienie jest pobierana z konta w ciągu 24 godzin przed końcem bieżącego okresu.",
-            "Subskrypcję można anulować w dowolnym momencie w ustawieniach konta sklepu; odnawianie zostaje wtedy wstrzymane, a dostęp trwa do końca opłaconego okresu. W systemie iOS po zakupie można zarządzać subskrypcją i wyłączyć automatyczne odnawianie w ustawieniach konta Apple ID (App Store).",
+            "Subskrypcje odnawiają się automatycznie na koniec każdego okresu do momentu ich anulowania. App Store: subskrypcja odnawia się, chyba że zostanie anulowana co najmniej 24 godziny przed końcem bieżącego okresu, a opłata za odnowienie jest pobierana z konta w ciągu 24 godzin przed końcem tego okresu. Google Play: aby uniknąć kolejnego odnowienia, należy anulować subskrypcję przed końcem bieżącego okresu (data odnowienia jest widoczna w subskrypcjach Google Play); opłata za odnowienie jest pobierana zgodnie z zasadami Google Play.",
+            "Subskrypcję można anulować w dowolnym momencie w ustawieniach konta sklepu; odnawianie zostaje wtedy wstrzymane, a dostęp trwa do końca opłaconego okresu. W systemie iOS po zakupie można zarządzać subskrypcją i wyłączyć automatyczne odnawianie w ustawieniach konta Apple ID (App Store). W systemie Android można zarządzać subskrypcją lub ją anulować w aplikacji Google Play: Google Play > Płatności i subskrypcje > Subskrypcje.",
             "Jeśli oferowany jest bezpłatny okres próbny, jego niewykorzystana część przepada w momencie zakupu subskrypcji.",
             "{{app}} nie ma kont użytkowników. Aby korzystać z istniejącej subskrypcji na nowym urządzeniu lub po ponownej instalacji aplikacji, należy zalogować się na to samo konto sklepu, którego użyto do zakupu, i dotknąć w aplikacji „Przywróć zakupy”. Subskrypcji nie można przenosić między różnymi kontami sklepu.",
             "Konsumenci w Turcji: zgodnie z tureckim rozporządzeniem w sprawie umów zawieranych na odległość prawo odstąpienia od umowy nie przysługuje w odniesieniu do usług świadczonych natychmiast drogą elektroniczną ani towarów niematerialnych dostarczanych natychmiast, jeżeli wykonanie rozpoczęło się za zgodą Użytkownika.",

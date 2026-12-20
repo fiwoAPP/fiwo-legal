@@ -14,7 +14,7 @@ window.FIWO_LEGAL.tr = {
     "termsLink": "Kullanım Koşulları",
     "termsDesc": "Sağlık ve abonelik koşulları dahil olmak üzere {{app}} uygulamasının kullanım kuralları.",
     "effectiveLabel": "Yürürlük tarihi",
-    "effectiveDate": "8 Aralık 2026",
+    "effectiveDate": "20 Aralık 2026",
     "controllerLabel": "Geliştirici ve veri sorumlusu",
     "addressLabel": "Adres",
     "phoneLabel": "Telefon",
@@ -74,7 +74,7 @@ window.FIWO_LEGAL.tr = {
             "Harita görüntüleme: harita görüntüleri, ekranda gösterilen alan için OpenStreetMap karo sunucularından (tile.openstreetmap.org) yüklenir; bu da görüntülenen harita alanını karo sunucusuna açığa çıkarır.",
             "Tesis adresleri: seçilen bir tesisin adresini göstermek için uygulama, söz konusu tesisin koordinatlarını (kendi konumunuzu değil) ve uygulama dilinizi OpenStreetMap Foundation'a ait Nominatim coğrafi kodlama hizmetine gönderir.",
             "Egzersiz medyası: videosu olan bir egzersizi açtığınızda, videoyu oynatmasanız bile yerleşik YouTube oynatıcısı ve önizleme görseli Google'ın sunucularından (youtube.com, img.youtube.com) yüklenir. Bu, IP adresinizi ve cihaz bilgilerinizi, kendi gizlilik politikası çerçevesinde tanımlayıcı yerleştirebilecek veya okuyabilecek olan Google/YouTube'a (Google Ireland Limited / Google LLC) açıklar. Bazı egzersiz görselleri, egzersiz kütüphanesinde belirtilen başka görsel sunucularından da yüklenebilir.",
-            "Reklamcılık ve gelecekteki bir sürümde etkinleştirilmesi halinde abonelikler: bkz. 6. ve 7. bölümler."
+            "Reklamcılık ve abonelikler: bkz. 6. ve 7. bölümler."
           ],
           "Çoğu çevrimiçi hizmette olduğu gibi Cloudflare (bu istekleri doğrudan cihazınızdan alır) ve Google (yalnızca Cloudflare tarafından iletilen içerik isteklerini alır), içeriği sunmak ve hizmeti kötüye kullanıma karşı korumak için aldıkları isteklerin teknik verilerini işler ve bunları kendi gizlilik politikaları çerçevesinde standart sunucu ve güvenlik kayıtlarında sınırlı bir süre saklayabilir. Geliştirici bu bilgileri yalnızca hizmeti işletmek ve güvenliğini sağlamak için kullanır; sizi tanımlamak veya profil oluşturmak için kullanmaz.",
           "Aşağıdaki işlemler yalnızca sizin başlatmanız halinde gerçekleşir ve başka bir uygulamaya devredilir: yol tarifi açmak, varış noktasını Apple Haritalar'a veya Google Haritalar'a iletir; planlanmış bir antrenmanı takviminize eklemek, iOS'ta sistem takvim düzenleyicisini veya Android'de Google Takvim'i açar; geri bildirim veya hata raporu göndermek, önceden doldurulmuş bir mesajla kendi e-posta uygulamanızı açar (bkz. 9. bölüm)."
@@ -275,13 +275,13 @@ window.FIWO_LEGAL.tr = {
         ]
       },
       "subscriptions": {
-        "h": "9. Abonelikler (sunulması halinde)",
+        "h": "9. Abonelikler",
         "b": [
           "{{app}}, reklamları kaldıran ve istatistiklerle Yakındaki Yerler'in kilidini açan, otomatik yenilenen isteğe bağlı bir abonelik olan FIWO Coffee'yi sunar. Aylık (FIWO Coffee Monthly, her ay yenilenir) ve yıllık (FIWO Coffee Annual, her yıl yenilenir) olmak üzere iki seçenekle sunulur. Uygulama mağazasının koşullarına ek olarak aşağıdakiler geçerlidir:",
           [
             "Satın alımlar Apple App Store veya Google Play hesabınız (ya da Rusya'ya yönelik olası bir gelecek sürümde RuStore hesabınız) üzerinden yapılır ve faturalandırılır. Fiyatlar, abonelik süresi ve özellikleri satın almadan önce gösterilir. App Store'da ödeme, satın alma onaylandığında Apple Kimliği hesabınızdan tahsil edilir.",
-            "Abonelikler, mevcut dönemin bitiminden en az 24 saat önce (veya mağazanın öngördüğü süre içinde) iptal edilmedikçe her dönemin sonunda otomatik olarak yenilenir. Yenileme ücreti, mevcut dönemin bitiminden önceki 24 saat içinde hesabınızdan tahsil edilir.",
-            "Aboneliğinizi mağaza hesabı ayarlarınızdan dilediğiniz zaman sona erdirebilirsiniz; bu durumda yenileme durur ve ücreti ödenmiş dönemin sonuna kadar erişiminiz devam eder. iOS'ta aboneliğinizi satın aldıktan sonra Apple Kimliği (App Store) hesap ayarlarınızdan yönetebilir ve otomatik yenilemeyi kapatabilirsiniz.",
+            "Abonelikler, iptal edilene kadar her dönemin sonunda otomatik olarak yenilenir. App Store: abonelik, mevcut dönemin bitiminden en az 24 saat önce iptal edilmedikçe yenilenir ve yenileme ücreti bu dönemin bitiminden önceki 24 saat içinde hesabınızdan tahsil edilir. Google Play: bir sonraki yenilemeyi önlemek için aboneliğinizi mevcut dönem bitmeden önce iptal edin (yenileme tarihi Google Play aboneliklerinizde gösterilir); yenileme ücreti Google Play kurallarına göre tahsil edilir.",
+            "Aboneliğinizi mağaza hesabı ayarlarınızdan dilediğiniz zaman sona erdirebilirsiniz; bu durumda yenileme durur ve ücreti ödenmiş dönemin sonuna kadar erişiminiz devam eder. iOS'ta aboneliğinizi satın aldıktan sonra Apple Kimliği (App Store) hesap ayarlarınızdan yönetebilir ve otomatik yenilemeyi kapatabilirsiniz. Android'de aboneliğinizi Google Play uygulamasından yönetebilir veya iptal edebilirsiniz: Google Play > Ödemeler ve abonelikler > Abonelikler.",
             "Ücretsiz deneme sunulursa, abonelik satın aldığınızda deneme süresinin kullanılmayan kısmı geçersiz olur.",
             "{{app}} uygulamasında kullanıcı hesabı yoktur. Mevcut bir aboneliği yeni bir cihazda veya uygulamayı yeniden yükledikten sonra kullanmak için satın almada kullanılan mağaza hesabının aynısıyla oturum açın ve uygulamada Satın Alımları Geri Yükle'ye dokunun. Abonelikler farklı mağaza hesapları arasında taşınamaz.",
             "Türkiye'deki tüketiciler için: Mesafeli Sözleşmeler Yönetmeliği uyarınca, onayınızla ifasına başlanmış olan elektronik ortamda anında ifa edilen hizmetler ve tüketiciye anında teslim edilen gayrimaddi mallara ilişkin sözleşmelerde cayma hakkı kullanılamaz.",

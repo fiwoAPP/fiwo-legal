@@ -14,7 +14,7 @@ window.FIWO_LEGAL.de = {
     "termsLink": "Nutzungsbedingungen",
     "termsDesc": "Die Regeln für die Nutzung von {{app}}, einschließlich Gesundheits- und Abonnementbestimmungen.",
     "effectiveLabel": "Gültig ab",
-    "effectiveDate": "8. Dezember 2026",
+    "effectiveDate": "20. Dezember 2026",
     "controllerLabel": "Entwickler und Verantwortlicher",
     "addressLabel": "Anschrift",
     "phoneLabel": "Telefon",
@@ -74,7 +74,7 @@ window.FIWO_LEGAL.de = {
             "Kartenanzeige: Kartenbilder werden für den auf dem Bildschirm angezeigten Bereich von den Kachelservern von OpenStreetMap (tile.openstreetmap.org) geladen, wodurch dem Kachelserver der angezeigte Kartenausschnitt offengelegt wird.",
             "Adressen von Sportstätten: Um die Adresse einer ausgewählten Sportstätte anzuzeigen, sendet die App die Koordinaten dieser Sportstätte (nicht Ihre eigene Position) und Ihre App-Sprache an den Geocoding-Dienst Nominatim der OpenStreetMap Foundation.",
             "Übungsmedien: Wenn Sie eine Übung mit Video öffnen, werden der eingebettete YouTube-Player und sein Vorschaubild von Servern von Google (youtube.com, img.youtube.com) geladen, auch wenn Sie das Video nicht abspielen. Dabei werden Ihre IP-Adresse und Geräteinformationen gegenüber Google/YouTube (Google Ireland Limited / Google LLC) offengelegt, das nach seinen eigenen Datenschutzbestimmungen Kennungen setzen oder auslesen kann. Einige Übungsbilder können außerdem von anderen in der Übungsbibliothek angegebenen Bild-Hosts geladen werden.",
-            "Werbung und, falls in einer künftigen Version aktiviert, Abonnements: siehe Abschnitte 6 und 7."
+            "Werbung und Abonnements: siehe Abschnitte 6 und 7."
           ],
           "Wie die meisten Online-Dienste verarbeiten Cloudflare (das diese Anfragen direkt von Ihrem Gerät erhält) und Google (das nur die von Cloudflare weitergeleiteten Inhaltsanfragen erhält) die technischen Daten der bei ihnen eingehenden Anfragen, um die Inhalte auszuliefern und den Dienst vor Missbrauch zu schützen, und können sie nach ihren eigenen Datenschutzbestimmungen für begrenzte Zeit in ihren üblichen Server- und Sicherheitsprotokollen speichern. Der Entwickler nutzt solche Informationen nur für den Betrieb und die Sicherheit des Dienstes und nicht, um Sie zu identifizieren oder Profile zu erstellen.",
           "Die folgenden Aktionen erfolgen nur, wenn Sie sie selbst auslösen, und werden an eine andere App übergeben: Beim Öffnen einer Wegbeschreibung wird das Ziel an Apple Karten oder Google Maps übergeben; beim Hinzufügen eines geplanten Trainings zu Ihrem Kalender wird unter iOS der Kalendereditor des Systems bzw. unter Android Google Kalender geöffnet; beim Senden von Feedback oder eines Fehlerberichts wird Ihre eigene E-Mail-App mit einer vorausgefüllten Nachricht geöffnet (siehe Abschnitt 9)."
@@ -275,13 +275,13 @@ window.FIWO_LEGAL.de = {
         ]
       },
       "subscriptions": {
-        "h": "9. Abonnements (falls angeboten)",
+        "h": "9. Abonnements",
         "b": [
           "{{app}} bietet FIWO Coffee an, ein optionales, sich automatisch verlängerndes Abonnement, das Werbung entfernt und die Statistik sowie Orte in der Nähe freischaltet. Es ist in zwei Varianten erhältlich: monatlich (FIWO Coffee Monthly, verlängert sich jeden Monat) und jährlich (FIWO Coffee Annual, verlängert sich jedes Jahr). Zusätzlich zu den Bedingungen des App-Stores gilt Folgendes:",
           [
             "Käufe werden über Ihr Apple-App-Store- oder Google-Play-Konto (oder, in einer möglichen künftigen Version für Russland, Ihr RuStore-Konto) getätigt und abgerechnet. Preise, Laufzeit und Funktionen des Abonnements werden vor dem Kauf angezeigt. Im App Store wird die Zahlung bei Bestätigung des Kaufs Ihrem Apple-ID-Konto belastet.",
-            "Abonnements verlängern sich am Ende jedes Zeitraums automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums (oder innerhalb der vom Store vorgegebenen Frist) gekündigt werden. Die Verlängerung wird Ihrem Konto innerhalb von 24 Stunden vor Ende des laufenden Zeitraums belastet.",
-            "Sie können das Abonnement jederzeit in den Einstellungen Ihres Store-Kontos kündigen; die Verlängerung endet dann, und der Zugang bleibt bis zum Ende des bezahlten Zeitraums bestehen. Unter iOS können Sie Ihr Abonnement nach dem Kauf in den Einstellungen Ihres Apple-ID-Kontos (App Store) verwalten und die automatische Verlängerung deaktivieren.",
+            "Abonnements verlängern sich am Ende jedes Zeitraums automatisch, bis sie gekündigt werden. App Store: Das Abonnement verlängert sich, sofern es nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums gekündigt wird; die Verlängerung wird Ihrem Konto innerhalb von 24 Stunden vor Ende dieses Zeitraums belastet. Google Play: Um die nächste Verlängerung zu vermeiden, kündigen Sie vor Ende des laufenden Zeitraums (das Verlängerungsdatum wird in Ihren Google Play-Abos angezeigt); die Verlängerung wird nach den Regeln von Google Play abgerechnet.",
+            "Sie können das Abonnement jederzeit in den Einstellungen Ihres Store-Kontos kündigen; die Verlängerung endet dann, und der Zugang bleibt bis zum Ende des bezahlten Zeitraums bestehen. Unter iOS können Sie Ihr Abonnement nach dem Kauf in den Einstellungen Ihres Apple-ID-Kontos (App Store) verwalten und die automatische Verlängerung deaktivieren. Unter Android können Sie Ihr Abonnement in der Google Play App verwalten oder kündigen: Google Play > Zahlungen & Abos > Abos.",
             "Wird ein kostenloser Testzeitraum angeboten, verfällt ein ungenutzter Teil davon, sobald Sie ein Abonnement kaufen.",
             "{{app}} hat keine Benutzerkonten. Um ein bestehendes Abonnement auf einem neuen Gerät oder nach einer Neuinstallation der App zu nutzen, melden Sie sich mit demselben Store-Konto wie beim Kauf an und tippen Sie in der App auf „Käufe wiederherstellen“. Abonnements können nicht zwischen verschiedenen Store-Konten übertragen werden.",
             "Verbraucher in der Türkei: Nach der Verordnung über Fernabsatzverträge besteht kein Widerrufsrecht für elektronisch sofort erbrachte Dienstleistungen und sofort gelieferte unkörperliche Waren, sobald mit der Ausführung mit Ihrer Zustimmung begonnen wurde.",

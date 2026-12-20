@@ -13,7 +13,7 @@ window.FIWO_LEGAL.it = {
     "termsLink": "Termini di utilizzo",
     "termsDesc": "Le regole per l’utilizzo di {{app}}, comprese le disposizioni su salute e abbonamenti.",
     "effectiveLabel": "Data di entrata in vigore",
-    "effectiveDate": "8 dicembre 2026",
+    "effectiveDate": "20 dicembre 2026",
     "controllerLabel": "Sviluppatore e titolare del trattamento",
     "addressLabel": "Indirizzo",
     "phoneLabel": "Telefono",
@@ -73,7 +73,7 @@ window.FIWO_LEGAL.it = {
             "Visualizzazione della mappa: le immagini della mappa vengono caricate dai tile server di OpenStreetMap (tile.openstreetmap.org) per l’area mostrata sullo schermo, il che rivela al tile server l’area della mappa visualizzata.",
             "Indirizzi degli impianti: per mostrare l’indirizzo di un impianto selezionato, l’app invia le coordinate di tale impianto (non la Sua posizione) e la lingua dell’app al servizio di geocodifica Nominatim della OpenStreetMap Foundation.",
             "Contenuti multimediali degli esercizi: quando apre un esercizio con un video, il player YouTube integrato e la relativa immagine di anteprima vengono caricati dai server di Google (youtube.com, img.youtube.com), anche se non avvia il video. In questo modo il Suo indirizzo IP e le informazioni sul dispositivo vengono resi noti a Google/YouTube (Google Ireland Limited / Google LLC), che può impostare o leggere identificativi secondo la propria informativa sulla privacy. Alcune immagini degli esercizi possono essere caricate anche da altri host di immagini indicati nella libreria degli esercizi.",
-            "Pubblicità e, se attivati in una versione futura, abbonamenti: si vedano le sezioni 6 e 7."
+            "Pubblicità e abbonamenti: si vedano le sezioni 6 e 7."
           ],
           "Come la maggior parte dei servizi online, Cloudflare (che riceve queste richieste direttamente dal Suo dispositivo) e Google (che riceve solo le richieste di contenuti inoltrate da Cloudflare) trattano i dati tecnici delle richieste che ricevono per fornire i contenuti e proteggere il servizio dagli abusi, e possono conservarli per un periodo limitato nei loro normali registri di server e di sicurezza secondo le proprie informative sulla privacy. Lo sviluppatore utilizza tali informazioni solo per gestire e proteggere il servizio e non per identificarLa o creare profili.",
           "Le seguenti azioni avvengono solo quando è Lei ad avviarle e passano il controllo a un’altra app: l’apertura delle indicazioni stradali trasmette la destinazione ad Apple Mappe (Apple Maps) o a Google Maps; l’aggiunta di un allenamento pianificato al calendario apre l’editor del calendario di sistema su iOS o Google Calendar su Android; l’invio di un feedback o di una segnalazione di bug apre la Sua app di posta elettronica con un messaggio precompilato (si veda la sezione 9)."
@@ -274,13 +274,13 @@ window.FIWO_LEGAL.it = {
         ]
       },
       "subscriptions": {
-        "h": "9. Abbonamenti (se offerti)",
+        "h": "9. Abbonamenti",
         "b": [
           "{{app}} offre FIWO Coffee, un abbonamento facoltativo a rinnovo automatico che rimuove la pubblicità e sblocca le statistiche e Luoghi vicini. È disponibile in due varianti: mensile (FIWO Coffee Monthly, si rinnova ogni mese) e annuale (FIWO Coffee Annual, si rinnova ogni anno). Oltre alle condizioni dello store, si applica quanto segue:",
           [
             "Gli acquisti sono effettuati e addebitati tramite il Suo account Apple App Store o Google Play (oppure, in una possibile futura versione per la Russia, il Suo account RuStore). Prezzi, durata dell’abbonamento e funzionalità sono indicati prima dell’acquisto. Sull’App Store, il pagamento viene addebitato sul Suo account Apple ID al momento della conferma dell’acquisto.",
-            "Gli abbonamenti si rinnovano automaticamente alla fine di ogni periodo, salvo disdetta almeno 24 ore prima della fine del periodo in corso (o entro il termine richiesto dallo store). Il rinnovo viene addebitato sul Suo account entro le 24 ore precedenti la fine del periodo in corso.",
-            "Può disdire l’abbonamento in qualsiasi momento nelle impostazioni del Suo account dello store; il rinnovo si interrompe e l’accesso prosegue fino alla fine del periodo pagato. Su iOS, dopo l’acquisto può gestire l’abbonamento e disattivare il rinnovo automatico nelle impostazioni del Suo account Apple ID (App Store).",
+            "Gli abbonamenti si rinnovano automaticamente alla fine di ogni periodo fino alla disdetta. App Store: l’abbonamento si rinnova salvo disdetta almeno 24 ore prima della fine del periodo in corso e il rinnovo viene addebitato sul Suo account entro le 24 ore precedenti la fine di tale periodo. Google Play: per evitare il rinnovo successivo, disdica prima della fine del periodo in corso (la data di rinnovo è indicata nei Suoi abbonamenti di Google Play); il rinnovo viene addebitato secondo le regole di Google Play.",
+            "Può disdire l’abbonamento in qualsiasi momento nelle impostazioni del Suo account dello store; il rinnovo si interrompe e l’accesso prosegue fino alla fine del periodo pagato. Su iOS, dopo l’acquisto può gestire l’abbonamento e disattivare il rinnovo automatico nelle impostazioni del Suo account Apple ID (App Store). Su Android può gestire o disdire l’abbonamento nell’app Google Play: Google Play > Pagamenti e abbonamenti > Abbonamenti.",
             "Se è offerta una prova gratuita, l’eventuale parte non utilizzata del periodo di prova decade con l’acquisto di un abbonamento.",
             "{{app}} non prevede account utente. Per utilizzare un abbonamento esistente su un nuovo dispositivo o dopo la reinstallazione dell’app, acceda con lo stesso account dello store usato per l’acquisto e tocchi «Ripristina acquisti» nell’app. Gli abbonamenti non possono essere trasferiti tra account dello store diversi.",
             "Consumatori in Turchia: ai sensi del Regolamento turco sui contratti a distanza, il diritto di recesso non si applica ai servizi prestati istantaneamente in forma elettronica né ai beni immateriali consegnati istantaneamente, una volta iniziata l’esecuzione con il Suo consenso.",

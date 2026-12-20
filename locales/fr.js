@@ -13,7 +13,7 @@ window.FIWO_LEGAL.fr = {
     "termsLink": "Conditions d’utilisation",
     "termsDesc": "Les règles d’utilisation de {{app}}, y compris les dispositions relatives à la santé et aux abonnements.",
     "effectiveLabel": "Date d’entrée en vigueur",
-    "effectiveDate": "8 décembre 2026",
+    "effectiveDate": "20 décembre 2026",
     "controllerLabel": "Développeur et responsable du traitement",
     "addressLabel": "Adresse",
     "phoneLabel": "Téléphone",
@@ -73,7 +73,7 @@ window.FIWO_LEGAL.fr = {
             "Affichage de la carte : les images cartographiques sont chargées depuis les serveurs de tuiles d’OpenStreetMap (tile.openstreetmap.org) pour la zone affichée à l’écran, ce qui révèle au serveur de tuiles la zone de carte affichée.",
             "Adresses des installations : pour afficher l’adresse d’une installation sélectionnée, l’application envoie les coordonnées de cette installation (et non votre propre position) ainsi que la langue de l’application au service de géocodage Nominatim de l’OpenStreetMap Foundation.",
             "Médias des exercices : lorsque vous ouvrez un exercice comportant une vidéo, le lecteur YouTube intégré et son image d’aperçu sont chargés depuis les serveurs de Google (youtube.com, img.youtube.com), même si vous ne lancez pas la vidéo. Votre adresse IP et des informations sur votre appareil sont ainsi communiquées à Google/YouTube (Google Ireland Limited / Google LLC), qui peut déposer ou lire des identifiants conformément à sa propre politique de confidentialité. Certaines images d’exercices peuvent également être chargées depuis d’autres hébergeurs d’images indiqués dans la bibliothèque d’exercices.",
-            "Publicité et, si cette fonction est activée dans une version ultérieure, abonnements : voir les sections 6 et 7."
+            "Publicité et abonnements : voir les sections 6 et 7."
           ],
           "Comme la plupart des services en ligne, Cloudflare (qui reçoit ces requêtes directement de votre appareil) et Google (qui ne reçoit que les requêtes de contenu transmises par Cloudflare) traitent les données techniques des requêtes qu’ils reçoivent afin de fournir le contenu et de protéger le service contre les abus, et peuvent les conserver pendant une durée limitée dans leurs journaux standard de serveur et de sécurité, conformément à leurs propres politiques de confidentialité. Le développeur utilise ces informations uniquement pour exploiter et sécuriser le service, et non pour vous identifier ou établir des profils.",
           "Les actions suivantes n’ont lieu que lorsque vous les lancez et renvoient vers une autre application : l’ouverture d’un itinéraire transmet la destination à Apple Plans (Apple Maps) ou à Google Maps ; l’ajout d’un entraînement planifié à votre agenda ouvre l’éditeur d’agenda du système sur iOS ou Google Agenda sur Android ; l’envoi d’un commentaire ou d’un rapport de bogue ouvre votre propre application de messagerie avec un message prérempli (voir la section 9)."
@@ -274,13 +274,13 @@ window.FIWO_LEGAL.fr = {
         ]
       },
       "subscriptions": {
-        "h": "9. Abonnements (s’ils sont proposés)",
+        "h": "9. Abonnements",
         "b": [
           "{{app}} propose FIWO Coffee, un abonnement facultatif à renouvellement automatique qui supprime les publicités et débloque les statistiques et les Lieux à proximité. Il est disponible en deux formules : mensuelle (FIWO Coffee Monthly, renouvelée chaque mois) et annuelle (FIWO Coffee Annual, renouvelée chaque année). Outre les conditions de la boutique d’applications, les règles suivantes s’appliquent :",
           [
             "Les achats sont effectués et facturés via votre compte Apple App Store ou Google Play (ou, dans une éventuelle future version pour la Russie, votre compte RuStore). Les prix, la durée de l’abonnement et ses fonctionnalités sont indiqués avant l’achat. Sur l’App Store, le paiement est débité de votre compte Apple ID à la confirmation de l’achat.",
-            "Les abonnements se renouvellent automatiquement à la fin de chaque période, sauf résiliation au moins 24 heures avant la fin de la période en cours (ou dans le délai exigé par la boutique). Le renouvellement est débité de votre compte dans les 24 heures précédant la fin de la période en cours.",
-            "Vous pouvez résilier l’abonnement à tout moment dans les réglages de votre compte de boutique ; le renouvellement s’arrête alors et l’accès se poursuit jusqu’à la fin de la période payée. Sur iOS, vous pouvez gérer votre abonnement et désactiver le renouvellement automatique après l’achat dans les réglages de votre compte Apple ID (App Store).",
+            "Les abonnements se renouvellent automatiquement à la fin de chaque période jusqu’à leur résiliation. App Store : l’abonnement se renouvelle sauf résiliation au moins 24 heures avant la fin de la période en cours, et le renouvellement est débité de votre compte dans les 24 heures précédant la fin de cette période. Google Play : pour éviter le prochain renouvellement, résiliez avant la fin de la période en cours (la date de renouvellement est indiquée dans vos abonnements Google Play) ; le renouvellement est facturé selon les règles de Google Play.",
+            "Vous pouvez résilier l’abonnement à tout moment dans les réglages de votre compte de boutique ; le renouvellement s’arrête alors et l’accès se poursuit jusqu’à la fin de la période payée. Sur iOS, vous pouvez gérer votre abonnement et désactiver le renouvellement automatique après l’achat dans les réglages de votre compte Apple ID (App Store). Sur Android, vous pouvez gérer ou résilier votre abonnement dans l’application Google Play : Google Play > Paiements et abonnements > Abonnements.",
             "Si un essai gratuit est proposé, toute partie non utilisée de la période d’essai est perdue lors de l’achat d’un abonnement.",
             "{{app}} n’a pas de comptes utilisateur. Pour utiliser un abonnement existant sur un nouvel appareil ou après la réinstallation de l’application, connectez-vous avec le même compte de boutique que lors de l’achat et touchez « Restaurer les achats » dans l’application. Les abonnements ne peuvent pas être transférés entre différents comptes de boutique.",
             "Consommateurs en Turquie : en vertu du règlement turc sur les contrats à distance, le droit de rétractation ne s’applique pas aux services exécutés instantanément sous forme électronique ni aux biens immatériels livrés instantanément, dès lors que l’exécution a commencé avec votre accord.",

@@ -13,7 +13,7 @@ window.FIWO_LEGAL.pt = {
     "termsLink": "Termos de Utilização",
     "termsDesc": "As regras de utilização da {{app}}, incluindo as disposições relativas à saúde e às subscrições.",
     "effectiveLabel": "Data de entrada em vigor",
-    "effectiveDate": "8 de dezembro de 2026",
+    "effectiveDate": "20 de dezembro de 2026",
     "controllerLabel": "Programador e responsável pelo tratamento",
     "addressLabel": "Morada",
     "phoneLabel": "Telefone",
@@ -73,7 +73,7 @@ window.FIWO_LEGAL.pt = {
             "Apresentação do mapa: as imagens do mapa são carregadas a partir dos servidores de mosaicos do OpenStreetMap (tile.openstreetmap.org) para a área apresentada no ecrã, o que revela ao servidor de mosaicos a área do mapa apresentada.",
             "Endereços das instalações: para apresentar o endereço de uma instalação selecionada, a aplicação envia as coordenadas dessa instalação (e não a sua própria posição) e o idioma da aplicação ao serviço de geocodificação Nominatim da OpenStreetMap Foundation.",
             "Multimédia dos exercícios: quando abre um exercício com vídeo, o leitor do YouTube incorporado e a respetiva imagem de pré-visualização são carregados a partir de servidores da Google (youtube.com, img.youtube.com), mesmo que não reproduza o vídeo. Isto revela o seu endereço IP e informações do dispositivo à Google/YouTube (Google Ireland Limited / Google LLC), que pode definir ou ler identificadores nos termos da sua própria política de privacidade. Algumas imagens de exercícios podem também ser carregadas a partir de outros servidores de imagens indicados na biblioteca de exercícios.",
-            "Publicidade e, se ativadas numa versão futura, subscrições: ver as secções 6 e 7."
+            "Publicidade e subscrições: ver as secções 6 e 7."
           ],
           "Como a maioria dos serviços online, a Cloudflare (que recebe estes pedidos diretamente do seu dispositivo) e a Google (que recebe apenas os pedidos de conteúdo reencaminhados pela Cloudflare) tratam os dados técnicos dos pedidos que recebem para fornecer o conteúdo e proteger o serviço contra abusos, e podem conservá-los durante um período limitado nos seus registos normais de servidor e de segurança, de acordo com as suas próprias políticas de privacidade. O programador utiliza essas informações apenas para operar e proteger o serviço, e não para o identificar ou criar perfis.",
           "As ações seguintes só ocorrem quando as inicia e transferem o controlo para outra aplicação: abrir as indicações de percurso transmite o destino ao Apple Maps ou ao Google Maps; adicionar um treino planeado ao seu calendário abre o editor de calendário do sistema no iOS ou o Google Calendar no Android; enviar comentários ou um relatório de erro abre a sua própria aplicação de correio eletrónico com uma mensagem pré-preenchida (ver a secção 9)."
@@ -274,13 +274,13 @@ window.FIWO_LEGAL.pt = {
         ]
       },
       "subscriptions": {
-        "h": "9. Subscrições (se disponibilizadas)",
+        "h": "9. Subscrições",
         "b": [
           "A {{app}} oferece o FIWO Coffee, uma subscrição opcional de renovação automática que remove os anúncios e desbloqueia as estatísticas e os Locais próximos. Está disponível em duas modalidades: mensal (FIWO Coffee Monthly, renova-se todos os meses) e anual (FIWO Coffee Annual, renova-se todos os anos). Para além dos termos da loja de aplicações, aplica-se o seguinte:",
           [
             "As compras são efetuadas e faturadas através da sua conta Apple App Store ou Google Play (ou, numa eventual versão futura para a Rússia, da sua conta RuStore). Os preços, o período de subscrição e as respetivas funcionalidades são apresentados antes da compra. Na App Store, o pagamento é cobrado na sua conta Apple ID no momento da confirmação da compra.",
-            "As subscrições são renovadas automaticamente no final de cada período, salvo se forem canceladas pelo menos 24 horas antes do fim do período em curso (ou no prazo exigido pela loja). A renovação é cobrada na sua conta nas 24 horas anteriores ao fim do período em curso.",
-            "Pode cancelar a subscrição a qualquer momento nas definições da sua conta da loja; a renovação deixa então de ocorrer e o acesso mantém-se até ao fim do período pago. No iOS, após a compra, pode gerir a sua subscrição e desativar a renovação automática nas definições da sua conta Apple ID (App Store).",
+            "As subscrições são renovadas automaticamente no final de cada período até serem canceladas. App Store: a subscrição é renovada, salvo se for cancelada pelo menos 24 horas antes do fim do período em curso, e a renovação é cobrada na sua conta nas 24 horas anteriores ao fim desse período. Google Play: para evitar a renovação seguinte, cancele antes do fim do período em curso (a data de renovação é apresentada nas suas subscrições do Google Play); a renovação é cobrada de acordo com as regras do Google Play.",
+            "Pode cancelar a subscrição a qualquer momento nas definições da sua conta da loja; a renovação deixa então de ocorrer e o acesso mantém-se até ao fim do período pago. No iOS, após a compra, pode gerir a sua subscrição e desativar a renovação automática nas definições da sua conta Apple ID (App Store). No Android, pode gerir ou cancelar a sua subscrição na app Google Play: Google Play > Pagamentos e subscrições > Subscrições.",
             "Se for oferecido um período experimental gratuito, a parte não utilizada desse período perde-se ao comprar uma subscrição.",
             "A {{app}} não tem contas de utilizador. Para utilizar uma subscrição existente num novo dispositivo ou após reinstalar a aplicação, inicie sessão com a mesma conta da loja usada na compra e toque em «Restaurar compras» na aplicação. As subscrições não podem ser transferidas entre contas de loja diferentes.",
             "Consumidores na Turquia: nos termos do Regulamento turco sobre contratos à distância, o direito de livre resolução não se aplica a serviços prestados instantaneamente por via eletrónica nem a bens imateriais entregues instantaneamente, uma vez iniciada a execução com a sua aprovação.",

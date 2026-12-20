@@ -27,7 +27,7 @@ window.FIWO_LEGAL.en = {
     "termsLink": "Terms of Use",
     "termsDesc": "The rules for using {{app}}, including health and subscription terms.",
     "effectiveLabel": "Effective date",
-    "effectiveDate": "8 December 2026",
+    "effectiveDate": "20 December 2026",
     "controllerLabel": "Developer and data controller",
     "addressLabel": "Address",
     "phoneLabel": "Phone",
@@ -87,7 +87,7 @@ window.FIWO_LEGAL.en = {
             "Map display: map images are loaded from the OpenStreetMap tile servers (tile.openstreetmap.org) for the area shown on the screen, which reveals the displayed map area to the tile server.",
             "Facility addresses: to show the address of a selected facility, the app sends that facility's coordinates (not your own position) and your app language to the Nominatim geocoding service of the OpenStreetMap Foundation.",
             "Exercise media: when you open an exercise that has a video, the embedded YouTube player and its preview image are loaded from Google's servers (youtube.com, img.youtube.com), even if you do not play the video. This reveals your IP address and device information to Google/YouTube (Google Ireland Limited / Google LLC), which may set or read identifiers under its own privacy policy. Some exercise images may also be loaded from other image hosts referenced in the exercise library.",
-            "Advertising and, if enabled in a future version, subscriptions: see sections 6 and 7."
+            "Advertising and subscriptions: see sections 6 and 7."
           ],
           "Like most online services, Cloudflare (which receives these requests directly from your device) and Google (which only receives the content requests forwarded by Cloudflare) process the technical data of the requests they receive to deliver the content and to protect the service against abuse, and may keep it for a limited time in their standard server and security logs under their own privacy policies. The developer uses such information only to operate and secure the service and does not use it to identify you or to build profiles.",
           "The following actions only happen when you start them, and hand over to another app: opening directions passes the destination to Apple Maps or Google Maps; adding a planned workout to your calendar opens the system calendar editor on iOS or Google Calendar on Android; sending feedback or a bug report opens your own e-mail app with a pre-filled message (see section 9)."
@@ -288,13 +288,13 @@ window.FIWO_LEGAL.en = {
         ]
       },
       "subscriptions": {
-        "h": "9. Subscriptions (if offered)",
+        "h": "9. Subscriptions",
         "b": [
           "{{app}} offers FIWO Coffee, an optional auto-renewing subscription that removes ads and unlocks the statistics and Nearby Places. It is available in two variants: monthly (FIWO Coffee Monthly, renews every month) and annual (FIWO Coffee Annual, renews every year). In addition to the terms of the app store, the following applies:",
           [
             "Purchases are made and billed through your Apple App Store or Google Play account (or, in a possible future version for Russia, your RuStore account). Prices, the subscription period and its features are shown before purchase. On the App Store, payment is charged to your Apple ID account at confirmation of purchase.",
-            "Subscriptions renew automatically at the end of each period unless cancelled at least 24 hours before the end of the current period (or within the period required by the store). Your account is charged for the renewal within 24 hours prior to the end of the current period.",
-            "You may cancel the subscription at any time in your store account settings; renewal then stops and access continues until the end of the paid period. On iOS, you can manage your subscription and turn off auto-renew after purchase in your Apple ID (App Store) account settings.",
+            "Subscriptions renew automatically at the end of each period until cancelled. App Store: the subscription renews unless it is cancelled at least 24 hours before the end of the current period, and your account is charged for the renewal within 24 hours prior to the end of that period. Google Play: to avoid the next renewal, cancel before the current period ends (the renewal date is shown in your Google Play subscriptions); the renewal is charged under Google Play's rules.",
+            "You may cancel the subscription at any time in your store account settings; renewal then stops and access continues until the end of the paid period. On iOS, you can manage your subscription and turn off auto-renew after purchase in your Apple ID (App Store) account settings. On Android, you can manage or cancel your subscription in the Google Play app: Google Play > Payments & subscriptions > Subscriptions.",
             "If a free trial is offered, any unused portion of the free trial period is forfeited when you purchase a subscription.",
             "{{app}} has no user accounts. To use an existing subscription on a new device or after reinstalling the app, sign in with the same store account used for the purchase and tap Restore Purchases in the app. Subscriptions cannot be moved between different store accounts.",
             "Consumers in Türkiye: under the Distance Contracts Regulation, the right of withdrawal does not apply to services performed instantly in electronic form or to intangible goods delivered instantly, once performance has begun with your approval.",

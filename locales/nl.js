@@ -14,7 +14,7 @@ window.FIWO_LEGAL.nl = {
     "termsLink": "Gebruiksvoorwaarden",
     "termsDesc": "De regels voor het gebruik van {{app}}, inclusief bepalingen over gezondheid en abonnementen.",
     "effectiveLabel": "Ingangsdatum",
-    "effectiveDate": "8 december 2026",
+    "effectiveDate": "20 december 2026",
     "controllerLabel": "Ontwikkelaar en verwerkingsverantwoordelijke",
     "addressLabel": "Adres",
     "phoneLabel": "Telefoon",
@@ -74,7 +74,7 @@ window.FIWO_LEGAL.nl = {
             "Kaartweergave: kaartafbeeldingen worden geladen van de tegelservers van OpenStreetMap (tile.openstreetmap.org) voor het op het scherm weergegeven gebied, waardoor het weergegeven kaartgebied bekend wordt aan de tegelserver.",
             "Adressen van faciliteiten: om het adres van een geselecteerde faciliteit te tonen, verstuurt de app de coördinaten van die faciliteit (niet uw eigen positie) en de taal van uw app naar de geocodeerdienst Nominatim van de OpenStreetMap Foundation.",
             "Oefenmedia: wanneer u een oefening met een video opent, worden de ingesloten YouTube-speler en de bijbehorende voorbeeldafbeelding geladen vanaf servers van Google (youtube.com, img.youtube.com), ook als u de video niet afspeelt. Daardoor worden uw IP-adres en apparaatgegevens bekend bij Google/YouTube (Google Ireland Limited / Google LLC), dat volgens zijn eigen privacybeleid identificatoren kan plaatsen of uitlezen. Sommige oefenafbeeldingen kunnen ook worden geladen vanaf andere afbeeldingsservers die in de oefenbibliotheek worden vermeld.",
-            "Advertenties en, indien ingeschakeld in een toekomstige versie, abonnementen: zie de artikelen 6 en 7."
+            "Advertenties en abonnementen: zie de artikelen 6 en 7."
           ],
           "Zoals de meeste onlinediensten verwerken Cloudflare (dat deze verzoeken rechtstreeks van uw apparaat ontvangt) en Google (dat alleen de door Cloudflare doorgestuurde inhoudsverzoeken ontvangt) de technische gegevens van de verzoeken die zij ontvangen om de inhoud te leveren en de dienst tegen misbruik te beschermen, en kunnen zij deze volgens hun eigen privacybeleid gedurende een beperkte tijd bewaren in hun gebruikelijke server- en beveiligingslogboeken. De ontwikkelaar gebruikt deze informatie alleen om de dienst te laten werken en te beveiligen, en niet om u te identificeren of profielen op te stellen.",
           "De volgende handelingen vinden uitsluitend plaats wanneer u ze zelf start, en dragen de handeling over aan een andere app: bij het openen van een routebeschrijving wordt de bestemming doorgegeven aan Apple Maps of Google Maps; bij het toevoegen van een geplande training aan uw agenda wordt op iOS de agenda-editor van het systeem geopend en op Android Google Agenda; bij het versturen van feedback of een foutmelding wordt uw eigen e-mailapp geopend met een vooraf ingevuld bericht (zie artikel 9)."
@@ -275,13 +275,13 @@ window.FIWO_LEGAL.nl = {
         ]
       },
       "subscriptions": {
-        "h": "9. Abonnementen (indien aangeboden)",
+        "h": "9. Abonnementen",
         "b": [
           "{{app}} biedt FIWO Coffee aan, een optioneel, automatisch verlengd abonnement dat advertenties verwijdert en de statistieken en Plekken in de buurt ontgrendelt. Het is beschikbaar in twee varianten: maandelijks (FIWO Coffee Monthly, wordt elke maand verlengd) en jaarlijks (FIWO Coffee Annual, wordt elk jaar verlengd). Naast de voorwaarden van de appwinkel is het volgende van toepassing:",
           [
             "Aankopen worden gedaan en gefactureerd via uw Apple App Store- of Google Play-account (of, in een mogelijke toekomstige versie voor Rusland, uw RuStore-account). Prijzen, de abonnementsperiode en de functies worden vóór de aankoop getoond. In de App Store wordt de betaling bij bevestiging van de aankoop in rekening gebracht op uw Apple ID-account.",
-            "Abonnementen worden aan het einde van elke periode automatisch verlengd, tenzij ze ten minste 24 uur vóór het einde van de lopende periode (of binnen de door de winkel vereiste termijn) worden opgezegd. De verlenging wordt binnen 24 uur vóór het einde van de lopende periode op uw account in rekening gebracht.",
-            "U kunt het abonnement op elk moment opzeggen in de instellingen van uw winkelaccount; de verlenging stopt dan en de toegang loopt door tot het einde van de betaalde periode. Op iOS kunt u na de aankoop uw abonnement beheren en automatische verlenging uitschakelen in de instellingen van uw Apple ID-account (App Store).",
+            "Abonnementen worden aan het einde van elke periode automatisch verlengd totdat ze worden opgezegd. App Store: het abonnement wordt verlengd, tenzij het ten minste 24 uur vóór het einde van de lopende periode wordt opgezegd; de verlenging wordt binnen 24 uur vóór het einde van die periode op uw account in rekening gebracht. Google Play: zeg op voordat de lopende periode eindigt om de volgende verlenging te voorkomen (de verlengingsdatum staat bij uw Google Play-abonnementen); de verlenging wordt in rekening gebracht volgens de regels van Google Play.",
+            "U kunt het abonnement op elk moment opzeggen in de instellingen van uw winkelaccount; de verlenging stopt dan en de toegang loopt door tot het einde van de betaalde periode. Op iOS kunt u na de aankoop uw abonnement beheren en automatische verlenging uitschakelen in de instellingen van uw Apple ID-account (App Store). Op Android kunt u uw abonnement beheren of opzeggen in de Google Play-app: Google Play > Betalingen en abonnementen > Abonnementen.",
             "Als er een gratis proefperiode wordt aangeboden, vervalt het ongebruikte deel daarvan wanneer u een abonnement koopt.",
             "{{app}} heeft geen gebruikersaccounts. Om een bestaand abonnement op een nieuw apparaat of na het opnieuw installeren van de app te gebruiken, meldt u zich aan met hetzelfde winkelaccount als bij de aankoop en tikt u in de app op „Aankopen herstellen”. Abonnementen kunnen niet tussen verschillende winkelaccounts worden overgezet.",
             "Consumenten in Turkije: op grond van de Turkse regeling voor overeenkomsten op afstand geldt het herroepingsrecht niet voor diensten die onmiddellijk elektronisch worden uitgevoerd of voor onlichamelijke zaken die onmiddellijk worden geleverd, zodra met de uitvoering met uw toestemming is begonnen.",

@@ -14,7 +14,7 @@ window.FIWO_LEGAL.hr = {
     "termsLink": "Uvjeti korištenja",
     "termsDesc": "Pravila korištenja aplikacije {{app}}, uključujući odredbe o zdravlju i pretplatama.",
     "effectiveLabel": "Datum stupanja na snagu",
-    "effectiveDate": "8. prosinca 2026.",
+    "effectiveDate": "20. prosinca 2026.",
     "controllerLabel": "Razvojni programer i voditelj obrade",
     "addressLabel": "Adresa",
     "phoneLabel": "Telefon",
@@ -74,7 +74,7 @@ window.FIWO_LEGAL.hr = {
             "Prikaz karte: slike karte učitavaju se s poslužitelja pločica OpenStreetMapa (tile.openstreetmap.org) za područje prikazano na zaslonu, čime se poslužitelju pločica otkriva prikazano područje karte.",
             "Adrese objekata: kako bi prikazala adresu odabranog objekta, aplikacija šalje koordinate tog objekta (a ne Vaš vlastiti položaj) i jezik Vaše aplikacije usluzi geokodiranja Nominatim zaklade OpenStreetMap Foundation.",
             "Mediji vježbi: kada otvorite vježbu s videozapisom, ugrađeni YouTube player i njegova slika pregleda učitavaju se s Googleovih poslužitelja (youtube.com, img.youtube.com), čak i ako ne pokrenete videozapis. Time se Vaša IP adresa i podaci o uređaju otkrivaju Googleu/YouTubeu (Google Ireland Limited / Google LLC), koji može postavljati ili čitati identifikatore u skladu sa svojim pravilima o privatnosti. Neke slike vježbi mogu se učitavati i s drugih poslužitelja slika navedenih u biblioteci vježbi.",
-            "Oglašavanje i, ako se omoguće u nekoj budućoj verziji, pretplate: vidjeti odjeljke 6. i 7."
+            "Oglašavanje i pretplate: vidjeti odjeljke 6. i 7."
           ],
           "Kao i većina internetskih usluga, Cloudflare (koji te zahtjeve prima izravno s Vašeg uređaja) i Google (koji prima samo zahtjeve za sadržajem koje prosljeđuje Cloudflare) obrađuju tehničke podatke zahtjeva koje primaju kako bi isporučili sadržaj i zaštitili uslugu od zlouporabe te ih mogu ograničeno vrijeme čuvati u svojim uobičajenim zapisnicima poslužitelja i sigurnosti u skladu sa svojim pravilima o privatnosti. Razvojni programer te podatke koristi samo za rad i zaštitu usluge, a ne za Vašu identifikaciju ili izradu profila.",
           "Sljedeće radnje odvijaju se samo kada ih Vi pokrenete i prepuštaju se drugoj aplikaciji: otvaranjem uputa za put odredište se prosljeđuje aplikaciji Apple Maps ili Google Maps; dodavanjem planiranog treninga u kalendar otvara se sistemski uređivač kalendara na iOS-u ili Google kalendar na Androidu; slanjem povratnih informacija ili prijave pogreške otvara se Vaša vlastita aplikacija za e-poštu s unaprijed ispunjenom porukom (vidjeti odjeljak 9.)."
@@ -275,13 +275,13 @@ window.FIWO_LEGAL.hr = {
         ]
       },
       "subscriptions": {
-        "h": "9. Pretplate (ako se nude)",
+        "h": "9. Pretplate",
         "b": [
           "{{app}} nudi FIWO Coffee, neobveznu pretplatu s automatskom obnovom koja uklanja oglase i otključava statistiku i Mjesta u blizini. Dostupna je u dvije varijante: mjesečnoj (FIWO Coffee Monthly, obnavlja se svaki mjesec) i godišnjoj (FIWO Coffee Annual, obnavlja se svake godine). Uz uvjete trgovine aplikacija primjenjuje se sljedeće:",
           [
             "Kupnje se obavljaju i naplaćuju putem Vašeg računa za Apple App Store ili Google Play (ili, u mogućoj budućoj verziji za Rusiju, Vašeg računa za RuStore). Cijene, razdoblje pretplate i njezine značajke prikazuju se prije kupnje. U App Storeu plaćanje se naplaćuje s Vašeg Apple ID računa pri potvrdi kupnje.",
-            "Pretplate se automatski obnavljaju na kraju svakog razdoblja, osim ako se otkažu najmanje 24 sata prije kraja tekućeg razdoblja (ili u roku koji zahtijeva trgovina). Obnova se naplaćuje s Vašeg računa unutar 24 sata prije kraja tekućeg razdoblja.",
-            "Pretplatu možete otkazati u bilo kojem trenutku u postavkama računa trgovine; obnova tada prestaje, a pristup traje do kraja plaćenog razdoblja. Na iOS-u nakon kupnje možete upravljati pretplatom i isključiti automatsku obnovu u postavkama svojeg Apple ID računa (App Store).",
+            "Pretplate se automatski obnavljaju na kraju svakog razdoblja dok se ne otkažu. App Store: pretplata se obnavlja osim ako se otkaže najmanje 24 sata prije kraja tekućeg razdoblja, a obnova se naplaćuje s Vašeg računa unutar 24 sata prije kraja tog razdoblja. Google Play: kako biste izbjegli sljedeću obnovu, otkažite pretplatu prije kraja tekućeg razdoblja (datum obnove prikazan je u Vašim pretplatama na Google Playu); obnova se naplaćuje prema pravilima Google Playa.",
+            "Pretplatu možete otkazati u bilo kojem trenutku u postavkama računa trgovine; obnova tada prestaje, a pristup traje do kraja plaćenog razdoblja. Na iOS-u nakon kupnje možete upravljati pretplatom i isključiti automatsku obnovu u postavkama svojeg Apple ID računa (App Store). Na Androidu pretplatom možete upravljati ili je otkazati u aplikaciji Google Play: Google Play > Plaćanja i pretplate > Pretplate.",
             "Ako se nudi besplatno probno razdoblje, njegov neiskorišteni dio propada kupnjom pretplate.",
             "{{app}} nema korisničke račune. Kako biste postojeću pretplatu koristili na novom uređaju ili nakon ponovne instalacije aplikacije, prijavite se istim računom trgovine kojim ste obavili kupnju i u aplikaciji dodirnite „Vrati kupnje”. Pretplate se ne mogu prenositi između različitih računa trgovine.",
             "Potrošači u Turskoj: prema turskoj Uredbi o ugovorima na daljinu pravo na odustanak ne primjenjuje se na usluge koje se izvršavaju odmah u elektroničkom obliku ni na nematerijalnu robu koja se isporučuje odmah, nakon što je izvršenje započelo uz Vaše odobrenje.",
