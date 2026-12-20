@@ -15,8 +15,8 @@
   var LEGAL_CONFIG = {
     app: 'FIWO',
     controller: 'Sergen ALTINÖZ',
-    address: 'Saraylar Mh 464 Sk No:1 Kat:7 D:12 Merkezefendi - 20010 Türkiye (TR)',
-    phone: '+908503350362',
+    address: 'Saraylar Mh 464 Sk No:1 Kat:7 D:12 Merkezefendi, Denizli - 20010 Türkiye (TR)',
+    phone: '+90 850 335 03 62',
     email: 'fiwoapp.support@gmail.com'
   };
 
@@ -109,7 +109,7 @@
       .replace(/\{\{storeTitle\}\}/g, escapeHtml(ui.storeTitle))
       .replace(/\{\{address\}\}/g, escapeHtml(LEGAL_CONFIG.address))
       .replace(/\{\{phone\}\}/g,
-        '<a href="tel:' + escapeHtml(LEGAL_CONFIG.phone) + '">' +
+        '<a href="tel:' + escapeHtml(LEGAL_CONFIG.phone.replace(/\s/g, '')) + '">' +
         escapeHtml(LEGAL_CONFIG.phone) + '</a>')
       .replace(/\{\{email\}\}/g,
         '<a href="mailto:' + escapeHtml(LEGAL_CONFIG.email) + '">' +
@@ -320,7 +320,7 @@
     dl.appendChild(metaItem(ui.controllerLabel, escapeHtml(LEGAL_CONFIG.controller)));
     dl.appendChild(metaItem(ui.addressLabel, escapeHtml(LEGAL_CONFIG.address), 'meta-address'));
     var phone = el('a', 'phone-link', escapeHtml(LEGAL_CONFIG.phone));
-    phone.href = 'tel:' + LEGAL_CONFIG.phone;
+    phone.href = 'tel:' + LEGAL_CONFIG.phone.replace(/\s/g, '');
     dl.appendChild(metaItem(ui.phoneLabel, phone, 'meta-phone'));
     var contact = el('span', 'contact-row');
     contact.appendChild(emailLink());
